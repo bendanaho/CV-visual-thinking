@@ -19,3 +19,6 @@ Thumbs.db
 # 本地中间产物
 repo_export.tar.gz
 staging/
+
+# 本机 git 代理辅助脚本
+proxyconnect.sh
