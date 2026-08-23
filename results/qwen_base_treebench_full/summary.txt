@@ -1,0 +1,12 @@
+Perception/Attributes 16/29=55.17
+Perception/Material 7/13=53.85
+Perception/Physical State 14/23=60.87
+Perception/Object Retrieval 10/16=62.5
+Perception/OCR 31/68=45.59
+Reasoning/Perspective Transform 15/85=17.65
+Reasoning/Ordering 12/57=21.05
+Reasoning/Contact and Occlusion 21/41=51.22
+Reasoning/Spatial Containment 15/29=51.72
+Reasoning/Comparison 14/44=31.82
+==> Overall 155/405=38.27
+==> Mean IoU: 0.0

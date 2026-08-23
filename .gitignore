@@ -1,0 +1,21 @@
+# 权重与数据（体积大，从官方渠道获取）
+models/
+data/
+LMUData/
+*.safetensors
+*.bin
+*.pth
+
+# 凭据与实例连接信息（绝不入库！）
+tools/autodl_ssh.py
+tools/autodl_sftp.py
+
+# 缓存与系统文件
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# 本地中间产物
+repo_export.tar.gz
+staging/

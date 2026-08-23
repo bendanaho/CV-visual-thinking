@@ -1,0 +1,5 @@
+[2026-08-16 10:04:27] WARNING - vlmeval.__main__: --reuse is not set, this run will start from a fresh output directory
+[2026-08-16 10:04:27] INFO - vlmeval.__main__: =========== TreeVGR-7B ===========
+[2026-08-16 10:04:27] INFO - vlmeval.__main__: ----------- VStarBench -----------
+[2026-08-16 10:04:28] INFO - vlmeval.__main__: {'nproc': 32, 'verbose': False, 'retry': 6, 'timeout': 600, 'model': 'gpt-4o-mini'}
+[2026-08-16 10:24:43] INFO - vlmeval.api.gpt: Using API Base: https://api.openai.com/v1/chat/completions; API Key: 

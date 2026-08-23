@@ -1,0 +1,7 @@
+{"index": 336, "category": "single", "cycle_category": "0", "answer": "A", "stage1_output": null, "image_size": [7680, 5046], "fallback": true, "output": "A"}
+{"index": 382, "category": "cross", "cycle_category": "2", "answer": "C", "stage1_output": null, "image_size": [5046, 7680], "fallback": true, "output": "D"}
+{"index": 752, "category": "cross", "cycle_category": "0", "answer": "A", "stage1_output": null, "image_size": [7680, 5184], "fallback": true, "output": "A"}
+{"index": 756, "category": "cross", "cycle_category": "0", "answer": "A", "stage1_output": null, "image_size": [7680, 4992], "fallback": true, "output": "C"}
+{"index": 760, "category": "cross", "cycle_category": "0", "answer": "A", "stage1_output": null, "image_size": [7680, 4992], "fallback": true, "output": "D"}
+{"index": 762, "category": "cross", "cycle_category": "2", "answer": "C", "stage1_output": null, "image_size": [7680, 4992], "fallback": true, "output": "D"}
+{"index": 778, "category": "cross", "cycle_category": "2", "answer": "C", "stage1_output": null, "image_size": [7680, 4992], "fallback": true, "output": "C"}

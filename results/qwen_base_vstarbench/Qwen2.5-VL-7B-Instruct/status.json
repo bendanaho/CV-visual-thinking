@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "eval_id": "T20260817-130603",
+  "created_at": "2026-08-17T13:06:03.133762+08:00",
+  "datasets": {
+    "VStarBench": {
+      "status": "done",
+      "prediction_file": "Qwen2.5-VL-7B-Instruct_VStarBench.xlsx",
+      "updated_at": "2026-08-17T13:13:55.611076+08:00",
+      "judge_model": "exact_matching",
+      "reuse_aux": "all",
+      "primary_metric": "Overall Acc",
+      "metrics": {
+        "split=none|Overall": 0.7539267015706806,
+        "split=none|direct_attributes": 0.7739130434782608,
+        "split=none|relative_position": 0.7236842105263158
+      }
+    }
+  },
+  "model_name": "Qwen2.5-VL-7B-Instruct",
+  "commit": "fd090323",
+  "argv": [
+    "run.py",
+    "--model",
+    "Qwen2.5-VL-7B-Instruct",
+    "--data",
+    "VStarBench",
+    "--judge",
+    "exact_matching",
+    "--work-dir",
+    "/root/autodl-tmp/experiments/qwen_base_vstarbench"
+  ],
+  "api_mode": false,
+  "world_size": 1,
+  "pred_format": "xlsx",
+  "eval_format": "csv",
+  "mode": "all",
+  "reuse": false,
+  "reuse_aux": "all",
+  "updated_at": "2026-08-17T13:13:55.610300+08:00"
+}

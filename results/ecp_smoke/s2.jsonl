@@ -1,0 +1,50 @@
+{"index": 0, "category": "single", "cycle_category": "0", "answer": "A", "stage1_output": [0.415, 0.18], "box": [1169, 221, 2177, 1229], "image_size": [4032, 4032], "output": "A"}
+{"index": 1, "category": "single", "cycle_category": "1", "answer": "B", "stage1_output": [0.415, 0.18], "box": [1169, 221, 2177, 1229], "image_size": [4032, 4032], "output": "B"}
+{"index": 2, "category": "single", "cycle_category": "2", "answer": "C", "stage1_output": [0.4, 0.2], "box": [1108, 302, 2116, 1310], "image_size": [4032, 4032], "output": "C"}
+{"index": 3, "category": "single", "cycle_category": "3", "answer": "D", "stage1_output": [0.415, 0.18], "box": [1169, 221, 2177, 1229], "image_size": [4032, 4032], "output": "D"}
+{"index": 4, "category": "single", "cycle_category": "0", "answer": "A", "stage1_output": [0.456, 0.502], "box": [1334, 1520, 2342, 2528], "image_size": [4032, 4032], "output": "A"}
+{"index": 5, "category": "single", "cycle_category": "1", "answer": "B", "stage1_output": [0.456, 0.502], "box": [1334, 1520, 2342, 2528], "image_size": [4032, 4032], "output": "B"}
+{"index": 6, "category": "single", "cycle_category": "2", "answer": "C", "stage1_output": [0.456, 0.507], "box": [1334, 1540, 2342, 2548], "image_size": [4032, 4032], "output": "C"}
+{"index": 7, "category": "single", "cycle_category": "3", "answer": "D", "stage1_output": [0.456, 0.359], "box": [1334, 943, 2342, 1951], "image_size": [4032, 4032], "output": "D"}
+{"index": 8, "category": "cross", "cycle_category": "0", "answer": "A", "stage1_output": [0.507, 0.308], "box": [1540, 737, 2548, 1745], "image_size": [4032, 4032], "output": "A"}
+{"index": 9, "category": "cross", "cycle_category": "1", "answer": "B", "stage1_output": [0.508, 0.37], "box": [1544, 987, 2552, 1995], "image_size": [4032, 4032], "output": "B"}
+{"index": 10, "category": "cross", "cycle_category": "2", "answer": "C", "stage1_output": [0.508, 0.37], "box": [1544, 987, 2552, 1995], "image_size": [4032, 4032], "output": "C"}
+{"index": 11, "category": "cross", "cycle_category": "3", "answer": "D", "stage1_output": [0.508, 0.37], "box": [1544, 987, 2552, 1995], "image_size": [4032, 4032], "output": "D"}
+{"index": 12, "category": "single", "cycle_category": "0", "answer": "A", "stage1_output": null, "output": null, "error": "ValueError: stage1 point missing"}
+{"index": 13, "category": "single", "cycle_category": "1", "answer": "B", "stage1_output": null, "output": null, "error": "ValueError: stage1 point missing"}
+{"index": 14, "category": "single", "cycle_category": "2", "answer": "C", "stage1_output": null, "output": null, "error": "ValueError: stage1 point missing"}
+{"index": 15, "category": "single", "cycle_category": "3", "answer": "D", "stage1_output": null, "output": null, "error": "ValueError: stage1 point missing"}
+{"index": 16, "category": "single", "cycle_category": "0", "answer": "A", "stage1_output": [0.398, 0.508], "box": [1100, 1544, 2108, 2552], "image_size": [4032, 4032], "output": "A"}
+{"index": 17, "category": "single", "cycle_category": "1", "answer": "B", "stage1_output": [0.399, 0.508], "box": [1104, 1544, 2112, 2552], "image_size": [4032, 4032], "output": "B"}
+{"index": 18, "category": "single", "cycle_category": "2", "answer": "C", "stage1_output": [0.398, 0.507], "box": [1100, 1540, 2108, 2548], "image_size": [4032, 4032], "output": "C"}
+{"index": 19, "category": "single", "cycle_category": "3", "answer": "D", "stage1_output": [0.39, 0.456], "box": [1068, 1334, 2076, 2342], "image_size": [4032, 4032], "output": "D"}
+{"index": 20, "category": "single", "cycle_category": "0", "answer": "A", "stage1_output": [0.459, 0.406], "box": [1346, 1132, 2354, 2140], "image_size": [4032, 4032], "output": "A"}
+{"index": 21, "category": "single", "cycle_category": "1", "answer": "B", "stage1_output": null, "output": null, "error": "ValueError: stage1 point missing"}
+{"index": 22, "category": "single", "cycle_category": "2", "answer": "C", "stage1_output": null, "output": null, "error": "ValueError: stage1 point missing"}
+{"index": 23, "category": "single", "cycle_category": "3", "answer": "D", "stage1_output": null, "output": null, "error": "ValueError: stage1 point missing"}
+{"index": 24, "category": "single", "cycle_category": "0", "answer": "A", "stage1_output": [0.608, 0.543], "box": [1947, 1685, 2955, 2693], "image_size": [4032, 4032], "output": "A"}
+{"index": 25, "category": "single", "cycle_category": "1", "answer": "B", "stage1_output": [0.608, 0.542], "box": [1947, 1681, 2955, 2689], "image_size": [4032, 4032], "output": "B"}
+{"index": 26, "category": "single", "cycle_category": "2", "answer": "C", "stage1_output": [0.608, 0.542], "box": [1947, 1681, 2955, 2689], "image_size": [4032, 4032], "output": "C"}
+{"index": 27, "category": "single", "cycle_category": "3", "answer": "D", "stage1_output": [0.608, 0.543], "box": [1947, 1685, 2955, 2693], "image_size": [4032, 4032], "output": "D"}
+{"index": 28, "category": "cross", "cycle_category": "0", "answer": "A", "stage1_output": [0.5, 0.5], "box": [1512, 1512, 2520, 2520], "image_size": [4032, 4032], "output": "C"}
+{"index": 29, "category": "cross", "cycle_category": "1", "answer": "B", "stage1_output": [0.589, 0.567], "box": [1870, 1782, 2878, 2790], "image_size": [4032, 4032], "output": "D"}
+{"index": 30, "category": "cross", "cycle_category": "2", "answer": "C", "stage1_output": [0.598, 0.567], "box": [1907, 1782, 2915, 2790], "image_size": [4032, 4032], "output": "D"}
+{"index": 31, "category": "cross", "cycle_category": "3", "answer": "D", "stage1_output": [0.658, 0.547], "box": [2149, 1701, 3157, 2709], "image_size": [4032, 4032], "output": "C"}
+{"index": 32, "category": "cross", "cycle_category": "0", "answer": "A", "stage1_output": [0.756, 0.653], "box": [2544, 2021, 3552, 2977], "image_size": [4032, 3827], "output": "A"}
+{"index": 33, "category": "cross", "cycle_category": "1", "answer": "B", "stage1_output": [0.756, 0.652], "box": [2544, 2017, 3552, 2973], "image_size": [4032, 3827], "output": "B"}
+{"index": 34, "category": "cross", "cycle_category": "2", "answer": "C", "stage1_output": [0.756, 0.652], "box": [2544, 2017, 3552, 2973], "image_size": [4032, 3827], "output": "C"}
+{"index": 35, "category": "cross", "cycle_category": "3", "answer": "D", "stage1_output": [0.756, 0.652], "box": [2544, 2017, 3552, 2973], "image_size": [4032, 3827], "output": "D"}
+{"index": 36, "category": "single", "cycle_category": "0", "answer": "A", "stage1_output": [0.598, 0.476], "box": [1907, 1415, 2915, 2423], "image_size": [4032, 4032], "output": "A"}
+{"index": 37, "category": "single", "cycle_category": "1", "answer": "B", "stage1_output": [0.598, 0.476], "box": [1907, 1415, 2915, 2423], "image_size": [4032, 4032], "output": "B"}
+{"index": 38, "category": "single", "cycle_category": "2", "answer": "C", "stage1_output": [0.598, 0.476], "box": [1907, 1415, 2915, 2423], "image_size": [4032, 4032], "output": "C"}
+{"index": 39, "category": "single", "cycle_category": "3", "answer": "D", "stage1_output": [0.586, 0.497], "box": [1858, 1499, 2866, 2507], "image_size": [4032, 4032], "output": "D"}
+{"index": 40, "category": "single", "cycle_category": "0", "answer": "A", "stage1_output": [0.37, 0.396], "box": [987, 1092, 1995, 2100], "image_size": [4032, 4032], "output": "A"}
+{"index": 41, "category": "single", "cycle_category": "1", "answer": "B", "stage1_output": [0.369, 0.386], "box": [983, 1052, 1991, 2060], "image_size": [4032, 4032], "output": "A"}
+{"index": 42, "category": "single", "cycle_category": "2", "answer": "C", "stage1_output": null, "output": null, "error": "ValueError: stage1 point missing"}
+{"index": 43, "category": "single", "cycle_category": "3", "answer": "D", "stage1_output": null, "output": null, "error": "ValueError: stage1 point missing"}
+{"index": 44, "category": "single", "cycle_category": "0", "answer": "A", "stage1_output": null, "output": null, "error": "ValueError: stage1 point missing"}
+{"index": 45, "category": "single", "cycle_category": "1", "answer": "B", "stage1_output": null, "output": null, "error": "ValueError: stage1 point missing"}
+{"index": 46, "category": "single", "cycle_category": "2", "answer": "C", "stage1_output": null, "output": null, "error": "ValueError: stage1 point missing"}
+{"index": 47, "category": "single", "cycle_category": "3", "answer": "D", "stage1_output": null, "output": null, "error": "ValueError: stage1 point missing"}
+{"index": 48, "category": "cross", "cycle_category": "0", "answer": "A", "stage1_output": [0.5, 0.368], "box": [1512, 979, 2520, 1987], "image_size": [4032, 4032], "output": "B"}
+{"index": 49, "category": "cross", "cycle_category": "1", "answer": "B", "stage1_output": [0.5, 0.368], "box": [1512, 979, 2520, 1987], "image_size": [4032, 4032], "output": "C"}

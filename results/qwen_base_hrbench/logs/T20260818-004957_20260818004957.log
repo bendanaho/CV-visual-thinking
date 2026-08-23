@@ -1,0 +1,29 @@
+[2026-08-18 00:49:57] WARNING - vlmeval.__main__: --reuse is not set, this run will start from a fresh output directory
+[2026-08-18 00:49:57] INFO - vlmeval.__main__: =========== Qwen2.5-VL-7B-Instruct ===========
+[2026-08-18 00:49:57] INFO - vlmeval.__main__: ----------- HRBench8K -----------
+[2026-08-18 00:50:05] INFO - vlmeval.__main__: {'nproc': 32, 'verbose': False, 'retry': 6, 'timeout': 600, 'model': 'exact_matching'}
+[2026-08-18 03:00:03] INFO - vlmeval.__main__: The evaluation of model Qwen2.5-VL-7B-Instruct x dataset HRBench8K has finished! 
+[2026-08-18 03:00:03] INFO - vlmeval.__main__: Evaluation Results:
+[2026-08-18 03:00:03] INFO - vlmeval.__main__: 
+--  -------  ------  -----
+ 0  0        all     0.655
+ 1  0        cross   0.51
+ 2  0        single  0.8
+ 3  1        all     0.615
+ 4  1        cross   0.48
+ 5  1        single  0.75
+ 6  2        all     0.67
+ 7  2        cross   0.55
+ 8  2        single  0.79
+ 9  3        all     0.64
+10  3        cross   0.48
+11  3        single  0.8
+12  Average  all     0.645
+13  Average  cross   0.505
+14  Average  single  0.785
+--  -------  ------  -----
+[2026-08-18 03:00:03] INFO - vlmeval.__main__: Run Summary Report:
+[2026-08-18 03:00:03] INFO - vlmeval.__main__: 
+benchmark    infer_fail_rate    judge_fail_rate    primary_metric       primary_metric_value  skip_reason    eval_error
+-----------  -----------------  -----------------  -----------------  ----------------------  -------------  ------------
+HRBench8K    0.00% (0/800)      0.00% (0/800)      type=all|accuracy                   0.655  -              -

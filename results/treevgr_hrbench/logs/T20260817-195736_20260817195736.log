@@ -1,0 +1,29 @@
+[2026-08-17 19:57:36] WARNING - vlmeval.__main__: --reuse is not set, this run will start from a fresh output directory
+[2026-08-17 19:57:36] INFO - vlmeval.__main__: =========== TreeVGR-7B ===========
+[2026-08-17 19:57:36] INFO - vlmeval.__main__: ----------- HRBench8K -----------
+[2026-08-17 19:57:44] INFO - vlmeval.__main__: {'nproc': 32, 'verbose': False, 'retry': 6, 'timeout': 600, 'model': 'exact_matching'}
+[2026-08-17 22:54:15] INFO - vlmeval.__main__: The evaluation of model TreeVGR-7B x dataset HRBench8K has finished! 
+[2026-08-17 22:54:15] INFO - vlmeval.__main__: Evaluation Results:
+[2026-08-17 22:54:15] INFO - vlmeval.__main__: 
+--  -------  ------  ------
+ 0  0        all     0.725
+ 1  0        single  0.88
+ 2  0        cross   0.57
+ 3  1        all     0.73
+ 4  1        single  0.86
+ 5  1        cross   0.6
+ 6  2        all     0.755
+ 7  2        single  0.89
+ 8  2        cross   0.62
+ 9  3        all     0.69
+10  3        single  0.84
+11  3        cross   0.54
+12  Average  all     0.725
+13  Average  single  0.8675
+14  Average  cross   0.5825
+--  -------  ------  ------
+[2026-08-17 22:54:15] INFO - vlmeval.__main__: Run Summary Report:
+[2026-08-17 22:54:15] INFO - vlmeval.__main__: 
+benchmark    infer_fail_rate    judge_fail_rate    primary_metric       primary_metric_value  skip_reason    eval_error
+-----------  -----------------  -----------------  -----------------  ----------------------  -------------  ------------
+HRBench8K    0.00% (0/800)      0.00% (0/800)      type=all|accuracy                   0.725  -              -

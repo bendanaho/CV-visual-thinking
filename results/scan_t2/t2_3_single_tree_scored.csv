@@ -1,0 +1,801 @@
+index,category,cycle_category,answer,stage1_output,image_size,output,answer_tsv,question,A,B,C,D,opt_rule,hit_rule,opt_final,judge_log,hit
+0,single,0,A,,"[4032, 4032]",A,A,What is the number displayed above the entrance where the woman is standing?,27B,37B,27D,27E,A,1,A,,1
+2,single,2,C,,"[4032, 4032]",C,C,What is the number displayed above the entrance where the woman is standing?,27E,27D,27B,37B,C,1,C,,1
+4,single,0,A,,"[4032, 4032]",A,A,What is the color of the mailbox?,Blue,Red,Green,Black,A,1,A,,1
+6,single,2,C,,"[4032, 4032]",C,C,What is the color of the mailbox?,Green,Black,Blue,Red,C,1,C,,1
+8,cross,0,A,,"[4032, 4032]",A,A,Is the mailbox on the left or right side of the woman?,Right,Directly above,In front,Left,A,1,A,,1
+10,cross,2,C,,"[4032, 4032]",C,C,Is the mailbox on the left or right side of the woman?,Directly above,In front,Right,Left,C,1,C,,1
+12,single,0,A,,"[4032, 4032]",A,A,What is written on the white board in front of the girl in purple shorts?,ELEVATE,ELEVATE.,ELVTE,CeVaY,A,1,A,,1
+14,single,2,C,,"[4032, 4032]",A,C,What is written on the white board in front of the girl in purple shorts?,ELEVATE.,ELVTE,ELEVATE,CeVaY,A,0,A,,0
+16,single,0,A,,"[4032, 4032]",A,A,What is the text written on the blue golf ball holder?,NEW MEXICO MUTUAL,NEW YORK MUTUAL,MUTUAL INSURANCE,NEW MEXICO INSURANCE,A,1,A,,1
+18,single,2,C,,"[4032, 4032]",C,C,What is the text written on the blue golf ball holder?,MUTUAL INSURANCE,NEW MEXICO INSURANCE,NEW MEXICO MUTUAL,NEW YORK MUTUAL,C,1,C,,1
+20,single,0,A,,"[4032, 4032]",A,A,What is the color of the golf ball holder?,Blue,Red,Black,White,A,1,A,,1
+22,single,2,C,,"[4032, 4032]",C,C,What is the color of the golf ball holder?,Black,Red,Blue,White,C,1,C,,1
+24,single,0,A,,"[4032, 4032]",A,A,What is the license plate number of the car?,RK 879,RK 789,PK 879,RK 876,A,1,A,,1
+26,single,2,C,,"[4032, 4032]",C,C,What is the license plate number of the car?,RK 876,RK 789,RK 879,PK 879,C,1,C,,1
+28,cross,0,A,,"[4032, 4032]",A,A,Which side of the car is the person sitting on?,Front (hood),Driver's side,Passenger's side,Back (trunk),A,1,A,,1
+30,cross,2,C,,"[4032, 4032]",D,C,Which side of the car is the person sitting on?,Back (trunk),Driver's side,Front (hood),Passenger's side,D,0,D,,0
+32,cross,0,A,,"[4032, 3827]",A,A,Where is the water bottle placed relative to the person in the image?,On the right side,On the left side,Behind the person,In front of the person,A,1,A,,1
+34,cross,2,C,,"[4032, 3827]",C,C,Where is the water bottle placed relative to the person in the image?,On the left side,In front of the person,On the right side,Behind the person,C,1,C,,1
+36,single,0,A,,"[4032, 4032]",A,A,Which brand is mentioned on the black rectangular device located at the left of the image?,Insignia,Samsung,Apple,Sony,A,1,A,,1
+38,single,2,C,,"[4032, 4032]",C,C,Which brand is mentioned on the black rectangular device located at the left of the image?,Samsung,Apple,Insignia,Sony,C,1,C,,1
+40,single,0,A,,"[4032, 4032]",A,A,What is the text written above the logo on the jacket's sleeve?,epio MIX,epog MIX,epoc MIX,epig MIX,A,1,A,,1
+42,single,2,C,,"[4032, 4032]",A,C,What is the text written above the logo on the jacket's sleeve?,epog MIX,epoc MIX,epio MIX,epig MIX,A,0,A,,0
+44,single,0,A,,"[4032, 4032]",A,A,What type of gloves is the person in the background wearing?,White gloves,Red gloves,Black gloves,Blue gloves,A,1,A,,1
+46,single,2,C,,"[4032, 4032]",C,C,What type of gloves is the person in the background wearing?,Black gloves,Red gloves,White gloves,Blue gloves,C,1,C,,1
+48,cross,0,A,,"[4032, 4032]",B,A,Where is the person standing in relation to the recycle bin?,In front of the recycle bin,Behind the recycle bin,To the right of the recycle bin,To the left of the recycle bin,B,0,B,,0
+50,cross,2,C,,"[4032, 4032]",D,C,Where is the person standing in relation to the recycle bin?,To the right of the recycle bin,To the left of the recycle bin,In front of the recycle bin,Behind the recycle bin,D,0,D,,0
+52,single,0,A,,"[4032, 4032]",A,A,What is the number written on the sign visible in the background of the image?,08-26,08-28,09-27,07-25,A,1,A,,1
+54,single,2,C,,"[4032, 4032]",C,C,What is the number written on the sign visible in the background of the image?,08-28,09-27,08-26,07-25,C,1,C,,1
+56,single,0,A,,"[4032, 4032]",A,A,What is the color of the sign in the image?,Yellow and white,White and red,Yellow and green,Green and white,A,1,A,,1
+58,single,2,C,,"[4032, 4032]",C,C,What is the color of the sign in the image?,White and red,Green and white,Yellow and white,Yellow and green,C,1,C,,1
+60,single,0,A,,"[4032, 4032]",A,A,What is the color of the umbrella?,Blue,Black,Green,Red,A,1,A,,1
+62,single,2,C,,"[4032, 4032]",C,C,What is the color of the umbrella?,Green,Red,Blue,Black,C,1,C,,1
+64,single,0,A,,"[4032, 4032]",A,A,What is the title of the framed poster visible in the image?,Ely Diocese,Ely Division,Ely Diocess,Ely Cathedral,A,1,A,,1
+66,single,2,C,,"[4032, 4032]",C,C,What is the title of the framed poster visible in the image?,Ely Diocess,Ely Division,Ely Diocese,Ely Cathedral,C,1,C,,1
+68,single,0,A,,"[4032, 4032]",A,A,What is the name of the barge on the left side of the image?,PETER LIND,PETER LUND,PETER LING,PETER LEND,A,1,A,,1
+70,single,2,C,,"[4032, 4032]",C,C,What is the name of the barge on the left side of the image?,PETER LUND,PETER LEND,PETER LIND,PETER LING,C,1,C,,1
+72,single,0,A,,"[4032, 4032]",A,A,"What color is the neon ""OPEN"" sign hanging above the items for sale?",Red and blue,Blue and green,Yellow and green,White and blue,A,1,A,,1
+74,single,2,C,,"[4032, 4032]",C,C,"What color is the neon ""OPEN"" sign hanging above the items for sale?",White and blue,Yellow and green,Red and blue,Blue and green,C,1,C,,1
+76,single,0,A,,"[4032, 4032]",A,A,What is written on the road sign directly below the American flag?,ONE WAY,NO ENTRY,ONE KIT,ONE KEY,A,1,A,,1
+78,single,2,C,,"[4032, 4032]",C,C,What is written on the road sign directly below the American flag?,ONE KIT,ONE KEY,ONE WAY,NO ENTRY,C,1,C,,1
+80,single,0,A,,"[4032, 4032]",A,A,What is the name or number written on the front of the train?,460 112-6,460 024-2,460 042-4,460 040-4,A,1,A,,1
+82,single,2,C,,"[4032, 4032]",C,C,What is the name or number written on the front of the train?,460 040-4,460 042-4,460 112-6,460 024-2,C,1,C,,1
+84,cross,0,A,,"[4032, 4032]",D,A,How many dogs are being walked in the image?,Four,Five,Two,Three,D,0,D,,0
+86,cross,2,C,,"[4032, 4032]",B,C,How many dogs are being walked in the image?,Five,Three,Four,Two,B,0,B,,0
+88,single,0,A,,"[4032, 2304]",B,A,What's color of the bike in the image?,Yellow,Black,Red,Blue,B,0,B,,0
+90,single,2,C,,"[4032, 2304]",A,C,What's color of the bike in the image?,Black,Blue,Yellow,Red,A,0,A,,0
+92,single,0,A,,"[4032, 2304]",A,A,Tell me the shape of the signboard attached to the building?,Rectangular,Oval,Triangular,Circular,A,1,A,,1
+94,single,2,C,,"[4032, 2304]",C,C,Tell me the shape of the signboard attached to the building?,Oval,Triangular,Rectangular,Circular,C,1,C,,1
+96,single,0,A,,"[4032, 2304]",A,A,What's the text written on the signboard in the image?,frankfurter botschaft,frankfurt botshaft,frankfurt botschaft,frankfurter botshaft,A,1,A,,1
+98,single,2,C,,"[4032, 2304]",C,C,What's the text written on the signboard in the image?,frankfurt botshaft,frankfurter botshaft,frankfurter botschaft,frankfurt botschaft,C,1,C,,1
+100,cross,0,A,,"[4032, 2304]",A,A,What's the relative position of the orange building compared to the cylindrical green building?,To the left,Behind,Directly in front,To the right,A,1,A,,1
+102,cross,2,C,,"[4032, 2304]",C,C,What's the relative position of the orange building compared to the cylindrical green building?,Behind,To the right,To the left,Directly in front,C,1,C,,1
+104,single,0,A,,"[4032, 1612]",A,A,What is the name of the place mentioned on the signboard above the left door?,ABRI PATAUD,ABRI PATEAU,ABRI PATARD,ABRI PRATARD,A,1,A,,1
+106,single,2,C,,"[4032, 1612]",C,C,What is the name of the place mentioned on the signboard above the left door?,ABRI PATARD,ABRI PRATARD,ABRI PATAUD,ABRI PATEAU,C,1,C,,1
+108,single,0,A,,"[4032, 1612]",C,A,What color is the backpack carried by the man wearing a yellow shirt?,Blue,Green,Black,Red,C,0,C,,0
+110,single,2,C,,"[4032, 1612]",A,C,What color is the backpack carried by the man wearing a yellow shirt?,Black,Red,Blue,Green,A,0,A,,0
+112,cross,0,A,,"[4032, 1612]",A,A,On which side of the man wearing a yellow shirt is the girl wearing a blue top sitting?,Left,Directly in front,Right,Behind,A,1,A,,1
+114,cross,2,C,,"[4032, 1612]",C,C,On which side of the man wearing a yellow shirt is the girl wearing a blue top sitting?,Right,Behind,Left,Directly in front,C,1,C,,1
+116,single,0,A,,"[4032, 2188]",D,A,What is the time shown on the clock?,Approximately 11:00,Approximately 12:15,Approximately 12:00,Approximately 11:10,D,0,D,,0
+118,single,2,C,,"[4032, 2188]",D,C,What is the time shown on the clock?,Approximately 12:00,Approximately 12:15,Approximately 11:00,Approximately 11:10,D,0,D,,0
+120,cross,0,A,,"[4032, 2188]",D,A,Which direction is the river flowing relative to the clock tower?,To the right,Towards the clock tower,To the left,Away from the clock tower,D,0,D,,0
+122,cross,2,C,,"[4032, 2188]",D,C,Which direction is the river flowing relative to the clock tower?,Away from the clock tower,To the left,To the right,Towards the clock tower,D,0,D,,0
+124,cross,0,A,,"[4032, 4032]",B,A,What's located in the middle of the water?,A small island with a tree,A small island with a statue,A small island with a bench,A small island with a gazebo,B,0,B,,0
+126,cross,2,C,,"[4032, 4032]",D,C,What's located in the middle of the water?,A small island with a bench,A small island with a gazebo,A small island with a tree,A small island with a statue,D,0,D,,0
+128,single,0,A,,"[4032, 4032]",A,A,What is the speed limit indicated by the sign in the image?,20 km/h,15 km/h,30 km/h,25 km/h,A,1,A,,1
+130,single,2,C,,"[4032, 4032]",C,C,What is the speed limit indicated by the sign in the image?,15 km/h,30 km/h,20 km/h,25 km/h,C,1,C,,1
+132,single,0,A,,"[4032, 4032]",A,A,What is the year inscribed on the sundial?,1762,1768,1752,1782,A,1,A,,1
+134,single,2,C,,"[4032, 4032]",C,C,What is the year inscribed on the sundial?,1782,1768,1762,1752,C,1,C,,1
+136,single,0,A,,"[4032, 4032]",A,A,What is the message written on the sign?,KHU VUC NGUY HIEM KHONG NHAY,KHU VUC NGUY HIEM KHONG NHAT,KHU VUC AN TOAN KHONG NHAY,KHU VUC NGUY HIEM KHONA NHAT,A,1,A,,1
+138,single,2,C,,"[4032, 4032]",C,C,What is the message written on the sign?,KHU VUC AN TOAN KHONG NHAY,KHU VUC NGUY HIEM KHONG NHAT,KHU VUC NGUY HIEM KHONG NHAY,KHU VUC NGUY HIEM KHONA NHAT,C,1,C,,1
+140,single,0,A,,"[4032, 4032]",B,A,What are the hazard numbers displayed on the left side storage container's label?,"1,3",1,"1,2","2,3",B,0,B,,0
+142,single,2,C,,"[4032, 4032]",D,C,What are the hazard numbers displayed on the left side storage container's label?,"2,3","1,2","1,3",1,D,0,D,,0
+144,single,0,A,,"[4032, 4032]",B,A,"What is the color of the ""1"" on the left side hazard label of the storage container?",Yellow,Red,Green,Blue,B,0,B,,0
+146,single,2,C,,"[4032, 4032]",D,C,"What is the color of the ""1"" on the left side hazard label of the storage container?",Blue,Green,Yellow,Red,D,0,D,,0
+148,single,0,A,,"[4032, 4032]",A,A,What's the color of the Surveillance camera?,Off-White,Blue,there is no Surveillance camera,Red,A,1,A,,1
+150,single,2,C,,"[4032, 4032]",C,C,What's the color of the Surveillance camera?,Blue,Red,Off-White,there is no Surveillance camera,C,1,C,,1
+152,single,0,A,,"[4032, 4032]",A,A,What's the text written on the sign attached to the wall of building?,Rue Saint-Paul,Rue Saint-Jean,Rue Sainte-Marie,Rue Saint-Pierre,A,1,A,,1
+154,single,2,C,,"[4032, 4032]",C,C,What's the text written on the sign attached to the wall of building?,Rue Saint-Pierre,Rue Sainte-Marie,Rue Saint-Paul,Rue Saint-Jean,C,1,C,,1
+156,single,0,A,,"[4032, 4032]",A,A,What's the color of the car?,Red,Green,Yellow,Black,A,1,A,,1
+158,single,2,C,,"[4032, 4032]",C,C,What's the color of the car?,Green,Black,Red,Yellow,C,1,C,,1
+160,single,0,A,,"[4032, 4032]",A,A,What color is the girl's shirt?,Pink,Yellow,White,Blue,A,1,A,,1
+162,single,2,C,,"[4032, 4032]",C,C,What color is the girl's shirt?,White,Yellow,Pink,Blue,C,1,C,,1
+164,single,0,A,,"[4032, 4032]",A,A,What's color of the car?,White,Pink,Blue,Yellow,A,1,A,,1
+166,single,2,C,,"[4032, 4032]",C,C,What's color of the car?,Yellow,Pink,White,Blue,C,1,C,,1
+168,single,0,A,,"[4032, 4032]",A,A,What's the primary color of the person's clothing in the image?,Blue,White,Green,Yellow,A,1,A,,1
+170,single,2,C,,"[4032, 4032]",C,C,What's the primary color of the person's clothing in the image?,Green,Yellow,Blue,White,C,1,C,,1
+172,single,0,A,,"[4032, 4032]",A,A,What's the color of the flag in the image?,"Blue, white and red",Black and white,"Black, white and red",Black and red,A,1,A,,1
+174,single,2,C,,"[4032, 4032]",C,C,What's the color of the flag in the image?,Black and red,Black and white,"Blue, white and red","Black, white and red",C,1,C,,1
+176,single,0,A,,"[2419, 4032]",A,A,What street is indicated by the sign on the pole near the center bottom of the image?,MICHIGAN,MACHLGUN,MICHIGUN,MACHIGAN,A,1,A,,1
+178,single,2,C,,"[2419, 4032]",C,C,What street is indicated by the sign on the pole near the center bottom of the image?,MACHLGUN,MICHIGUN,MICHIGAN,MACHIGAN,C,1,C,,1
+180,single,0,A,,"[4032, 4032]",B,A,What's the number written on the boat?,15,5,10,25,B,0,B,,0
+182,single,2,C,,"[4032, 4032]",D,C,What's the number written on the boat?,25,10,15,5,D,0,D,,0
+184,single,0,A,,"[4032, 4032]",A,A,What color is the shirt worn by the person in the image?,Blue,Red,Green,Yellow,A,1,A,,1
+186,single,2,C,,"[4032, 4032]",C,C,What color is the shirt worn by the person in the image?,Red,Yellow,Blue,Green,C,1,C,,1
+188,single,0,A,,"[4032, 4032]",A,A,What's color of the flag?,White,Yellow,Red,Blue,A,1,A,,1
+190,single,2,C,,"[4032, 4032]",C,C,What's color of the flag?,Blue,Yellow,White,Red,C,1,C,,1
+192,single,0,A,,"[4032, 4032]",A,A,What's the color of the uniform of the figurine on the shelf?,White,Green,Blue,Red,A,1,A,,1
+194,single,2,C,,"[4032, 4032]",C,C,What's the color of the uniform of the figurine on the shelf?,Blue,Red,White,Green,C,1,C,,1
+196,single,0,A,,"[4032, 4032]",A,A,What's the color of the visible vehicle in the image?,White,Red,Black,Blue,A,1,A,,1
+198,single,2,C,,"[4032, 4032]",C,C,What's the color of the visible vehicle in the image?,Blue,Black,White,Red,C,1,C,,1
+200,single,0,A,,"[4032, 4032]",A,A,What's the color of the climber's hat?,Red,Blue,Black,White,A,1,A,,1
+202,single,2,C,,"[4032, 4032]",C,C,What's the color of the climber's hat?,Black,Blue,Red,White,C,1,C,,1
+204,single,0,A,,"[4032, 4032]",A,A,What's the color of the trailer?,Orange,Black,White,Blue,A,1,A,,1
+206,single,2,C,,"[4032, 4032]",C,C,What's the color of the trailer?,White,Blue,Orange,Black,C,1,C,,1
+208,single,0,A,,"[4032, 4032]",A,A,What's the phone number written on the boat?,0905 87 38 38,0905 87 36 38,0905 87 39 38,0905 87 38 28,A,1,A,,1
+210,single,2,C,,"[4032, 4032]",C,C,What's the phone number written on the boat?,0905 87 38 28,0905 87 39 38,0905 87 38 38,0905 87 36 38,C,1,C,,1
+212,single,0,A,,"[4032, 4032]",A,A,What's the color of the motorcycle?,Red,Green,Yellow,White,A,1,A,,1
+214,single,2,C,,"[4032, 4032]",C,C,What's the color of the motorcycle?,Yellow,White,Red,Green,C,1,C,,1
+216,single,0,A,,"[4032, 4032]",A,A,What is the title of the book displayed prominently on the stand?,Holy Bible,Book of Common Prayer,Winchester Psalter,Hymnal,A,1,A,,1
+218,single,2,C,,"[4032, 4032]",C,C,What is the title of the book displayed prominently on the stand?,Book of Common Prayer,Winchester Psalter,Holy Bible,Hymnal,C,1,C,,1
+220,single,0,A,,"[4032, 4032]",A,A,What color are the flowers?,Purple,Red,Yellow,Blue,A,1,A,,1
+222,single,2,C,,"[4032, 4032]",C,C,What color are the flowers?,Yellow,Red,Purple,Blue,C,1,C,,1
+224,single,0,A,,"[4032, 2994]",A,A,What is the phone number listed on the building in the foreground?,206 441 5000,206 451 5000,206 444 5000,206 441 4000,A,1,A,,1
+226,single,2,C,,"[4032, 2994]",C,C,What is the phone number listed on the building in the foreground?,206 444 5000,206 441 4000,206 441 5000,206 451 5000,C,1,C,,1
+228,single,0,A,,"[4032, 4032]",A,A,What is the number written on the blue tag?,23,32,25,21,A,1,A,,1
+230,single,2,C,,"[4032, 4032]",C,C,What is the number written on the blue tag?,32,21,23,25,C,1,C,,1
+232,single,0,A,,"[4032, 4032]",A,A,What is the registration number of the boat?,TN-01-00026,TN-01-00216,TN-02-00056,TN-03-00026,A,1,A,,1
+234,single,2,C,,"[4032, 4032]",C,C,What is the registration number of the boat?,TN-01-00216,TN-02-00056,TN-01-00026,TN-03-00026,C,1,C,,1
+236,single,0,A,,"[4032, 4032]",A,A,What is the color of the flag flying on the top of the boat?,"Yellow, blue and red","Black, yellow and green","Green, white and red","Blue, white and red",A,1,A,,1
+238,single,2,C,,"[4032, 4032]",A,C,What is the color of the flag flying on the top of the boat?,"Black, yellow and green","Green, white and red","Yellow, blue and red","Blue, white and red",A,0,A,,0
+240,single,0,A,,"[4032, 4032]",A,A,What is the model number of the train shown in the image?,2001,3001,1002,4005,A,1,A,,1
+242,single,2,C,,"[4032, 4032]",C,C,What is the model number of the train shown in the image?,3001,1002,2001,4005,C,1,C,,1
+244,single,0,A,,"[4032, 4032]",A,A,What is the color of the shirt worn by the person in the image?,Blue,Black,Green,Red,A,1,A,,1
+246,single,2,C,,"[4032, 4032]",C,C,What is the color of the shirt worn by the person in the image?,Green,Red,Blue,Black,C,1,C,,1
+248,single,0,A,,"[4032, 4032]",A,A,What is written on the black and white sign above the parking garage entrance?,Public Parking,Loading Zone,No Entry,Reserved Parking,A,1,A,,1
+250,single,2,C,,"[4032, 4032]",C,C,What is written on the black and white sign above the parking garage entrance?,No Entry,Reserved Parking,Public Parking,Loading Zone,C,1,C,,1
+252,single,0,A,,"[4032, 4032]",A,A,What is the license plate number of the vehicle in the image?,V-223-LV,V-322-LV,V-224-LV,V-223-LW,A,1,A,,1
+254,single,2,C,,"[4032, 4032]",C,C,What is the license plate number of the vehicle in the image?,V-223-LW,V-224-LV,V-223-LV,V-322-LV,C,1,C,,1
+256,cross,0,A,,"[4032, 4032]",D,A,What is the position of the person relative to the car?,Top left,Behind the car,bottom right,On the right,D,0,D,,0
+258,cross,2,C,,"[4032, 4032]",D,C,What is the position of the person relative to the car?,Behind the car,On the right,Top left,bottom right,D,0,D,,0
+260,single,0,A,,"[4032, 4032]",A,A,What is the color of the car in the image?,Black,Green,No car in the image,Red,A,1,A,,1
+262,single,2,C,,"[4032, 4032]",C,C,What is the color of the car in the image?,Green,Red,Black,No car in the image,C,1,C,,1
+264,single,0,A,,"[4032, 4032]",A,A,What is the color of the pants worn by the person in the image?,Black,No person in the image,Blue,Red,A,1,A,,1
+266,single,2,C,,"[4032, 4032]",C,C,What is the color of the pants worn by the person in the image?,Red,Blue,Black,No person in the image,C,1,C,,1
+268,single,0,A,,"[4032, 4032]",A,A,What is the color of the flag?,"Red, yellow and green","Blue, yellow and red","Red, white and green","Green, white and red",A,1,A,,1
+270,single,2,C,,"[4032, 4032]",A,C,What is the color of the flag?,"Blue, yellow and red","Red, white and green","Red, yellow and green","Green, white and red",A,0,A,,0
+272,single,0,A,,"[4032, 4032]",A,A,What is the color of the trash can?,Black,Blue,Yellow,White,A,1,A,,1
+274,single,2,C,,"[4032, 4032]",C,C,What is the color of the trash can?,Yellow,White,Black,Blue,C,1,C,,1
+276,single,0,A,,"[4032, 4032]",A,A,What's the color of the dog?,Black and white,Yellow and green,Pink,Green and red,A,1,A,,1
+278,single,2,C,,"[4032, 4032]",C,C,What's the color of the dog?,Green and red,Yellow and green,Black and white,Pink,C,1,C,,1
+280,single,0,A,,"[4032, 4032]",C,A,What are the letters written on the green trash bin?,VP,VD,GP,VA,C,0,C,,0
+282,single,2,C,,"[4032, 4032]",C,C,What are the letters written on the green trash bin?,GP,VA,VP,VD,C,1,C,,1
+284,single,0,A,,"[4032, 4032]",C,A,What direction arrows are shown on the black sign?,Two left arrows,Two right arrows,No arrows,Both left and right arrows,C,0,C,,0
+286,single,2,C,,"[4032, 4032]",B,C,What direction arrows are shown on the black sign?,Two right arrows,No arrows,Two left arrows,Both left and right arrows,B,0,B,,0
+288,single,0,A,,"[4032, 4032]",A,A,What text is written at the center of the black sign?,ISTRE.PULA,ISPRS.PULV,ISTRR.PUIA,ISPRS.PUSH,A,1,A,,1
+290,single,2,C,,"[4032, 4032]",C,C,What text is written at the center of the black sign?,ISPRS.PUSH,ISPRS.PULV,ISTRE.PULA,ISTRR.PUIA,C,1,C,,1
+292,single,0,A,,"[4032, 4032]",A,A,What's the number on the rectangular white sign?,3,8,1,5,A,1,A,,1
+294,single,2,C,,"[4032, 4032]",C,C,What's the number on the rectangular white sign?,1,5,3,8,C,1,C,,1
+296,single,0,A,,"[4032, 4032]",A,A,Tell me the text on the white building.,"The text on the white building is ""DB""","The text on the white building is ""AB""","The text on the white building is ""DE""","The text on the white building is ""CB""",A,1,A,,1
+298,single,2,C,,"[4032, 4032]",C,C,Tell me the text on the white building.,"The text on the white building is ""AB""","The text on the white building is ""CB""","The text on the white building is ""DB""","The text on the white building is ""DE""",C,1,C,,1
+300,single,0,A,,"[4032, 4032]",A,A,Which building has a red and white striped antenna on its top?,The building with the Helaba logo,The building with the DB logo,The building with the Deutsche Bank logo,The building with the Commerzbank logo,A,1,A,,1
+302,single,2,C,,"[4032, 4032]",C,C,Which building has a red and white striped antenna on its top?,The building with the Deutsche Bank logo,The building with the Commerzbank logo,The building with the Helaba logo,The building with the DB logo,C,1,C,,1
+304,single,0,A,,"[4032, 4032]",A,A,What is the material of the ceiling beams in the room?,Wood,Plastic,Stone,Metal,A,1,A,,1
+306,single,2,C,,"[4032, 4032]",C,C,What is the material of the ceiling beams in the room?,Metal,Stone,Wood,Plastic,C,1,C,,1
+308,cross,0,A,,"[4032, 4032]",A,A,Where is the small stone cairn located relative to the waterfall?,At the bottom right of the waterfall,In the middle of the waterfall,At the top of the waterfall,To the left of the waterfall,A,1,A,,1
+310,cross,2,C,,"[4032, 4032]",C,C,Where is the small stone cairn located relative to the waterfall?,To the left of the waterfall,In the middle of the waterfall,At the bottom right of the waterfall,At the top of the waterfall,C,1,C,,1
+312,cross,0,A,,"[4032, 4032]",A,A,What is hanging on the wall inside the house?,A piece of cloth,A picture frame,A clock,A hat,A,1,A,,1
+314,cross,2,C,,"[4032, 4032]",C,C,What is hanging on the wall inside the house?,A hat,A picture frame,A piece of cloth,A clock,C,1,C,,1
+316,single,0,A,,"[4032, 4032]",A,A,What is the object mounted on the wall in the background?,A notice,A clock,A mirror,A light,A,1,A,,1
+318,single,2,C,,"[4032, 4032]",A,C,What is the object mounted on the wall in the background?,A light,A clock,A notice,A mirror,A,0,A,,0
+320,single,0,A,,"[4032, 4032]",C,A,What is the color of the cup?,Brown,Blue,Red,Black,C,0,C,,0
+322,single,2,C,,"[4032, 4032]",C,C,What is the color of the cup?,Black,Red,Brown,Blue,C,1,C,,1
+324,single,0,A,,"[4032, 4032]",A,A,What is the primary material of the cup lying on the ground?,Cardboard,Metal,Plastic,Glass,A,1,A,,1
+326,single,2,C,,"[4032, 4032]",C,C,What is the primary material of the cup lying on the ground?,Glass,Metal,Cardboard,Plastic,C,1,C,,1
+328,single,0,A,,"[4032, 4032]",A,A,What is the object located in the center of the grassy area?,A statue,A tree,A rockery,A fountain,A,1,A,,1
+330,single,2,C,,"[4032, 4032]",C,C,What is the object located in the center of the grassy area?,A fountain,A tree,A statue,A rockery,C,1,C,,1
+332,single,0,A,,"[4032, 4032]",D,A,What is the direction indicated on the sign pointing towards Zaragoza?,Straight,Left,Downward,Right,D,0,D,,0
+334,single,2,C,,"[4032, 4032]",A,C,What is the direction indicated on the sign pointing towards Zaragoza?,Right,Left,Straight,Downward,A,0,A,,0
+336,single,0,A,,"[4032, 4032]",D,A,What is the direction indicated on the sign pointing towards Alocén?,Left,Downward,Straight,Right,D,0,D,,0
+338,single,2,C,,"[4032, 4032]",B,C,What is the direction indicated on the sign pointing towards Alocén?,Straight,Right,Left,Downward,B,0,B,,0
+340,single,0,A,,"[4032, 4032]",A,A,What color is the car?,White,Black,Blue,Red,A,1,A,,1
+342,single,2,C,,"[4032, 4032]",C,C,What color is the car?,Blue,Red,White,Black,C,1,C,,1
+344,single,0,A,,"[4032, 4032]",A,A,What is the speed limit indicated on the sign in the image?,30 km/h,40 km/h,60 km/h,20 km/h,A,1,A,,1
+346,single,2,C,,"[4032, 4032]",C,C,What is the speed limit indicated on the sign in the image?,20 km/h,60 km/h,30 km/h,40 km/h,C,1,C,,1
+348,single,0,A,,"[4032, 4032]",A,A,What is the color of the flag?,Red,Blue,Black,White,A,1,A,,1
+350,single,2,C,,"[4032, 4032]",C,C,What is the color of the flag?,Black,Blue,Red,White,C,1,C,,1
+352,single,0,A,,"[4032, 4032]",A,A,What is the name written on the boat?,GONDOLA,GENDOLA,GENDALA,GODOLA,A,1,A,,1
+354,single,2,C,,"[4032, 4032]",C,C,What is the name written on the boat?,GODOLA,GENDALA,GONDOLA,GENDOLA,C,1,C,,1
+356,single,0,A,,"[4032, 4032]",A,A,What is the speed limit indicated by the sign?,30 km/h,60 km/h,50 km/h,20 km/h,A,1,A,,1
+358,single,2,C,,"[4032, 4032]",C,C,What is the speed limit indicated by the sign?,50 km/h,20 km/h,30 km/h,60 km/h,C,1,C,,1
+360,single,0,A,,"[4032, 4032]",A,A,What is the name written on the front of the boat?,Freedom,Independence,Froodom,Liberty,A,1,A,,1
+362,single,2,C,,"[4032, 4032]",C,C,What is the name written on the front of the boat?,Independence,Liberty,Freedom,Froodom,C,1,C,,1
+364,single,0,A,,"[4032, 4032]",A,A,What is the color of the flag?,Red and white,Green and red,Blue and white,Yellow and black,A,1,A,,1
+366,single,2,C,,"[4032, 4032]",C,C,What is the color of the flag?,Green and red,Blue and white,Red and white,Yellow and black,C,1,C,,1
+368,cross,0,A,,"[4032, 1958]",A,A,What is the position of the Royal Albert Hall relative to the bus?,To the left of the bus,Directly behind the bus,In front of the bus,To the right of the bus,A,1,A,,1
+370,cross,2,C,,"[4032, 1958]",C,C,What is the position of the Royal Albert Hall relative to the bus?,To the right of the bus,Directly behind the bus,To the left of the bus,In front of the bus,C,1,C,,1
+372,cross,0,A,,"[4032, 1382]",A,A,Where are the houses located relative to the tea fields?,At the top right corner,In the bottom center,At the top left corner,In the middle of the tea fields,A,1,A,,1
+374,cross,2,C,,"[4032, 1382]",C,C,Where are the houses located relative to the tea fields?,In the bottom center,In the middle of the tea fields,At the top right corner,At the top left corner,C,1,C,,1
+376,cross,0,A,,"[4032, 1843]",A,A,What is the relative position of the white truck compared to the trams in the image?,To the right of the trams,To the left of the trams,Bottom of the trams,In top of the trams,A,1,A,,1
+378,cross,2,C,,"[4032, 1843]",C,C,What is the relative position of the white truck compared to the trams in the image?,To the left of the trams,In top of the trams,To the right of the trams,Bottom of the trams,C,1,C,,1
+380,cross,0,A,,"[4032, 4032]",B,A,What is the relative position of the red car compared to the black car?,To the right of the black car,To the left of the black car,Behind the black car,In front of the black car,B,0,B,,0
+382,cross,2,C,,"[4032, 4032]",A,C,What is the relative position of the red car compared to the black car?,To the left of the black car,Behind the black car,To the right of the black car,In front of the black car,A,0,A,,0
+384,cross,0,A,,"[4032, 2304]",C,A,What is the relative position of the pink banner compared to the green trash bin?,To the left and slightly behind the green trash bin,Directly above the green trash bin,To the right and slightly in front of the green trash bin,To the left and slightly in front of the green trash bin,C,0,C,,0
+386,cross,2,C,,"[4032, 2304]",D,C,What is the relative position of the pink banner compared to the green trash bin?,To the left and slightly in front of the green trash bin,Directly above the green trash bin,To the left and slightly behind the green trash bin,To the right and slightly in front of the green trash bin,D,0,D,,0
+388,cross,0,A,,"[4032, 4032]",B,A,What is the relative position of the person in light brown hat compared to the person wearing pink shirt?,To the left of the person wearing the pink shirt,To the right and slightly behind the person wearing the pink shirt,Directly in front of the person wearing pink shirt,To the right of the person wearing pink shirt,B,0,B,,0
+390,cross,2,C,,"[4032, 4032]",D,C,What is the relative position of the person in light brown hat compared to the person wearing pink shirt?,To the right of the person wearing pink shirt,Directly in front of the person wearing pink shirt,To the left of the person wearing the pink shirt,To the right and slightly behind the person wearing the pink shirt,D,0,D,,0
+392,cross,0,A,,"[4032, 2147]",A,A,What is the relative position of the white car compared to the large white building?,To the left and behind the large white building,To the left and in front of the large white building,To the right and behind the large white building,To the right and in front of the large white building,A,1,A,,1
+394,cross,2,C,,"[4032, 2147]",B,C,What is the relative position of the white car compared to the large white building?,To the right and in front of the large white building,To the left and in front of the large white building,To the left and behind the large white building,To the right and behind the large white building,B,0,B,,0
+396,cross,0,A,,"[4032, 1152]",A,A,What is the relative position of the black motorcycle compared to the silver car?,To the left of the silver car,Behind the silver car,To the right of the silver car,In front of the silver car,A,1,A,,1
+398,cross,2,C,,"[4032, 1152]",C,C,What is the relative position of the black motorcycle compared to the silver car?,In front of the silver car,Behind the silver car,To the left of the silver car,To the right of the silver car,C,1,C,,1
+400,cross,0,A,,"[4032, 1967]",A,A,What is the color of the flag on the left side?,"Black, red and yellow","Green, white and orange","Blue, white and red","Red, white and orange",A,1,A,,1
+402,cross,2,C,,"[4032, 1967]",C,C,What is the color of the flag on the left side?,"Green, white and orange","Red, white and orange","Black, red and yellow","Blue, white and red",C,1,C,,1
+404,cross,0,A,,"[4032, 4032]",C,A,What is the relative position of the small white building compared to the water?,To the right of the water,To the left of the water,Behind the water,In front of the water,C,0,C,,0
+406,cross,2,C,,"[4032, 4032]",B,C,What is the relative position of the small white building compared to the water?,To the left of the water,In front of the water,To the right of the water,Behind the water,B,0,B,,0
+408,cross,0,A,,"[4032, 4032]",C,A,How many computers are visible on the table?,Five computers,Three computers,Four computers,Two computers,C,0,C,,0
+410,cross,2,C,,"[4032, 4032]",B,C,How many computers are visible on the table?,Two computers,Four computers,Five computers,Three computers,B,0,B,,0
+412,cross,0,A,,"[4032, 4032]",A,A,What is the relative position of the American flag in the image?,To the left of the bear statue,Directly above the log,Near the center of the image,To the right of the bear statue,A,1,A,,1
+414,cross,2,C,,"[4032, 4032]",C,C,What is the relative position of the American flag in the image?,To the right of the bear statue,Directly above the log,To the left of the bear statue,Near the center of the image,C,1,C,,1
+416,cross,0,A,,"[4032, 2906]",A,A,"Where is the ""OPEN"" sign located in the image?","Near the center, under the roof",Above the entrance to the building,On the right side of the bear statue,On the left side of the bear statue,A,1,A,,1
+418,cross,2,C,,"[4032, 2906]",C,C,"Where is the ""OPEN"" sign located in the image?",On the right side of the bear statue,Above the entrance to the building,"Near the center, under the roof",On the left side of the bear statue,C,1,C,,1
+420,cross,0,A,,"[4032, 4032]",A,A,What is the position of the totem pole in relation to the bear statue?,To the left of the bear statue,To the right of the bear statue,Behind the bear statue,In front of the bear statue,A,1,A,,1
+422,cross,2,C,,"[4032, 4032]",C,C,What is the position of the totem pole in relation to the bear statue?,In front of the bear statue,Behind the bear statue,To the left of the bear statue,To the right of the bear statue,C,1,C,,1
+424,cross,0,A,,"[4032, 4032]",A,A,What is the direction of the overhead electric wires in relation to the train?,Parallel to the train,Perpendicular to the train,Diagonal to the train,Curved above the train,A,1,A,,1
+426,cross,2,C,,"[4032, 4032]",C,C,What is the direction of the overhead electric wires in relation to the train?,Diagonal to the train,Curved above the train,Parallel to the train,Perpendicular to the train,C,1,C,,1
+428,cross,0,A,,"[4032, 2721]",A,A,What is the relative position of the person in the red jacket compared to the large tree?,To the right of the large tree,In front of the large tree,To the left of the large tree,Behind the large tree,A,1,A,,1
+430,cross,2,C,,"[4032, 2721]",C,C,What is the relative position of the person in the red jacket compared to the large tree?,In front of the large tree,Behind the large tree,To the right of the large tree,To the left of the large tree,C,1,C,,1
+432,cross,0,A,,"[4032, 4032]",A,A,What type of structure is visible to the right of the image?,An elephant statue,A car,A bridge,A house,A,1,A,,1
+434,cross,2,C,,"[4032, 4032]",C,C,What type of structure is visible to the right of the image?,A car,A bridge,An elephant statue,A house,C,1,C,,1
+436,cross,0,A,,"[4032, 4032]",C,A,How many people are standing in front of the entrance of the building?,Four,Two,Five,Three,C,0,C,,0
+438,cross,2,C,,"[4032, 4032]",D,C,How many people are standing in front of the entrance of the building?,Three,Two,Four,Five,D,0,D,,0
+440,cross,0,A,,"[4032, 3055]",A,A,"Which tower is closer to the viewer, the left tower or the right tower?",The left tower,Both are equisdistant,The right tower,No tower here,A,1,A,,1
+442,cross,2,C,,"[4032, 3055]",C,C,"Which tower is closer to the viewer, the left tower or the right tower?",The right tower,No tower here,The left tower,Both are equisdistant,C,1,C,,1
+444,cross,0,A,,"[4032, 3415]",A,A,What is the building behind the statue?,District of Columbia Court of Appeals,White House,Supreme Court,Capitol Building,A,1,A,,1
+446,cross,2,C,,"[4032, 3415]",C,C,What is the building behind the statue?,Capitol Building,Supreme Court,District of Columbia Court of Appeals,White House,C,1,C,,1
+448,cross,0,A,,"[4032, 4032]",A,A,Where is the statue located in the image?,The statue is located on the right side of the image,The statue is located inside the colonnade,The statue is located in the center of the colonnade,The statue is located on the left side of the image,A,1,A,,1
+450,cross,2,C,,"[4032, 4032]",C,C,Where is the statue located in the image?,The statue is located on the left side of the image,The statue is located inside the colonnade,The statue is located on the right side of the image,The statue is located in the center of the colonnade,C,1,C,,1
+452,cross,0,A,,"[4032, 4032]",B,A,What is the object directly to the right of the main entrance of the church?,A statue of a saint,A lamp post,A window,A dog,B,0,B,,0
+454,cross,2,C,,"[4032, 4032]",B,C,What is the object directly to the right of the main entrance of the church?,A window,A lamp post,A statue of a saint,A dog,B,0,B,,0
+456,cross,0,A,,"[4032, 4032]",A,A,In which direction is the child in the foreground running on the bridge?,Away from the camera,Towards the camera,No child in the image,Sideways,A,1,A,,1
+458,cross,2,C,,"[4032, 4032]",C,C,In which direction is the child in the foreground running on the bridge?,Sideways,No child in the image,Away from the camera,Towards the camera,C,1,C,,1
+460,cross,0,A,,"[4032, 4032]",A,A,What is the relative position of the person compared to the building?,The person is located to the right of the building,The person is in front of the building,No person in the image,The person is located to the left of the building,A,1,A,,1
+462,cross,2,C,,"[4032, 4032]",C,C,What is the relative position of the person compared to the building?,The person is in front of the building,No person in the image,The person is located to the right of the building,The person is located to the left of the building,C,1,C,,1
+464,cross,0,A,,"[4032, 4032]",A,A,What is located to the right of the main house in the image?,A smaller building,A boat,A car,A large tree,A,1,A,,1
+466,cross,2,C,,"[4032, 4032]",C,C,What is located to the right of the main house in the image?,A boat,A large tree,A smaller building,A car,C,1,C,,1
+468,cross,0,A,,"[4032, 4032]",A,A,Where is the clock located in the room?,On the wall to the right of the main seating area,No clock in the room,Above the main seating area,On the wall to the left of the main seating area,A,1,A,,1
+470,cross,2,C,,"[4032, 4032]",C,C,Where is the clock located in the room?,Above the main seating area,No clock in the room,On the wall to the right of the main seating area,On the wall to the left of the main seating area,C,1,C,,1
+472,cross,0,A,,"[4032, 1797]",A,A,"What is the relative position of the component labeled ""Sony"" compared to the component labeled ""Mavica""?",Right,Left,Above,Behind,A,1,A,,1
+474,cross,2,C,,"[4032, 1797]",C,C,"What is the relative position of the component labeled ""Sony"" compared to the component labeled ""Mavica""?",Left,Behind,Right,Above,C,1,C,,1
+476,single,0,A,,"[4032, 4032]",A,A,What is written on the parachute?,SWING,SWOOP,SPRING,SWIRL,A,1,A,,1
+478,single,2,C,,"[4032, 4032]",C,C,What is written on the parachute?,SWIRL,SPRING,SWING,SWOOP,C,1,C,,1
+480,single,0,A,,"[4032, 4032]",A,A,What is written on the parachute?,SWIRL,SWING,SWOOP,SPRING,A,1,A,,1
+482,single,2,C,,"[4032, 4032]",C,C,What is written on the parachute?,SWING,SWOOP,SWIRL,SPRING,C,1,C,,1
+484,single,0,A,,"[4032, 4032]",A,A,What is written on the parachute?,SWOOP,SWING,SPRING,SWIRL,A,1,A,,1
+486,single,2,C,,"[4032, 4032]",C,C,What is written on the parachute?,SWIRL,SWING,SWOOP,SPRING,C,1,C,,1
+488,single,0,A,,"[4032, 4032]",A,A,What is written on the parachute?,SPRING,SWIRL,SWING,SWOOP,A,1,A,,1
+490,single,2,C,,"[4032, 4032]",C,C,What is written on the parachute?,SWIRL,SWING,SPRING,SWOOP,C,1,C,,1
+492,single,0,A,,"[4032, 4032]",A,A,What word is visible on the suitcase?,Dally,Daily,Rally,Dolly,A,1,A,,1
+494,single,2,C,,"[4032, 4032]",C,C,What word is visible on the suitcase?,Dolly,Daily,Dally,Rally,C,1,C,,1
+496,single,0,A,,"[4032, 4032]",A,A,What word is visible on the suitcase?,Dolly,Rally,Daily,Dally,A,1,A,,1
+498,single,2,C,,"[4032, 4032]",C,C,What word is visible on the suitcase?,Dally,Daily,Dolly,Rally,C,1,C,,1
+500,single,0,A,,"[4032, 4032]",A,A,What word is written on the hang glider?,Windy,Cloudy,Stormy,Sunny,A,1,A,,1
+502,single,2,C,,"[4032, 4032]",A,C,What word is written on the hang glider?,Sunny,Cloudy,Windy,Stormy,A,0,A,,0
+504,single,0,A,,"[4032, 4032]",A,A,What word is written on the hang glider?,Cloudy,Windy,Sunny,Stormy,A,1,A,,1
+506,single,2,C,,"[4032, 4032]",C,C,What word is written on the hang glider?,Windy,Stormy,Cloudy,Sunny,C,1,C,,1
+508,single,0,A,,"[4032, 4032]",A,A,What word is written on the hang glider?,Sunny,Windy,Cloudy,Stormy,A,1,A,,1
+510,single,2,C,,"[4032, 4032]",C,C,What word is written on the hang glider?,Windy,Cloudy,Sunny,Stormy,C,1,C,,1
+512,single,0,A,,"[4032, 4032]",A,A,What word is written on the hang glider?,Stormy,Sunny,Windy,Cloudy,A,1,A,,1
+514,single,2,C,,"[4032, 4032]",C,C,What word is written on the hang glider?,Cloudy,Sunny,Stormy,Windy,C,1,C,,1
+516,single,0,A,,"[4032, 4032]",A,A,What is the license plate number of the car?,217722-ROMA,217722-ROM,21722-ROMA,217722-RMA,A,1,A,,1
+518,single,2,C,,"[4032, 4032]",C,C,What is the license plate number of the car?,217722-RMA,21722-ROMA,217722-ROMA,217722-ROM,C,1,C,,1
+520,cross,0,A,,"[4032, 3455]",A,A,Where is the bird positioned in relation to the car?,To the left side on the ground in front of the car,To the right side of the car,Behind the car,On top of the car,A,1,A,,1
+522,cross,2,C,,"[4032, 3455]",C,C,Where is the bird positioned in relation to the car?,On top of the car,Behind the car,To the left side on the ground in front of the car,To the right side of the car,C,1,C,,1
+524,single,0,A,,"[4032, 4032]",A,A,What is written inside the red rectangle on the sign?,"Muzium Tekstil Negara, National Textile Museum","Muzium Tekstil Negara, National Music Museum","Muzium Kebudayaan Negara, National Culture Museum","Muzium Kesenian Negara, National Art Museum",A,1,A,,1
+526,single,2,C,,"[4032, 4032]",C,C,What is written inside the red rectangle on the sign?,"Muzium Kesenian Negara, National Art Museum","Muzium Tekstil Negara, National Music Museum","Muzium Tekstil Negara, National Textile Museum","Muzium Kebudayaan Negara, National Culture Museum",C,1,C,,1
+528,single,0,A,,"[4032, 4032]",A,A,What is written inside the red rectangle on the sign?,AGRO BANK,AGRA BANK,AGRC BANK,AGRT BANK,A,1,A,,1
+530,single,2,C,,"[4032, 4032]",C,C,What is written inside the red rectangle on the sign?,AGRC BANK,AGRT BANK,AGRO BANK,AGRA BANK,C,1,C,,1
+532,cross,0,A,,"[4032, 4032]",A,A,Which direction is the taller white building in relation to the National Textile Museum?,Right,Above,Left,Behind,A,1,A,,1
+534,cross,2,C,,"[4032, 4032]",C,C,Which direction is the taller white building in relation to the National Textile Museum?,Left,Behind,Right,Above,C,1,C,,1
+536,single,0,A,,"[4032, 4032]",A,A,What word is written on the building to the left in the image?,family,house,five,office,A,1,A,,1
+538,single,2,C,,"[4032, 4032]",C,C,What word is written on the building to the left in the image?,house,office,family,five,C,1,C,,1
+540,cross,0,A,,"[4032, 1330]",A,A,What color is the car located to the right of the orange car in the image?,Yellow,Black,Red,Blue,A,1,A,,1
+542,cross,2,C,,"[4032, 1330]",C,C,What color is the car located to the right of the orange car in the image?,Red,Black,Yellow,Blue,C,1,C,,1
+544,cross,0,A,,"[4032, 4032]",A,A,What is the object placed directly in front of the bench on the left side of the image?,bicycle,trash can,car,scooter,A,1,A,,1
+546,cross,2,C,,"[4032, 4032]",C,C,What is the object placed directly in front of the bench on the left side of the image?,scooter,car,bicycle,trash can,C,1,C,,1
+548,cross,0,A,,"[4032, 4032]",A,A,How many people are seated at the table on the right side of the image where a woman in a striped shirt is standing?,Three people,Five people,Two people,Four people,A,1,A,,1
+550,cross,2,C,,"[4032, 4032]",C,C,How many people are seated at the table on the right side of the image where a woman in a striped shirt is standing?,Two people,Five people,Three people,Four people,C,1,C,,1
+552,cross,0,A,,"[4032, 4032]",A,A,What object can be seen inside the partially built brick structure?,A wooden box with flowers,A dog,A metal chair,A plastic bag,A,1,A,,1
+554,cross,2,C,,"[4032, 4032]",C,C,What object can be seen inside the partially built brick structure?,A plastic bag,A metal chair,A wooden box with flowers,A dog,C,1,C,,1
+556,cross,0,A,,"[4032, 616]",A,A,What is the position of the chair relative to the bicycles?,To the left of the bicycles,In front of the bicycles,Behind the bicycles,To the right of the bicycles,A,1,A,,1
+558,cross,2,C,,"[4032, 616]",C,C,What is the position of the chair relative to the bicycles?,To the right of the bicycles,In front of the bicycles,To the left of the bicycles,Behind the bicycles,C,1,C,,1
+560,cross,0,A,,"[4032, 4032]",D,A,How many bicycles are visible near the building's entrance?,Three,One,Four,Two,D,0,D,,0
+562,cross,2,C,,"[4032, 4032]",A,C,How many bicycles are visible near the building's entrance?,Two,Four,Three,One,A,0,A,,0
+564,cross,0,A,,"[4032, 4032]",A,A,What is the position of the car relative to the statue of lion?,To the left behind of statue of lion,Behind the statue of lion,To the right behind of statue of lion,In front of the statue of lion,A,1,A,,1
+566,cross,2,C,,"[4032, 4032]",D,C,What is the position of the car relative to the statue of lion?,To the right behind of statue of lion,In front of the statue of lion,To the left behind of statue of lion,Behind the statue of lion,D,0,D,,0
+568,cross,0,A,,"[4032, 3212]",A,A,What is the position of the car relative to the central tower of the building?,Left,In front of the building,Behind the building,Right,A,1,A,,1
+570,cross,2,C,,"[4032, 3212]",C,C,What is the position of the car relative to the central tower of the building?,Right,Behind the building,Left,In front of the building,C,1,C,,1
+572,cross,0,A,,"[4032, 4032]",A,A,What is the primary function of the object in the red circle?,To hold and dispense water for drinking,To store chemicals for laboratory use,To serve as a container for cooking oil,To be used as a decorative item,A,1,A,,1
+574,cross,2,C,,"[4032, 4032]",C,C,What is the primary function of the object in the red circle?,To store chemicals for laboratory use,To be used as a decorative item,To hold and dispense water for drinking,To serve as a container for cooking oil,C,1,C,,1
+576,cross,0,A,,"[4032, 4032]",A,A,What is the purpose of the label in the red circle?,The label indicates that consumers can get a refund of 10 cents if they return the bottle to a recycling center in California,The label indicates a special tax that applies only to this brand of water in California,The label indicates that the bottle costs an extra 10 cents in California,The label is a discount coupon for purchasing the bottle,A,1,A,,1
+578,cross,2,C,,"[4032, 4032]",C,C,What is the purpose of the label in the red circle?,The label indicates that the bottle costs an extra 10 cents in California,The label is a discount coupon for purchasing the bottle,The label indicates that consumers can get a refund of 10 cents if they return the bottle to a recycling center in California,The label indicates a special tax that applies only to this brand of water in California,C,1,C,,1
+580,cross,0,A,,"[4032, 4032]",A,A,What does the label in the red circle signify?,The manufacturer assures the quality of the product and may offer a refund or relpacement if the consumer is not satisfied,The label guarantees that the bottle will not leak,The label indicates that the water is 100% pure with no additives,The bottle is made from 100% recycled materials,A,1,A,,1
+582,cross,2,C,,"[4032, 4032]",C,C,What does the label in the red circle signify?,The bottle is made from 100% recycled materials,The label guarantees that the bottle will not leak,The manufacturer assures the quality of the product and may offer a refund or relpacement if the consumer is not satisfied,The label indicates that the water is 100% pure with no additives,C,1,C,,1
+584,cross,0,A,,"[4032, 4032]",A,A,What does the Chinese text in the red rectangle translate to in English?,Tong Fuk Nam Trading,Dragon Street Bazaar,Happy Fortune Shop,Hong Kong Market,A,1,A,,1
+586,cross,2,C,,"[4032, 4032]",C,C,What does the Chinese text in the red rectangle translate to in English?,Happy Fortune Shop,Hong Kong Market,Tong Fuk Nam Trading,Dragon Street Bazaar,C,1,C,,1
+588,cross,0,A,,"[4032, 2894]",C,A,"On the provided map, which two numbered locations belong to the same country?",Locations 1 and 4,Locations 2 and 3,Locations 1 and 2,Locations 3 and 4,C,0,C,,0
+590,cross,2,C,,"[4032, 2894]",D,C,"On the provided map, which two numbered locations belong to the same country?",Locations 2 and 3,Locations 3 and 4,Locations 1 and 4,Locations 1 and 2,D,0,D,,0
+592,cross,0,A,,"[4032, 2178]",B,A,"On the provided map, which two numbered locations belong to the same country?",Locations 1 and 2,Locations 2 and 4,Locations 3 and 4,Locations 1 and 4,B,0,B,,0
+594,cross,2,C,,"[4032, 2178]",C,C,"On the provided map, which two numbered locations belong to the same country?",Locations 3 and 4,Locations 2 and 4,Locations 1 and 2,Locations 1 and 4,C,1,C,,1
+596,cross,0,A,,"[4032, 2485]",D,A,"On the provided map, which two numbered locations belong to the same country?",Locations 1 and 2,Locations 3 and 4,Locations 1 and 4,Locations 2 and 4,D,0,D,,0
+598,cross,2,C,,"[4032, 2485]",B,C,"On the provided map, which two numbered locations belong to the same country?",Locations 3 and 4,Locations 2 and 4,Locations 1 and 2,Locations 1 and 4,B,0,B,,0
+600,cross,0,A,,"[4032, 2677]",C,A,"On the provided map, which two numbered locations belong to the same country?",Locations 1 and 4,Locations 2 and 3,Locations 1 and 2,Locations 3 and 4,C,0,C,,0
+602,cross,2,C,,"[4032, 2677]",A,C,"On the provided map, which two numbered locations belong to the same country?",Locations 3 and 4,Locations 2 and 3,Locations 1 and 4,Locations 1 and 2,A,0,A,,0
+604,cross,0,A,,"[4032, 2139]",D,A,"On the provided map, which two numbered locations belong to the same country?",Locations 1 and 2,Locations 2 and 3,Locations 2 and 4,Locations 1 and 3,D,0,D,,0
+606,cross,2,C,,"[4032, 2139]",C,C,"On the provided map, which two numbered locations belong to the same country?",Locations 1 and 3,Locations 2 and 3,Locations 1 and 2,Locations 2 and 4,C,1,C,,1
+608,cross,0,A,,"[4032, 2139]",A,A,"On the provided map, which two numbered locations belong to the same country?",Locations 1 and 2,Locations 2 and 4,Locations 2 and 3,Locations 1 and 3,A,1,A,,1
+610,cross,2,C,,"[4032, 2139]",C,C,"On the provided map, which two numbered locations belong to the same country?",Locations 2 and 4,Locations 1 and 3,Locations 1 and 2,Locations 2 and 3,C,1,C,,1
+612,cross,0,A,,"[4032, 2139]",C,A,"On the provided map, which two numbered locations belong to the same country?",Locations 1 and 2,Locations 2 and 4,Locations 1 and 3,Locations 2 and 3,C,0,C,,0
+614,cross,2,C,,"[4032, 2139]",C,C,"On the provided map, which two numbered locations belong to the same country?",Locations 2 and 4,Locations 2 and 3,Locations 1 and 2,Locations 1 and 3,C,1,C,,1
+616,cross,0,A,,"[4032, 2139]",A,A,"On the provided map, which two numbered locations belong to the same country?",Locations 1 and 4,Locations 1 and 3,Locations 2 and 4,Locations 2 and 3,A,1,A,,1
+618,cross,2,C,,"[4032, 2139]",C,C,"On the provided map, which two numbered locations belong to the same country?",Locations 2 and 3,Locations 2 and 4,Locations 1 and 4,Locations 1 and 3,C,1,C,,1
+620,cross,0,A,,"[4032, 2139]",D,A,"On the provided map, which two numbered locations belong to the same country?",Locations 1 and 4,Locations 1 and 3,Locations 2 and 4,Locations 1 and 2,D,0,D,,0
+622,cross,2,C,,"[4032, 2139]",B,C,"On the provided map, which two numbered locations belong to the same country?",Locations 2 and 4,Locations 1 and 2,Locations 1 and 4,Locations 1 and 3,B,0,B,,0
+624,cross,0,A,,"[4032, 2139]",B,A,"On the provided map, which two numbered locations belong to the same country?",Locations 1 and 2,Locations 2 and 4,Locations 2 and 3,Locations 1 and 3,B,0,B,,0
+626,cross,2,C,,"[4032, 2139]",C,C,"On the provided map, which two numbered locations belong to the same country?",Locations 2 and 3,Locations 1 and 3,Locations 1 and 2,Locations 2 and 4,C,1,C,,1
+628,cross,0,A,,"[4032, 2139]",C,A,"On the provided map, which two numbered locations belong to the same country?",Locations 1 and 3,Locations 2 and 4,Locations 1 and 2,Locations 2 and 3,C,0,C,,0
+630,cross,2,C,,"[4032, 2139]",B,C,"On the provided map, which two numbered locations belong to the same country?",Locations 2 and 3,Locations 1 and 2,Locations 1 and 3,Locations 2 and 4,B,0,B,,0
+632,cross,0,A,,"[4032, 2139]",D,A,"On the provided map, which two numbered locations belong to the same country?",Locations 1 and 3,Locations 2 and 4,Locations 1 and 4,Locations 2 and 3,D,0,D,,0
+634,cross,2,C,,"[4032, 2139]",B,C,"On the provided map, which two numbered locations belong to the same country?",Locations 2 and 3,Locations 1 and 4,Locations 1 and 3,Locations 2 and 4,B,0,B,,0
+636,cross,0,A,,"[4032, 2688]",A,A,Which president's face is highlighted in the red rectangle on Mount Rushmore?,George Washington,Abraham Lincoln,Theodore Roosevelt,Thomas Jefferson,A,1,A,,1
+638,cross,2,C,,"[4032, 2688]",C,C,Which president's face is highlighted in the red rectangle on Mount Rushmore?,Thomas Jefferson,Abraham Lincoln,George Washington,Theodore Roosevelt,C,1,C,,1
+640,cross,0,A,,"[4032, 2688]",C,A,Which president's face is highlighted in the red rectangle on Mount Rushmore?,Thomas Jefferson,George Washington,Theodore Roosevelt,Abraham Lincoln,C,0,C,,0
+642,cross,2,C,,"[4032, 2688]",C,C,Which president's face is highlighted in the red rectangle on Mount Rushmore?,George Washington,Abraham Lincoln,Thomas Jefferson,Theodore Roosevelt,C,1,C,,1
+644,cross,0,A,,"[4032, 2688]",A,A,Which president's face is highlighted in the red rectangle on Mount Rushmore?,Theodore Roosevelt,Thomas Jefferson,George Washington,Abraham Lincoln,A,1,A,,1
+646,cross,2,C,,"[4032, 2688]",B,C,Which president's face is highlighted in the red rectangle on Mount Rushmore?,Thomas Jefferson,Abraham Lincoln,Theodore Roosevelt,George Washington,B,0,B,,0
+648,cross,0,A,,"[4032, 2688]",A,A,Which president's face is highlighted in the red rectangle on Mount Rushmore?,Abraham Lincoln,George Washington,Thomas Jefferson,Theodore Roosevelt,A,1,A,,1
+650,cross,2,C,,"[4032, 2688]",C,C,Which president's face is highlighted in the red rectangle on Mount Rushmore?,Theodore Roosevelt,George Washington,Abraham Lincoln,Thomas Jefferson,C,1,C,,1
+652,cross,0,A,,"[4032, 2688]",A,A,Which president's face is highlighted in the red rectangle on Mount Rushmore?,George Washington,Thomas Jefferson,Theodore Roosevelt,Abraham Lincoln,A,1,A,,1
+654,cross,2,C,,"[4032, 2688]",C,C,Which president's face is highlighted in the red rectangle on Mount Rushmore?,Thomas Jefferson,Abraham Lincoln,George Washington,Theodore Roosevelt,C,1,C,,1
+656,cross,0,A,,"[4032, 2688]",C,A,Which president's face is highlighted in the red rectangle on Mount Rushmore?,Thomas Jefferson,Theodore Roosevelt,Abraham Lincoln,George Washington,C,0,C,,0
+658,cross,2,C,,"[4032, 2688]",A,C,Which president's face is highlighted in the red rectangle on Mount Rushmore?,Theodore Roosevelt,Abraham Lincoln,Thomas Jefferson,George Washington,A,0,A,,0
+660,cross,0,A,,"[4032, 2688]",A,A,Which president's face is highlighted in the red rectangle on Mount Rushmore?,Theodore Roosevelt,Abraham Lincoln,George Washington,Thomas Jefferson,A,1,A,,1
+662,cross,2,C,,"[4032, 2688]",C,C,Which president's face is highlighted in the red rectangle on Mount Rushmore?,Thomas Jefferson,Abraham Lincoln,Theodore Roosevelt,George Washington,C,1,C,,1
+664,cross,0,A,,"[4032, 2688]",C,A,Which president's face is highlighted in the red rectangle on Mount Rushmore?,Abraham Lincoln,Thomas Jefferson,Theodore Roosevelt,George Washington,C,0,C,,0
+666,cross,2,C,,"[4032, 2688]",C,C,Which president's face is highlighted in the red rectangle on Mount Rushmore?,George Washington,Theodore Roosevelt,Abraham Lincoln,Thomas Jefferson,C,1,C,,1
+668,cross,0,A,,"[4032, 2813]",A,A,What is the sum of the sales for Item 1 and Item 6?,97,96,94,95,A,1,A,,1
+670,cross,2,C,,"[4032, 2813]",A,C,What is the sum of the sales for Item 1 and Item 6?,94,96,97,95,A,0,A,,0
+672,cross,0,A,,"[4032, 2813]",B,A,What is the average sales of Item 10 and Item 15?,6,15,9,12,B,0,B,,0
+674,cross,2,C,,"[4032, 2813]",A,C,What is the average sales of Item 10 and Item 15?,9,12,6,15,A,0,A,,0
+676,cross,0,A,,"[4032, 2848]",A,A,What is the sum of the sales for Item 1 and Item 6?,97,94,95,96,A,1,A,,1
+678,cross,2,C,,"[4032, 2848]",A,C,What is the sum of the sales for Item 1 and Item 6?,96,94,97,95,A,0,A,,0
+680,cross,0,A,,"[4032, 2848]",B,A,What is the average sales of Item 10 and Item 15?,6,12,15,9,B,0,B,,0
+682,cross,2,C,,"[4032, 2848]",B,C,What is the average sales of Item 10 and Item 15?,15,12,6,9,B,0,B,,0
+684,cross,0,A,,"[4032, 2841]",A,A,What is the sum of the sales for Item 1 and Item 6?,97,95,94,96,A,1,A,,1
+686,cross,2,C,,"[4032, 2841]",A,C,What is the sum of the sales for Item 1 and Item 6?,94,96,97,95,A,0,A,,0
+688,cross,0,A,,"[4032, 2841]",C,A,What is the average sales of Item 10 and Item 15?,6,12,9,15,C,0,C,,0
+690,cross,2,C,,"[4032, 2841]",A,C,What is the average sales of Item 10 and Item 15?,12,15,6,9,A,0,A,,0
+692,cross,0,A,,"[4032, 2858]",A,A,What is the sum of the sales for Item 1 and Item 6?,97,94,95,96,A,1,A,,1
+694,cross,2,C,,"[4032, 2858]",A,C,What is the sum of the sales for Item 1 and Item 6?,95,94,97,96,A,0,A,,0
+696,cross,0,A,,"[4032, 2858]",C,A,What is the average sales of Item 10 and Item 15?,6,15,9,12,C,0,C,,0
+698,cross,2,C,,"[4032, 2858]",D,C,What is the average sales of Item 10 and Item 15?,12,15,6,9,D,0,D,,0
+700,cross,0,A,,"[4032, 2787]",A,A,What is the sum of the sales for Item 1 and Item 6?,97,96,95,94,A,1,A,,1
+702,cross,2,C,,"[4032, 2787]",A,C,What is the sum of the sales for Item 1 and Item 6?,96,94,97,95,A,0,A,,0
+704,cross,0,A,,"[4032, 2787]",B,A,What is the average sales of Item 10 and Item 15?,6,9,15,12,B,0,B,,0
+706,cross,2,C,,"[4032, 2787]",D,C,What is the average sales of Item 10 and Item 15?,15,9,6,12,D,0,D,,0
+708,single,0,A,,"[4032, 4032]",A,A,What is the color of the flag?,white,red,blue,green,A,1,A,,1
+710,single,2,C,,"[4032, 4032]",C,C,What is the color of the flag?,blue,red,white,green,C,1,C,,1
+712,single,0,A,,"[4032, 4032]",A,A,What is the color of the car?,red,white,blue,green,A,1,A,,1
+714,single,2,C,,"[4032, 4032]",C,C,What is the color of the car?,green,blue,red,white,C,1,C,,1
+716,single,0,A,,"[4032, 4032]",A,A,What is the color of the house?,white,red,green,blue,A,1,A,,1
+718,single,2,C,,"[4032, 4032]",C,C,What is the color of the house?,red,green,white,blue,C,1,C,,1
+720,cross,0,A,,"[4032, 4032]",C,A,How many people are there in the boat?,Four,One,Three,Two,C,0,C,,0
+722,cross,2,C,,"[4032, 4032]",B,C,How many people are there in the boat?,Two,Three,Four,One,B,0,B,,0
+724,single,0,A,,"[4032, 4032]",A,A,What's the color of the car?,Red,White,Green,Blue,A,1,A,,1
+726,single,2,C,,"[4032, 4032]",C,C,What's the color of the car?,Green,White,Red,Blue,C,1,C,,1
+728,cross,0,A,,"[4032, 1847]",A,A,What piece of equipment is prominently visible in the person's possession?,A golf bag with golf clubs,A fishing rod,A baseball bat,A tennis racket,A,1,A,,1
+730,cross,2,C,,"[4032, 1847]",C,C,What piece of equipment is prominently visible in the person's possession?,A tennis racket,A baseball bat,A golf bag with golf clubs,A fishing rod,C,1,C,,1
+732,cross,0,A,,"[4032, 1967]",A,A,Which country's flag is on the left?,Germany,United Kingdom,American,Japan,A,1,A,,1
+734,cross,2,C,,"[4032, 1967]",C,C,Which country's flag is on the left?,Japan,American,Germany,United Kingdom,C,1,C,,1
+736,cross,0,A,,"[4032, 1967]",A,A,The flag on the right in the image represents which German federal state?,Bavaria,Baden-Württemberg,Saxony,Hesse,A,1,A,,1
+738,cross,2,C,,"[4032, 1967]",C,C,The flag on the right in the image represents which German federal state?,Baden-Württemberg,Saxony,Bavaria,Hesse,C,1,C,,1
+740,cross,0,A,,"[4032, 4032]",A,A,Which country's naval ship is depicted in the image based on the flag shown?,Netherlands,France,Germany,Belgium,A,1,A,,1
+742,cross,2,C,,"[4032, 4032]",C,C,Which country's naval ship is depicted in the image based on the flag shown?,Germany,Belgium,Netherlands,France,C,1,C,,1
+744,single,0,A,,"[4032, 4032]",A,A,In which country is this license plate registered?,Iceland,Norway,Sweden,China,A,1,A,,1
+746,single,2,C,,"[4032, 4032]",C,C,In which country is this license plate registered?,Norway,China,Iceland,Sweden,C,1,C,,1
+748,single,0,A,,"[4032, 4032]",A,A,Who is the founder of the company that makes the square white adapter shown in the image?,Steve Jobs,Bill Gates,Jeff Bezos,Wenbin Wang,A,1,A,,1
+750,single,2,C,,"[4032, 4032]",C,C,Who is the founder of the company that makes the square white adapter shown in the image?,Bill Gates,Jeff Bezos,Steve Jobs,Wenbin Wang,C,1,C,,1
+752,cross,0,A,,"[4032, 4032]",A,A,What is the position of the blue backpack relative to the airplane?,Below and to the left of the airplane,Below and to the right of the airplane,Upon and to the left of the airplane,Upon and to the right of the airplane,A,1,A,,1
+754,cross,2,C,,"[4032, 4032]",C,C,What is the position of the blue backpack relative to the airplane?,Below and to the right of the airplane,Upon and to the right of the airplane,Below and to the left of the airplane,Upon and to the left of the airplane,C,1,C,,1
+756,cross,0,A,,"[4032, 4032]",A,A,What is the position of the blue backpack relative to the umbrella?,Below and to the right of the umbrella,Below and to the left of the umbrella,Upon and to the left of the umbrella,Upon and to the right of the umbrella,A,1,A,,1
+758,cross,2,C,,"[4032, 4032]",C,C,What is the position of the blue backpack relative to the umbrella?,Upon and to the left of the umbrella,Upon and to the right of the umbrella,Below and to the right of the umbrella,Below and to the left of the umbrella,C,1,C,,1
+760,cross,0,A,,"[4032, 4032]",A,A,What is the position of the blue backpack relative to the wooden box?,On top of the wooden box,Below the wooden box,To the right of the wooden box,To the left of the wooden box,A,1,A,,1
+762,cross,2,C,,"[4032, 4032]",A,C,What is the position of the blue backpack relative to the wooden box?,To the left of the wooden box,To the right of the wooden box,On top of the wooden box,Below the wooden box,A,0,A,,0
+764,cross,0,A,,"[4032, 4032]",A,A,What is the position of the wooden jewelry box relative to the clock?,To the left of the clock,To the right of the clock,Over the clock,Below the clock,A,1,A,,1
+766,cross,2,C,,"[4032, 4032]",C,C,What is the position of the wooden jewelry box relative to the clock?,To the right of the clock,Below the clock,To the left of the clock,Over the clock,C,1,C,,1
+768,cross,0,A,,"[4032, 4032]",A,A,How many chairs are there in the image?,Two,One,Three,Four,A,1,A,,1
+770,cross,2,C,,"[4032, 4032]",C,C,How many chairs are there in the image?,One,Four,Two,Three,C,1,C,,1
+772,cross,0,A,,"[4032, 4032]",B,A,What direction are the chairs facing in the image?,The chairs are facing each other,The chairs are facing towards the staircase,The chairs are facing the window,The chairs are facing away from each other,B,0,B,,0
+774,cross,2,C,,"[4032, 4032]",B,C,What direction are the chairs facing in the image?,The chairs are facing the window,The chairs are facing towards the staircase,The chairs are facing each other,The chairs are facing away from each other,B,0,B,,0
+776,cross,0,A,,"[4032, 697]",A,A,What is the position of the blue backpack relative to the warning sign?,To the left of the warning sign,Below the warning sign,To the right of the warning sign,On top of the warning sign,A,1,A,,1
+778,cross,2,C,,"[4032, 697]",C,C,What is the position of the blue backpack relative to the warning sign?,Below the warning sign,To the right of the warning sign,To the left of the warning sign,On top of the warning sign,C,1,C,,1
+780,cross,0,A,,"[4032, 4032]",A,A,What is the position of the black car relative to the tram?,Behind the tram,In front of the tram,To the right of the tram,To the left of the tram,A,1,A,,1
+782,cross,2,C,,"[4032, 4032]",A,C,What is the position of the black car relative to the tram?,To the left of the tram,In front of the tram,Behind the tram,To the right of the tram,A,0,A,,0
+784,cross,0,A,,"[4032, 4032]",A,A,How many people are there in the image?,Four,Two,Three,One,A,1,A,,1
+786,cross,2,C,,"[4032, 4032]",C,C,How many people are there in the image?,Three,One,Four,Two,C,1,C,,1
+788,cross,0,A,,"[4032, 3459]",A,A,How many people are there in the image?,Five,Four,Two,Three,A,1,A,,1
+790,cross,2,C,,"[4032, 3459]",C,C,How many people are there in the image?,Two,Four,Five,Three,C,1,C,,1
+792,cross,0,A,,"[4032, 4032]",A,A,How many people are there in the image?,Two,Three,One,Four,A,1,A,,1
+794,cross,2,C,,"[4032, 4032]",C,C,How many people are there in the image?,Three,Four,Two,One,C,1,C,,1
+796,cross,0,A,,"[4032, 614]",A,A,What is the position of the boat relative to the buildings?,To the left of the buildings,To the right of the buildings,Below the buildings,On the top of the buildings,A,1,A,,1
+798,cross,2,C,,"[4032, 614]",C,C,What is the position of the boat relative to the buildings?,On the top of the buildings,To the right of the buildings,To the left of the buildings,Below the buildings,C,1,C,,1
+1,single,1,B,,"[4032, 4032]",B,B,What is the number displayed above the entrance where the woman is standing?,27E,27B,37B,27D,B,1,B,,1
+3,single,3,D,,"[4032, 4032]",D,D,What is the number displayed above the entrance where the woman is standing?,27E,37B,27D,27B,D,1,D,,1
+5,single,1,B,,"[4032, 4032]",B,B,What is the color of the mailbox?,Green,Blue,Black,Red,B,1,B,,1
+7,single,3,D,,"[4032, 4032]",D,D,What is the color of the mailbox?,Green,Black,Red,Blue,D,1,D,,1
+9,cross,1,B,,"[4032, 4032]",B,B,Is the mailbox on the left or right side of the woman?,Left,Right,In front,Directly above,B,1,B,,1
+11,cross,3,D,,"[4032, 4032]",D,D,Is the mailbox on the left or right side of the woman?,Directly above,In front,Left,Right,D,1,D,,1
+13,single,1,B,,"[4032, 4032]",B,B,What is written on the white board in front of the girl in purple shorts?,ELVTE,ELEVATE,CeVaY,ELEVATE.,B,1,B,,1
+15,single,3,D,,"[4032, 4032]",D,D,What is written on the white board in front of the girl in purple shorts?,ELVTE,CeVaY,ELEVATE.,ELEVATE,D,1,D,,1
+17,single,1,B,,"[4032, 4032]",B,B,What is the text written on the blue golf ball holder?,MUTUAL INSURANCE,NEW MEXICO MUTUAL,NEW YORK MUTUAL,NEW MEXICO INSURANCE,B,1,B,,1
+19,single,3,D,,"[4032, 4032]",D,D,What is the text written on the blue golf ball holder?,NEW MEXICO INSURANCE,NEW YORK MUTUAL,MUTUAL INSURANCE,NEW MEXICO MUTUAL,D,1,D,,1
+21,single,1,B,,"[4032, 4032]",B,B,What is the color of the golf ball holder?,Red,Blue,Black,White,B,1,B,,1
+23,single,3,D,,"[4032, 4032]",D,D,What is the color of the golf ball holder?,White,Black,Red,Blue,D,1,D,,1
+25,single,1,B,,"[4032, 4032]",B,B,What is the license plate number of the car?,RK 789,RK 879,PK 879,RK 876,B,1,B,,1
+27,single,3,D,,"[4032, 4032]",D,D,What is the license plate number of the car?,RK 876,PK 879,RK 789,RK 879,D,1,D,,1
+29,cross,1,B,,"[4032, 4032]",D,B,Which side of the car is the person sitting on?,Back (trunk),Front (hood),Driver's side,Passenger's side,D,0,D,,0
+31,cross,3,D,,"[4032, 4032]",D,D,Which side of the car is the person sitting on?,Back (trunk),Driver's side,Passenger's side,Front (hood),D,1,D,,1
+33,cross,1,B,,"[4032, 3827]",B,B,Where is the water bottle placed relative to the person in the image?,In front of the person,On the right side,Behind the person,On the left side,B,1,B,,1
+35,cross,3,D,,"[4032, 3827]",D,D,Where is the water bottle placed relative to the person in the image?,Behind the person,On the left side,In front of the person,On the right side,D,1,D,,1
+37,single,1,B,,"[4032, 4032]",B,B,Which brand is mentioned on the black rectangular device located at the left of the image?,Apple,Insignia,Sony,Samsung,B,1,B,,1
+39,single,3,D,,"[4032, 4032]",D,D,Which brand is mentioned on the black rectangular device located at the left of the image?,Apple,Samsung,Sony,Insignia,D,1,D,,1
+41,single,1,B,,"[4032, 4032]",A,B,What is the text written above the logo on the jacket's sleeve?,epig MIX,epio MIX,epoc MIX,epog MIX,A,0,A,,0
+43,single,3,D,,"[4032, 4032]",A,D,What is the text written above the logo on the jacket's sleeve?,epog MIX,epoc MIX,epig MIX,epio MIX,A,0,A,,0
+45,single,1,B,,"[4032, 4032]",B,B,What type of gloves is the person in the background wearing?,Red gloves,White gloves,Blue gloves,Black gloves,B,1,B,,1
+47,single,3,D,,"[4032, 4032]",D,D,What type of gloves is the person in the background wearing?,Blue gloves,Black gloves,Red gloves,White gloves,D,1,D,,1
+49,cross,1,B,,"[4032, 4032]",C,B,Where is the person standing in relation to the recycle bin?,To the right of the recycle bin,In front of the recycle bin,Behind the recycle bin,To the left of the recycle bin,C,0,C,,0
+51,cross,3,D,,"[4032, 4032]",A,D,Where is the person standing in relation to the recycle bin?,Behind the recycle bin,To the left of the recycle bin,To the right of the recycle bin,In front of the recycle bin,A,0,A,,0
+53,single,1,B,,"[4032, 4032]",B,B,What is the number written on the sign visible in the background of the image?,07-25,08-26,08-28,09-27,B,1,B,,1
+55,single,3,D,,"[4032, 4032]",D,D,What is the number written on the sign visible in the background of the image?,08-28,07-25,09-27,08-26,D,1,D,,1
+57,single,1,B,,"[4032, 4032]",B,B,What is the color of the sign in the image?,Green and white,Yellow and white,Yellow and green,White and red,B,1,B,,1
+59,single,3,D,,"[4032, 4032]",D,D,What is the color of the sign in the image?,White and red,Green and white,Yellow and green,Yellow and white,D,1,D,,1
+61,single,1,B,,"[4032, 4032]",B,B,What is the color of the umbrella?,Black,Blue,Red,Green,B,1,B,,1
+63,single,3,D,,"[4032, 4032]",D,D,What is the color of the umbrella?,Black,Red,Green,Blue,D,1,D,,1
+65,single,1,B,,"[4032, 4032]",B,B,What is the title of the framed poster visible in the image?,Ely Diocess,Ely Diocese,Ely Cathedral,Ely Division,B,1,B,,1
+67,single,3,D,,"[4032, 4032]",D,D,What is the title of the framed poster visible in the image?,Ely Diocess,Ely Division,Ely Cathedral,Ely Diocese,D,1,D,,1
+69,single,1,B,,"[4032, 4032]",B,B,What is the name of the barge on the left side of the image?,PETER LING,PETER LIND,PETER LEND,PETER LUND,B,1,B,,1
+71,single,3,D,,"[4032, 4032]",D,D,What is the name of the barge on the left side of the image?,PETER LUND,PETER LEND,PETER LING,PETER LIND,D,1,D,,1
+73,single,1,B,,"[4032, 4032]",B,B,"What color is the neon ""OPEN"" sign hanging above the items for sale?",White and blue,Red and blue,Blue and green,Yellow and green,B,1,B,,1
+75,single,3,D,,"[4032, 4032]",D,D,"What color is the neon ""OPEN"" sign hanging above the items for sale?",Blue and green,Yellow and green,White and blue,Red and blue,D,1,D,,1
+77,single,1,B,,"[4032, 4032]",B,B,What is written on the road sign directly below the American flag?,NO ENTRY,ONE WAY,ONE KIT,ONE KEY,B,1,B,,1
+79,single,3,D,,"[4032, 4032]",D,D,What is written on the road sign directly below the American flag?,ONE KIT,NO ENTRY,ONE KEY,ONE WAY,D,1,D,,1
+81,single,1,B,,"[4032, 4032]",B,B,What is the name or number written on the front of the train?,460 040-4,460 112-6,460 042-4,460 024-2,B,1,B,,1
+83,single,3,D,,"[4032, 4032]",D,D,What is the name or number written on the front of the train?,460 040-4,460 042-4,460 024-2,460 112-6,D,1,D,,1
+85,cross,1,B,,"[4032, 4032]",D,B,How many dogs are being walked in the image?,Five,Four,Two,Three,D,0,D,,0
+87,cross,3,D,,"[4032, 4032]",A,D,How many dogs are being walked in the image?,Three,Five,Two,Four,A,0,A,,0
+89,single,1,B,,"[4032, 2304]",A,B,What's color of the bike in the image?,Black,Yellow,Blue,Red,A,0,A,,0
+91,single,3,D,,"[4032, 2304]",C,D,What's color of the bike in the image?,Blue,Red,Black,Yellow,C,0,C,,0
+93,single,1,B,,"[4032, 2304]",B,B,Tell me the shape of the signboard attached to the building?,Triangular,Rectangular,Oval,Circular,B,1,B,,1
+95,single,3,D,,"[4032, 2304]",B,D,Tell me the shape of the signboard attached to the building?,Triangular,Circular,Oval,Rectangular,B,0,B,,0
+97,single,1,B,,"[4032, 2304]",A,B,What's the text written on the signboard in the image?,frankfurt botschaft,frankfurter botschaft,frankfurt botshaft,frankfurter botshaft,A,0,A,,0
+99,single,3,D,,"[4032, 2304]",D,D,What's the text written on the signboard in the image?,frankfurt botschaft,frankfurt botshaft,frankfurter botshaft,frankfurter botschaft,D,1,D,,1
+101,cross,1,B,,"[4032, 2304]",B,B,What's the relative position of the orange building compared to the cylindrical green building?,Directly in front,To the left,To the right,Behind,B,1,B,,1
+103,cross,3,D,,"[4032, 2304]",D,D,What's the relative position of the orange building compared to the cylindrical green building?,To the right,Behind,Directly in front,To the left,D,1,D,,1
+105,single,1,B,,"[4032, 1612]",B,B,What is the name of the place mentioned on the signboard above the left door?,ABRI PATARD,ABRI PATAUD,ABRI PRATARD,ABRI PATEAU,B,1,B,,1
+107,single,3,D,,"[4032, 1612]",D,D,What is the name of the place mentioned on the signboard above the left door?,ABRI PATEAU,ABRI PATARD,ABRI PRATARD,ABRI PATAUD,D,1,D,,1
+109,single,1,B,,"[4032, 1612]",C,B,What color is the backpack carried by the man wearing a yellow shirt?,Red,Blue,Black,Green,C,0,C,,0
+111,single,3,D,,"[4032, 1612]",A,D,What color is the backpack carried by the man wearing a yellow shirt?,Black,Red,Green,Blue,A,0,A,,0
+113,cross,1,B,,"[4032, 1612]",B,B,On which side of the man wearing a yellow shirt is the girl wearing a blue top sitting?,Directly in front,Left,Right,Behind,B,1,B,,1
+115,cross,3,D,,"[4032, 1612]",D,D,On which side of the man wearing a yellow shirt is the girl wearing a blue top sitting?,Behind,Directly in front,Right,Left,D,1,D,,1
+117,single,1,B,,"[4032, 2188]",A,B,What is the time shown on the clock?,Approximately 11:10,Approximately 11:00,Approximately 12:00,Approximately 12:15,A,0,A,,0
+119,single,3,D,,"[4032, 2188]",B,D,What is the time shown on the clock?,Approximately 12:00,Approximately 11:10,Approximately 12:15,Approximately 11:00,B,0,B,,0
+121,cross,1,B,,"[4032, 2188]",C,B,Which direction is the river flowing relative to the clock tower?,Towards the clock tower,To the right,Away from the clock tower,To the left,C,0,C,,0
+123,cross,3,D,,"[4032, 2188]",D,D,Which direction is the river flowing relative to the clock tower?,To the left,Away from the clock tower,Towards the clock tower,To the right,D,1,D,,1
+125,cross,1,B,,"[4032, 4032]",A,B,What's located in the middle of the water?,A small island with a statue,A small island with a tree,A small island with a gazebo,A small island with a bench,A,0,A,,0
+127,cross,3,D,,"[4032, 4032]",B,D,What's located in the middle of the water?,A small island with a bench,A small island with a statue,A small island with a gazebo,A small island with a tree,B,0,B,,0
+129,single,1,B,,"[4032, 4032]",B,B,What is the speed limit indicated by the sign in the image?,30 km/h,20 km/h,15 km/h,25 km/h,B,1,B,,1
+131,single,3,D,,"[4032, 4032]",D,D,What is the speed limit indicated by the sign in the image?,25 km/h,30 km/h,15 km/h,20 km/h,D,1,D,,1
+133,single,1,B,,"[4032, 4032]",B,B,What is the year inscribed on the sundial?,1752,1762,1782,1768,B,1,B,,1
+135,single,3,D,,"[4032, 4032]",D,D,What is the year inscribed on the sundial?,1782,1768,1752,1762,D,1,D,,1
+137,single,1,B,,"[4032, 4032]",B,B,What is the message written on the sign?,KHU VUC NGUY HIEM KHONG NHAT,KHU VUC NGUY HIEM KHONG NHAY,KHU VUC AN TOAN KHONG NHAY,KHU VUC NGUY HIEM KHONA NHAT,B,1,B,,1
+139,single,3,D,,"[4032, 4032]",D,D,What is the message written on the sign?,KHU VUC AN TOAN KHONG NHAY,KHU VUC NGUY HIEM KHONA NHAT,KHU VUC NGUY HIEM KHONG NHAT,KHU VUC NGUY HIEM KHONG NHAY,D,1,D,,1
+141,single,1,B,,"[4032, 4032]",A,B,What are the hazard numbers displayed on the left side storage container's label?,1,"1,3","2,3","1,2",A,0,A,,0
+143,single,3,D,,"[4032, 4032]",A,D,What are the hazard numbers displayed on the left side storage container's label?,1,"1,2","2,3","1,3",A,0,A,,0
+145,single,1,B,,"[4032, 4032]",D,B,"What is the color of the ""1"" on the left side hazard label of the storage container?",Blue,Yellow,Green,Red,D,0,D,,0
+147,single,3,D,,"[4032, 4032]",C,D,"What is the color of the ""1"" on the left side hazard label of the storage container?",Green,Blue,Red,Yellow,C,0,C,,0
+149,single,1,B,,"[4032, 4032]",A,B,What's the color of the Surveillance camera?,there is no Surveillance camera,Off-White,Red,Blue,A,0,A,,0
+151,single,3,D,,"[4032, 4032]",A,D,What's the color of the Surveillance camera?,there is no Surveillance camera,Red,Blue,Off-White,A,0,A,,0
+153,single,1,B,,"[4032, 4032]",B,B,What's the text written on the sign attached to the wall of building?,Rue Saint-Pierre,Rue Saint-Paul,Rue Sainte-Marie,Rue Saint-Jean,B,1,B,,1
+155,single,3,D,,"[4032, 4032]",D,D,What's the text written on the sign attached to the wall of building?,Rue Saint-Jean,Rue Saint-Pierre,Rue Sainte-Marie,Rue Saint-Paul,D,1,D,,1
+157,single,1,B,,"[4032, 4032]",B,B,What's the color of the car?,Yellow,Red,Green,Black,B,1,B,,1
+159,single,3,D,,"[4032, 4032]",D,D,What's the color of the car?,Green,Black,Yellow,Red,D,1,D,,1
+161,single,1,B,,"[4032, 4032]",B,B,What color is the girl's shirt?,White,Pink,Yellow,Blue,B,1,B,,1
+163,single,3,D,,"[4032, 4032]",D,D,What color is the girl's shirt?,White,Yellow,Blue,Pink,D,1,D,,1
+165,single,1,B,,"[4032, 4032]",B,B,What's color of the car?,Pink,White,Yellow,Blue,B,1,B,,1
+167,single,3,D,,"[4032, 4032]",D,D,What's color of the car?,Blue,Yellow,Pink,White,D,1,D,,1
+169,single,1,B,,"[4032, 4032]",B,B,What's the primary color of the person's clothing in the image?,Green,Blue,White,Yellow,B,1,B,,1
+171,single,3,D,,"[4032, 4032]",D,D,What's the primary color of the person's clothing in the image?,Green,White,Yellow,Blue,D,1,D,,1
+173,single,1,B,,"[4032, 4032]",B,B,What's the color of the flag in the image?,Black and white,"Blue, white and red","Black, white and red",Black and red,B,1,B,,1
+175,single,3,D,,"[4032, 4032]",D,D,What's the color of the flag in the image?,Black and white,Black and red,"Black, white and red","Blue, white and red",D,1,D,,1
+177,single,1,B,,"[2419, 4032]",B,B,What street is indicated by the sign on the pole near the center bottom of the image?,MACHIGAN,MICHIGAN,MACHLGUN,MICHIGUN,B,1,B,,1
+179,single,3,D,,"[2419, 4032]",D,D,What street is indicated by the sign on the pole near the center bottom of the image?,MACHIGAN,MACHLGUN,MICHIGUN,MICHIGAN,D,1,D,,1
+181,single,1,B,,"[4032, 4032]",C,B,What's the number written on the boat?,10,15,5,25,C,0,C,,0
+183,single,3,D,,"[4032, 4032]",B,D,What's the number written on the boat?,10,5,25,15,B,0,B,,0
+185,single,1,B,,"[4032, 4032]",B,B,What color is the shirt worn by the person in the image?,Yellow,Blue,Green,Red,B,1,B,,1
+187,single,3,D,,"[4032, 4032]",D,D,What color is the shirt worn by the person in the image?,Yellow,Green,Red,Blue,D,1,D,,1
+189,single,1,B,,"[4032, 4032]",B,B,What's color of the flag?,Red,White,Blue,Yellow,B,1,B,,1
+191,single,3,D,,"[4032, 4032]",D,D,What's color of the flag?,Blue,Red,Yellow,White,D,1,D,,1
+193,single,1,B,,"[4032, 4032]",B,B,What's the color of the uniform of the figurine on the shelf?,Blue,White,Green,Red,B,1,B,,1
+195,single,3,D,,"[4032, 4032]",D,D,What's the color of the uniform of the figurine on the shelf?,Green,Red,Blue,White,D,1,D,,1
+197,single,1,B,,"[4032, 4032]",B,B,What's the color of the visible vehicle in the image?,Blue,White,Black,Red,B,1,B,,1
+199,single,3,D,,"[4032, 4032]",D,D,What's the color of the visible vehicle in the image?,Black,Red,Blue,White,D,1,D,,1
+201,single,1,B,,"[4032, 4032]",B,B,What's the color of the climber's hat?,Blue,Red,White,Black,B,1,B,,1
+203,single,3,D,,"[4032, 4032]",D,D,What's the color of the climber's hat?,White,Blue,Black,Red,D,1,D,,1
+205,single,1,B,,"[4032, 4032]",B,B,What's the color of the trailer?,Black,Orange,White,Blue,B,1,B,,1
+207,single,3,D,,"[4032, 4032]",D,D,What's the color of the trailer?,Black,Blue,White,Orange,D,1,D,,1
+209,single,1,B,,"[4032, 4032]",B,B,What's the phone number written on the boat?,0905 87 38 28,0905 87 38 38,0905 87 39 38,0905 87 36 38,B,1,B,,1
+211,single,3,D,,"[4032, 4032]",A,D,What's the phone number written on the boat?,0905 87 36 38,0905 87 39 38,0905 87 38 28,0905 87 38 38,A,0,A,,0
+213,single,1,B,,"[4032, 4032]",B,B,What's the color of the motorcycle?,Yellow,Red,White,Green,B,1,B,,1
+215,single,3,D,,"[4032, 4032]",D,D,What's the color of the motorcycle?,Yellow,White,Green,Red,D,1,D,,1
+217,single,1,B,,"[4032, 4032]",B,B,What is the title of the book displayed prominently on the stand?,Book of Common Prayer,Holy Bible,Winchester Psalter,Hymnal,B,1,B,,1
+219,single,3,D,,"[4032, 4032]",D,D,What is the title of the book displayed prominently on the stand?,Book of Common Prayer,Winchester Psalter,Hymnal,Holy Bible,D,1,D,,1
+221,single,1,B,,"[4032, 4032]",B,B,What color are the flowers?,Blue,Purple,Yellow,Red,B,1,B,,1
+223,single,3,D,,"[4032, 4032]",D,D,What color are the flowers?,Red,Yellow,Blue,Purple,D,1,D,,1
+225,single,1,B,,"[4032, 2994]",B,B,What is the phone number listed on the building in the foreground?,206 441 4000,206 441 5000,206 444 5000,206 451 5000,B,1,B,,1
+227,single,3,D,,"[4032, 2994]",D,D,What is the phone number listed on the building in the foreground?,206 444 5000,206 441 4000,206 451 5000,206 441 5000,D,1,D,,1
+229,single,1,B,,"[4032, 4032]",B,B,What is the number written on the blue tag?,25,23,21,32,B,1,B,,1
+231,single,3,D,,"[4032, 4032]",D,D,What is the number written on the blue tag?,25,21,32,23,D,1,D,,1
+233,single,1,B,,"[4032, 4032]",B,B,What is the registration number of the boat?,TN-03-00026,TN-01-00026,TN-02-00056,TN-01-00216,B,1,B,,1
+235,single,3,D,,"[4032, 4032]",D,D,What is the registration number of the boat?,TN-02-00056,TN-03-00026,TN-01-00216,TN-01-00026,D,1,D,,1
+237,single,1,B,,"[4032, 4032]",B,B,What is the color of the flag flying on the top of the boat?,"Blue, white and red","Yellow, blue and red","Green, white and red","Black, yellow and green",B,1,B,,1
+239,single,3,D,,"[4032, 4032]",A,D,What is the color of the flag flying on the top of the boat?,"Black, yellow and green","Green, white and red","Blue, white and red","Yellow, blue and red",A,0,A,,0
+241,single,1,B,,"[4032, 4032]",B,B,What is the model number of the train shown in the image?,1002,2001,3001,4005,B,1,B,,1
+243,single,3,D,,"[4032, 4032]",D,D,What is the model number of the train shown in the image?,4005,1002,3001,2001,D,1,D,,1
+245,single,1,B,,"[4032, 4032]",B,B,What is the color of the shirt worn by the person in the image?,Red,Blue,Green,Black,B,1,B,,1
+247,single,3,D,,"[4032, 4032]",D,D,What is the color of the shirt worn by the person in the image?,Black,Red,Green,Blue,D,1,D,,1
+249,single,1,B,,"[4032, 4032]",B,B,What is written on the black and white sign above the parking garage entrance?,Reserved Parking,Public Parking,No Entry,Loading Zone,B,1,B,,1
+251,single,3,D,,"[4032, 4032]",D,D,What is written on the black and white sign above the parking garage entrance?,Reserved Parking,Loading Zone,No Entry,Public Parking,D,1,D,,1
+253,single,1,B,,"[4032, 4032]",A,B,What is the license plate number of the vehicle in the image?,V-223-LW,V-223-LV,V-322-LV,V-224-LV,A,0,A,,0
+255,single,3,D,,"[4032, 4032]",D,D,What is the license plate number of the vehicle in the image?,V-224-LV,V-322-LV,V-223-LW,V-223-LV,D,1,D,,1
+257,cross,1,B,,"[4032, 4032]",C,B,What is the position of the person relative to the car?,Behind the car,Top left,On the right,bottom right,C,0,C,,0
+259,cross,3,D,,"[4032, 4032]",C,D,What is the position of the person relative to the car?,Behind the car,bottom right,On the right,Top left,C,0,C,,0
+261,single,1,B,,"[4032, 4032]",B,B,What is the color of the car in the image?,Red,Black,Green,No car in the image,B,1,B,,1
+263,single,3,D,,"[4032, 4032]",D,D,What is the color of the car in the image?,Red,Green,No car in the image,Black,D,1,D,,1
+265,single,1,B,,"[4032, 4032]",B,B,What is the color of the pants worn by the person in the image?,Blue,Black,Red,No person in the image,B,1,B,,1
+267,single,3,D,,"[4032, 4032]",D,D,What is the color of the pants worn by the person in the image?,No person in the image,Red,Blue,Black,D,1,D,,1
+269,single,1,B,,"[4032, 4032]",A,B,What is the color of the flag?,"Blue, yellow and red","Red, yellow and green","Green, white and red","Red, white and green",A,0,A,,0
+271,single,3,D,,"[4032, 4032]",A,D,What is the color of the flag?,"Red, white and green","Green, white and red","Blue, yellow and red","Red, yellow and green",A,0,A,,0
+273,single,1,B,,"[4032, 4032]",B,B,What is the color of the trash can?,White,Black,Yellow,Blue,B,1,B,,1
+275,single,3,D,,"[4032, 4032]",D,D,What is the color of the trash can?,Blue,White,Yellow,Black,D,1,D,,1
+277,single,1,B,,"[4032, 4032]",B,B,What's the color of the dog?,Green and red,Black and white,Yellow and green,Pink,B,1,B,,1
+279,single,3,D,,"[4032, 4032]",D,D,What's the color of the dog?,Pink,Green and red,Yellow and green,Black and white,D,1,D,,1
+281,single,1,B,,"[4032, 4032]",A,B,What are the letters written on the green trash bin?,GP,VP,VD,VA,A,0,A,,0
+283,single,3,D,,"[4032, 4032]",C,D,What are the letters written on the green trash bin?,VD,GP,VA,VP,C,0,C,,0
+285,single,1,B,,"[4032, 4032]",C,B,What direction arrows are shown on the black sign?,Both left and right arrows,Two left arrows,No arrows,Two right arrows,C,0,C,,0
+287,single,3,D,,"[4032, 4032]",B,D,What direction arrows are shown on the black sign?,Two right arrows,No arrows,Both left and right arrows,Two left arrows,B,0,B,,0
+289,single,1,B,,"[4032, 4032]",B,B,What text is written at the center of the black sign?,ISPRS.PUSH,ISTRE.PULA,ISTRR.PUIA,ISPRS.PULV,B,1,B,,1
+291,single,3,D,,"[4032, 4032]",D,D,What text is written at the center of the black sign?,ISPRS.PULV,ISPRS.PUSH,ISTRR.PUIA,ISTRE.PULA,D,1,D,,1
+293,single,1,B,,"[4032, 4032]",B,B,What's the number on the rectangular white sign?,1,3,5,8,B,1,B,,1
+295,single,3,D,,"[4032, 4032]",D,D,What's the number on the rectangular white sign?,5,1,8,3,D,1,D,,1
+297,single,1,B,,"[4032, 4032]",B,B,Tell me the text on the white building.,"The text on the white building is ""CB""","The text on the white building is ""DB""","The text on the white building is ""AB""","The text on the white building is ""DE""",B,1,B,,1
+299,single,3,D,,"[4032, 4032]",D,D,Tell me the text on the white building.,"The text on the white building is ""CB""","The text on the white building is ""DE""","The text on the white building is ""AB""","The text on the white building is ""DB""",D,1,D,,1
+301,single,1,B,,"[4032, 4032]",B,B,Which building has a red and white striped antenna on its top?,The building with the Commerzbank logo,The building with the Helaba logo,The building with the DB logo,The building with the Deutsche Bank logo,B,1,B,,1
+303,single,3,D,,"[4032, 4032]",D,D,Which building has a red and white striped antenna on its top?,The building with the DB logo,The building with the Deutsche Bank logo,The building with the Commerzbank logo,The building with the Helaba logo,D,1,D,,1
+305,single,1,B,,"[4032, 4032]",B,B,What is the material of the ceiling beams in the room?,Stone,Wood,Metal,Plastic,B,1,B,,1
+307,single,3,D,,"[4032, 4032]",D,D,What is the material of the ceiling beams in the room?,Stone,Plastic,Metal,Wood,D,1,D,,1
+309,cross,1,B,,"[4032, 4032]",B,B,Where is the small stone cairn located relative to the waterfall?,In the middle of the waterfall,At the bottom right of the waterfall,To the left of the waterfall,At the top of the waterfall,B,1,B,,1
+311,cross,3,D,,"[4032, 4032]",D,D,Where is the small stone cairn located relative to the waterfall?,In the middle of the waterfall,At the top of the waterfall,To the left of the waterfall,At the bottom right of the waterfall,D,1,D,,1
+313,cross,1,B,,"[4032, 4032]",B,B,What is hanging on the wall inside the house?,A picture frame,A piece of cloth,A hat,A clock,B,1,B,,1
+315,cross,3,D,,"[4032, 4032]",D,D,What is hanging on the wall inside the house?,A clock,A picture frame,A hat,A piece of cloth,D,1,D,,1
+317,single,1,B,,"[4032, 4032]",C,B,What is the object mounted on the wall in the background?,A mirror,A notice,A light,A clock,C,0,C,,0
+319,single,3,D,,"[4032, 4032]",A,D,What is the object mounted on the wall in the background?,A light,A mirror,A clock,A notice,A,0,A,,0
+321,single,1,B,,"[4032, 4032]",B,B,What is the color of the cup?,Black,Brown,Blue,Red,B,1,B,,1
+323,single,3,D,,"[4032, 4032]",D,D,What is the color of the cup?,Red,Black,Blue,Brown,D,1,D,,1
+325,single,1,B,,"[4032, 4032]",B,B,What is the primary material of the cup lying on the ground?,Metal,Cardboard,Glass,Plastic,B,1,B,,1
+327,single,3,D,,"[4032, 4032]",D,D,What is the primary material of the cup lying on the ground?,Plastic,Glass,Metal,Cardboard,D,1,D,,1
+329,single,1,B,,"[4032, 4032]",B,B,What is the object located in the center of the grassy area?,A rockery,A statue,A fountain,A tree,B,1,B,,1
+331,single,3,D,,"[4032, 4032]",D,D,What is the object located in the center of the grassy area?,A rockery,A tree,A fountain,A statue,D,1,D,,1
+333,single,1,B,,"[4032, 4032]",A,B,What is the direction indicated on the sign pointing towards Zaragoza?,Right,Straight,Left,Downward,A,0,A,,0
+335,single,3,D,,"[4032, 4032]",B,D,What is the direction indicated on the sign pointing towards Zaragoza?,Downward,Left,Right,Straight,B,0,B,,0
+337,single,1,B,,"[4032, 4032]",D,B,What is the direction indicated on the sign pointing towards Alocén?,Straight,Left,Downward,Right,D,0,D,,0
+339,single,3,D,,"[4032, 4032]",C,D,What is the direction indicated on the sign pointing towards Alocén?,Downward,Straight,Right,Left,C,0,C,,0
+341,single,1,B,,"[4032, 4032]",B,B,What color is the car?,Red,White,Blue,Black,B,1,B,,1
+343,single,3,D,,"[4032, 4032]",D,D,What color is the car?,Black,Blue,Red,White,D,1,D,,1
+345,single,1,B,,"[4032, 4032]",B,B,What is the speed limit indicated on the sign in the image?,20 km/h,30 km/h,40 km/h,60 km/h,B,1,B,,1
+347,single,3,D,,"[4032, 4032]",D,D,What is the speed limit indicated on the sign in the image?,20 km/h,40 km/h,60 km/h,30 km/h,D,1,D,,1
+349,single,1,B,,"[4032, 4032]",B,B,What is the color of the flag?,Black,Red,White,Blue,B,1,B,,1
+351,single,3,D,,"[4032, 4032]",D,D,What is the color of the flag?,Blue,Black,White,Red,D,1,D,,1
+353,single,1,B,,"[4032, 4032]",B,B,What is the name written on the boat?,GENDALA,GONDOLA,GENDOLA,GODOLA,B,1,B,,1
+355,single,3,D,,"[4032, 4032]",D,D,What is the name written on the boat?,GODOLA,GENDOLA,GENDALA,GONDOLA,D,1,D,,1
+357,single,1,B,,"[4032, 4032]",B,B,What is the speed limit indicated by the sign?,50 km/h,30 km/h,20 km/h,60 km/h,B,1,B,,1
+359,single,3,D,,"[4032, 4032]",D,D,What is the speed limit indicated by the sign?,60 km/h,20 km/h,50 km/h,30 km/h,D,1,D,,1
+361,single,1,B,,"[4032, 4032]",B,B,What is the name written on the front of the boat?,Independence,Freedom,Liberty,Froodom,B,1,B,,1
+363,single,3,D,,"[4032, 4032]",D,D,What is the name written on the front of the boat?,Froodom,Independence,Liberty,Freedom,D,1,D,,1
+365,single,1,B,,"[4032, 4032]",B,B,What is the color of the flag?,Blue and white,Red and white,Yellow and black,Green and red,B,1,B,,1
+367,single,3,D,,"[4032, 4032]",D,D,What is the color of the flag?,Green and red,Blue and white,Yellow and black,Red and white,D,1,D,,1
+369,cross,1,B,,"[4032, 1958]",B,B,What is the position of the Royal Albert Hall relative to the bus?,Directly behind the bus,To the left of the bus,In front of the bus,To the right of the bus,B,1,B,,1
+371,cross,3,D,,"[4032, 1958]",D,D,What is the position of the Royal Albert Hall relative to the bus?,To the right of the bus,Directly behind the bus,In front of the bus,To the left of the bus,D,1,D,,1
+373,cross,1,B,,"[4032, 1382]",B,B,Where are the houses located relative to the tea fields?,In the middle of the tea fields,At the top right corner,At the top left corner,In the bottom center,B,1,B,,1
+375,cross,3,D,,"[4032, 1382]",D,D,Where are the houses located relative to the tea fields?,In the bottom center,In the middle of the tea fields,At the top left corner,At the top right corner,D,1,D,,1
+377,cross,1,B,,"[4032, 1843]",B,B,What is the relative position of the white truck compared to the trams in the image?,Bottom of the trams,To the right of the trams,In top of the trams,To the left of the trams,B,1,B,,1
+379,cross,3,D,,"[4032, 1843]",D,D,What is the relative position of the white truck compared to the trams in the image?,To the left of the trams,In top of the trams,Bottom of the trams,To the right of the trams,D,1,D,,1
+381,cross,1,B,,"[4032, 4032]",C,B,What is the relative position of the red car compared to the black car?,Behind the black car,To the right of the black car,To the left of the black car,In front of the black car,C,0,C,,0
+383,cross,3,D,,"[4032, 4032]",B,D,What is the relative position of the red car compared to the black car?,Behind the black car,To the left of the black car,In front of the black car,To the right of the black car,B,0,B,,0
+385,cross,1,B,,"[4032, 2304]",A,B,What is the relative position of the pink banner compared to the green trash bin?,To the right and slightly in front of the green trash bin,To the left and slightly behind the green trash bin,To the left and slightly in front of the green trash bin,Directly above the green trash bin,A,0,A,,0
+387,cross,3,D,,"[4032, 2304]",A,D,What is the relative position of the pink banner compared to the green trash bin?,To the right and slightly in front of the green trash bin,Directly above the green trash bin,To the left and slightly in front of the green trash bin,To the left and slightly behind the green trash bin,A,0,A,,0
+389,cross,1,B,,"[4032, 4032]",D,B,What is the relative position of the person in light brown hat compared to the person wearing pink shirt?,To the right of the person wearing pink shirt,To the left of the person wearing the pink shirt,Directly in front of the person wearing pink shirt,To the right and slightly behind the person wearing the pink shirt,D,0,D,,0
+391,cross,3,D,,"[4032, 4032]",C,D,What is the relative position of the person in light brown hat compared to the person wearing pink shirt?,To the right of the person wearing pink shirt,Directly in front of the person wearing pink shirt,To the right and slightly behind the person wearing the pink shirt,To the left of the person wearing the pink shirt,C,0,C,,0
+393,cross,1,B,,"[4032, 2147]",A,B,What is the relative position of the white car compared to the large white building?,To the left and in front of the large white building,To the left and behind the large white building,To the right and in front of the large white building,To the right and behind the large white building,A,0,A,,0
+395,cross,3,D,,"[4032, 2147]",A,D,What is the relative position of the white car compared to the large white building?,To the left and in front of the large white building,To the right and behind the large white building,To the right and in front of the large white building,To the left and behind the large white building,A,0,A,,0
+397,cross,1,B,,"[4032, 1152]",B,B,What is the relative position of the black motorcycle compared to the silver car?,In front of the silver car,To the left of the silver car,To the right of the silver car,Behind the silver car,B,1,B,,1
+399,cross,3,D,,"[4032, 1152]",D,D,What is the relative position of the black motorcycle compared to the silver car?,In front of the silver car,To the right of the silver car,Behind the silver car,To the left of the silver car,D,1,D,,1
+401,cross,1,B,,"[4032, 1967]",B,B,What is the color of the flag on the left side?,"Red, white and orange","Black, red and yellow","Blue, white and red","Green, white and orange",B,1,B,,1
+403,cross,3,D,,"[4032, 1967]",D,D,What is the color of the flag on the left side?,"Blue, white and red","Green, white and orange","Red, white and orange","Black, red and yellow",D,1,D,,1
+405,cross,1,B,,"[4032, 4032]",A,B,What is the relative position of the small white building compared to the water?,Behind the water,To the right of the water,In front of the water,To the left of the water,A,0,A,,0
+407,cross,3,D,,"[4032, 4032]",A,D,What is the relative position of the small white building compared to the water?,In front of the water,Behind the water,To the left of the water,To the right of the water,A,0,A,,0
+409,cross,1,B,,"[4032, 4032]",D,B,How many computers are visible on the table?,Three computers,Five computers,Two computers,Four computers,D,0,D,,0
+411,cross,3,D,,"[4032, 4032]",A,D,How many computers are visible on the table?,Four computers,Three computers,Two computers,Five computers,A,0,A,,0
+413,cross,1,B,,"[4032, 4032]",B,B,What is the relative position of the American flag in the image?,To the right of the bear statue,To the left of the bear statue,Directly above the log,Near the center of the image,B,1,B,,1
+415,cross,3,D,,"[4032, 4032]",D,D,What is the relative position of the American flag in the image?,Near the center of the image,To the right of the bear statue,Directly above the log,To the left of the bear statue,D,1,D,,1
+417,cross,1,B,,"[4032, 2906]",B,B,"Where is the ""OPEN"" sign located in the image?",Above the entrance to the building,"Near the center, under the roof",On the right side of the bear statue,On the left side of the bear statue,B,1,B,,1
+419,cross,3,D,,"[4032, 2906]",D,D,"Where is the ""OPEN"" sign located in the image?",On the right side of the bear statue,Above the entrance to the building,On the left side of the bear statue,"Near the center, under the roof",D,1,D,,1
+421,cross,1,B,,"[4032, 4032]",B,B,What is the position of the totem pole in relation to the bear statue?,Behind the bear statue,To the left of the bear statue,To the right of the bear statue,In front of the bear statue,B,1,B,,1
+423,cross,3,D,,"[4032, 4032]",D,D,What is the position of the totem pole in relation to the bear statue?,To the right of the bear statue,Behind the bear statue,In front of the bear statue,To the left of the bear statue,D,1,D,,1
+425,cross,1,B,,"[4032, 4032]",B,B,What is the direction of the overhead electric wires in relation to the train?,Perpendicular to the train,Parallel to the train,Curved above the train,Diagonal to the train,B,1,B,,1
+427,cross,3,D,,"[4032, 4032]",A,D,What is the direction of the overhead electric wires in relation to the train?,Curved above the train,Perpendicular to the train,Diagonal to the train,Parallel to the train,A,0,A,,0
+429,cross,1,B,,"[4032, 2721]",B,B,What is the relative position of the person in the red jacket compared to the large tree?,Behind the large tree,To the right of the large tree,In front of the large tree,To the left of the large tree,B,1,B,,1
+431,cross,3,D,,"[4032, 2721]",D,D,What is the relative position of the person in the red jacket compared to the large tree?,Behind the large tree,In front of the large tree,To the left of the large tree,To the right of the large tree,D,1,D,,1
+433,cross,1,B,,"[4032, 4032]",B,B,What type of structure is visible to the right of the image?,A house,An elephant statue,A bridge,A car,B,1,B,,1
+435,cross,3,D,,"[4032, 4032]",D,D,What type of structure is visible to the right of the image?,A bridge,A house,A car,An elephant statue,D,1,D,,1
+437,cross,1,B,,"[4032, 4032]",A,B,How many people are standing in front of the entrance of the building?,Five,Four,Three,Two,A,0,A,,0
+439,cross,3,D,,"[4032, 4032]",B,D,How many people are standing in front of the entrance of the building?,Three,Five,Two,Four,B,0,B,,0
+441,cross,1,B,,"[4032, 3055]",B,B,"Which tower is closer to the viewer, the left tower or the right tower?",Both are equisdistant,The left tower,The right tower,No tower here,B,1,B,,1
+443,cross,3,D,,"[4032, 3055]",D,D,"Which tower is closer to the viewer, the left tower or the right tower?",No tower here,The right tower,Both are equisdistant,The left tower,D,1,D,,1
+445,cross,1,B,,"[4032, 3415]",B,B,What is the building behind the statue?,Capitol Building,District of Columbia Court of Appeals,White House,Supreme Court,B,1,B,,1
+447,cross,3,D,,"[4032, 3415]",D,D,What is the building behind the statue?,White House,Capitol Building,Supreme Court,District of Columbia Court of Appeals,D,1,D,,1
+449,cross,1,B,,"[4032, 4032]",B,B,Where is the statue located in the image?,The statue is located in the center of the colonnade,The statue is located on the right side of the image,The statue is located on the left side of the image,The statue is located inside the colonnade,B,1,B,,1
+451,cross,3,D,,"[4032, 4032]",D,D,Where is the statue located in the image?,The statue is located inside the colonnade,The statue is located on the left side of the image,The statue is located in the center of the colonnade,The statue is located on the right side of the image,D,1,D,,1
+453,cross,1,B,,"[4032, 4032]",C,B,What is the object directly to the right of the main entrance of the church?,A dog,A statue of a saint,A lamp post,A window,C,0,C,,0
+455,cross,3,D,,"[4032, 4032]",B,D,What is the object directly to the right of the main entrance of the church?,A window,A lamp post,A dog,A statue of a saint,B,0,B,,0
+457,cross,1,B,,"[4032, 4032]",B,B,In which direction is the child in the foreground running on the bridge?,Sideways,Away from the camera,Towards the camera,No child in the image,B,1,B,,1
+459,cross,3,D,,"[4032, 4032]",D,D,In which direction is the child in the foreground running on the bridge?,No child in the image,Towards the camera,Sideways,Away from the camera,D,1,D,,1
+461,cross,1,B,,"[4032, 4032]",B,B,What is the relative position of the person compared to the building?,The person is in front of the building,The person is located to the right of the building,No person in the image,The person is located to the left of the building,B,1,B,,1
+463,cross,3,D,,"[4032, 4032]",D,D,What is the relative position of the person compared to the building?,The person is in front of the building,No person in the image,The person is located to the left of the building,The person is located to the right of the building,D,1,D,,1
+465,cross,1,B,,"[4032, 4032]",B,B,What is located to the right of the main house in the image?,A boat,A smaller building,A car,A large tree,B,1,B,,1
+467,cross,3,D,,"[4032, 4032]",D,D,What is located to the right of the main house in the image?,A large tree,A car,A boat,A smaller building,D,1,D,,1
+469,cross,1,B,,"[4032, 4032]",B,B,Where is the clock located in the room?,No clock in the room,On the wall to the right of the main seating area,On the wall to the left of the main seating area,Above the main seating area,B,1,B,,1
+471,cross,3,D,,"[4032, 4032]",D,D,Where is the clock located in the room?,No clock in the room,On the wall to the left of the main seating area,Above the main seating area,On the wall to the right of the main seating area,D,1,D,,1
+473,cross,1,B,,"[4032, 1797]",B,B,"What is the relative position of the component labeled ""Sony"" compared to the component labeled ""Mavica""?",Behind,Right,Left,Above,B,1,B,,1
+475,cross,3,D,,"[4032, 1797]",D,D,"What is the relative position of the component labeled ""Sony"" compared to the component labeled ""Mavica""?",Behind,Above,Left,Right,D,1,D,,1
+477,single,1,B,,"[4032, 4032]",B,B,What is written on the parachute?,SWOOP,SWING,SPRING,SWIRL,B,1,B,,1
+479,single,3,D,,"[4032, 4032]",D,D,What is written on the parachute?,SPRING,SWOOP,SWIRL,SWING,D,1,D,,1
+481,single,1,B,,"[4032, 4032]",B,B,What is written on the parachute?,SPRING,SWIRL,SWING,SWOOP,B,1,B,,1
+483,single,3,D,,"[4032, 4032]",D,D,What is written on the parachute?,SPRING,SWING,SWOOP,SWIRL,D,1,D,,1
+485,single,1,B,,"[4032, 4032]",B,B,What is written on the parachute?,SWIRL,SWOOP,SWING,SPRING,B,1,B,,1
+487,single,3,D,,"[4032, 4032]",D,D,What is written on the parachute?,SWING,SWIRL,SPRING,SWOOP,D,1,D,,1
+489,single,1,B,,"[4032, 4032]",B,B,What is written on the parachute?,SWOOP,SPRING,SWIRL,SWING,B,1,B,,1
+491,single,3,D,,"[4032, 4032]",D,D,What is written on the parachute?,SWIRL,SWOOP,SWING,SPRING,D,1,D,,1
+493,single,1,B,,"[4032, 4032]",B,B,What word is visible on the suitcase?,Dolly,Dally,Rally,Daily,B,1,B,,1
+495,single,3,D,,"[4032, 4032]",D,D,What word is visible on the suitcase?,Daily,Dolly,Rally,Dally,D,1,D,,1
+497,single,1,B,,"[4032, 4032]",B,B,What word is visible on the suitcase?,Rally,Dolly,Dally,Daily,B,1,B,,1
+499,single,3,D,,"[4032, 4032]",D,D,What word is visible on the suitcase?,Rally,Daily,Dally,Dolly,D,1,D,,1
+501,single,1,B,,"[4032, 4032]",A,B,What word is written on the hang glider?,Cloudy,Windy,Sunny,Stormy,A,0,A,,0
+503,single,3,D,,"[4032, 4032]",D,D,What word is written on the hang glider?,Stormy,Sunny,Cloudy,Windy,D,1,D,,1
+505,single,1,B,,"[4032, 4032]",B,B,What word is written on the hang glider?,Windy,Cloudy,Sunny,Stormy,B,1,B,,1
+507,single,3,D,,"[4032, 4032]",D,D,What word is written on the hang glider?,Sunny,Stormy,Windy,Cloudy,D,1,D,,1
+509,single,1,B,,"[4032, 4032]",B,B,What word is written on the hang glider?,Windy,Sunny,Cloudy,Stormy,B,1,B,,1
+511,single,3,D,,"[4032, 4032]",D,D,What word is written on the hang glider?,Cloudy,Windy,Stormy,Sunny,D,1,D,,1
+513,single,1,B,,"[4032, 4032]",B,B,What word is written on the hang glider?,Windy,Stormy,Cloudy,Sunny,B,1,B,,1
+515,single,3,D,,"[4032, 4032]",D,D,What word is written on the hang glider?,Sunny,Windy,Cloudy,Stormy,D,1,D,,1
+517,single,1,B,,"[4032, 4032]",B,B,What is the license plate number of the car?,217722-RMA,217722-ROMA,21722-ROMA,217722-ROM,B,1,B,,1
+519,single,3,D,,"[4032, 4032]",D,D,What is the license plate number of the car?,21722-ROMA,217722-ROM,217722-RMA,217722-ROMA,D,1,D,,1
+521,cross,1,B,,"[4032, 3455]",B,B,Where is the bird positioned in relation to the car?,Behind the car,To the left side on the ground in front of the car,To the right side of the car,On top of the car,B,1,B,,1
+523,cross,3,D,,"[4032, 3455]",D,D,Where is the bird positioned in relation to the car?,On top of the car,Behind the car,To the right side of the car,To the left side on the ground in front of the car,D,1,D,,1
+525,single,1,B,,"[4032, 4032]",B,B,What is written inside the red rectangle on the sign?,"Muzium Kebudayaan Negara, National Culture Museum","Muzium Tekstil Negara, National Textile Museum","Muzium Tekstil Negara, National Music Museum","Muzium Kesenian Negara, National Art Museum",B,1,B,,1
+527,single,3,D,,"[4032, 4032]",D,D,What is written inside the red rectangle on the sign?,"Muzium Kebudayaan Negara, National Culture Museum","Muzium Kesenian Negara, National Art Museum","Muzium Tekstil Negara, National Music Museum","Muzium Tekstil Negara, National Textile Museum",D,1,D,,1
+529,single,1,B,,"[4032, 4032]",B,B,What is written inside the red rectangle on the sign?,AGRC BANK,AGRO BANK,AGRA BANK,AGRT BANK,B,1,B,,1
+531,single,3,D,,"[4032, 4032]",D,D,What is written inside the red rectangle on the sign?,AGRT BANK,AGRA BANK,AGRC BANK,AGRO BANK,D,1,D,,1
+533,cross,1,B,,"[4032, 4032]",B,B,Which direction is the taller white building in relation to the National Textile Museum?,Above,Right,Behind,Left,B,1,B,,1
+535,cross,3,D,,"[4032, 4032]",D,D,Which direction is the taller white building in relation to the National Textile Museum?,Behind,Left,Above,Right,D,1,D,,1
+537,single,1,B,,"[4032, 4032]",B,B,What word is written on the building to the left in the image?,office,family,five,house,B,1,B,,1
+539,single,3,D,,"[4032, 4032]",D,D,What word is written on the building to the left in the image?,office,house,five,family,D,1,D,,1
+541,cross,1,B,,"[4032, 1330]",B,B,What color is the car located to the right of the orange car in the image?,Red,Yellow,Black,Blue,B,1,B,,1
+543,cross,3,D,,"[4032, 1330]",D,D,What color is the car located to the right of the orange car in the image?,Red,Black,Blue,Yellow,D,1,D,,1
+545,cross,1,B,,"[4032, 4032]",B,B,What is the object placed directly in front of the bench on the left side of the image?,car,bicycle,scooter,trash can,B,1,B,,1
+547,cross,3,D,,"[4032, 4032]",D,D,What is the object placed directly in front of the bench on the left side of the image?,scooter,trash can,car,bicycle,D,1,D,,1
+549,cross,1,B,,"[4032, 4032]",B,B,How many people are seated at the table on the right side of the image where a woman in a striped shirt is standing?,Two people,Three people,Five people,Four people,B,1,B,,1
+551,cross,3,D,,"[4032, 4032]",D,D,How many people are seated at the table on the right side of the image where a woman in a striped shirt is standing?,Two people,Four people,Five people,Three people,D,1,D,,1
+553,cross,1,B,,"[4032, 4032]",B,B,What object can be seen inside the partially built brick structure?,A plastic bag,A wooden box with flowers,A metal chair,A dog,B,1,B,,1
+555,cross,3,D,,"[4032, 4032]",D,D,What object can be seen inside the partially built brick structure?,A plastic bag,A dog,A metal chair,A wooden box with flowers,D,1,D,,1
+557,cross,1,B,,"[4032, 616]",B,B,What is the position of the chair relative to the bicycles?,In front of the bicycles,To the left of the bicycles,To the right of the bicycles,Behind the bicycles,B,1,B,,1
+559,cross,3,D,,"[4032, 616]",D,D,What is the position of the chair relative to the bicycles?,To the right of the bicycles,Behind the bicycles,In front of the bicycles,To the left of the bicycles,D,1,D,,1
+561,cross,1,B,,"[4032, 4032]",A,B,How many bicycles are visible near the building's entrance?,Two,Three,Four,One,A,0,A,,0
+563,cross,3,D,,"[4032, 4032]",C,D,How many bicycles are visible near the building's entrance?,Four,One,Two,Three,C,0,C,,0
+565,cross,1,B,,"[4032, 4032]",D,B,What is the position of the car relative to the statue of lion?,In front of the statue of lion,To the left behind of statue of lion,To the right behind of statue of lion,Behind the statue of lion,D,0,D,,0
+567,cross,3,D,,"[4032, 4032]",D,D,What is the position of the car relative to the statue of lion?,Behind the statue of lion,In front of the statue of lion,To the right behind of statue of lion,To the left behind of statue of lion,D,1,D,,1
+569,cross,1,B,,"[4032, 3212]",B,B,What is the position of the car relative to the central tower of the building?,Behind the building,Left,Right,In front of the building,B,1,B,,1
+571,cross,3,D,,"[4032, 3212]",D,D,What is the position of the car relative to the central tower of the building?,Behind the building,Right,In front of the building,Left,D,1,D,,1
+573,cross,1,B,,"[4032, 4032]",B,B,What is the primary function of the object in the red circle?,To store chemicals for laboratory use,To hold and dispense water for drinking,To be used as a decorative item,To serve as a container for cooking oil,B,1,B,,1
+575,cross,3,D,,"[4032, 4032]",D,D,What is the primary function of the object in the red circle?,To serve as a container for cooking oil,To store chemicals for laboratory use,To be used as a decorative item,To hold and dispense water for drinking,D,1,D,,1
+577,cross,1,B,,"[4032, 4032]",B,B,What is the purpose of the label in the red circle?,The label indicates that the bottle costs an extra 10 cents in California,The label indicates that consumers can get a refund of 10 cents if they return the bottle to a recycling center in California,The label is a discount coupon for purchasing the bottle,The label indicates a special tax that applies only to this brand of water in California,B,1,B,,1
+579,cross,3,D,,"[4032, 4032]",D,D,What is the purpose of the label in the red circle?,The label is a discount coupon for purchasing the bottle,The label indicates that the bottle costs an extra 10 cents in California,The label indicates a special tax that applies only to this brand of water in California,The label indicates that consumers can get a refund of 10 cents if they return the bottle to a recycling center in California,D,1,D,,1
+581,cross,1,B,,"[4032, 4032]",B,B,What does the label in the red circle signify?,The bottle is made from 100% recycled materials,The manufacturer assures the quality of the product and may offer a refund or relpacement if the consumer is not satisfied,The label guarantees that the bottle will not leak,The label indicates that the water is 100% pure with no additives,B,1,B,,1
+583,cross,3,D,,"[4032, 4032]",D,D,What does the label in the red circle signify?,The bottle is made from 100% recycled materials,The label guarantees that the bottle will not leak,The label indicates that the water is 100% pure with no additives,The manufacturer assures the quality of the product and may offer a refund or relpacement if the consumer is not satisfied,D,1,D,,1
+585,cross,1,B,,"[4032, 4032]",B,B,What does the Chinese text in the red rectangle translate to in English?,Hong Kong Market,Tong Fuk Nam Trading,Happy Fortune Shop,Dragon Street Bazaar,B,1,B,,1
+587,cross,3,D,,"[4032, 4032]",D,D,What does the Chinese text in the red rectangle translate to in English?,Hong Kong Market,Dragon Street Bazaar,Happy Fortune Shop,Tong Fuk Nam Trading,D,1,D,,1
+589,cross,1,B,,"[4032, 2894]",C,B,"On the provided map, which two numbered locations belong to the same country?",Locations 2 and 3,Locations 1 and 4,Locations 1 and 2,Locations 3 and 4,C,0,C,,0
+591,cross,3,D,,"[4032, 2894]",B,D,"On the provided map, which two numbered locations belong to the same country?",Locations 1 and 2,Locations 3 and 4,Locations 2 and 3,Locations 1 and 4,B,0,B,,0
+593,cross,1,B,,"[4032, 2178]",A,B,"On the provided map, which two numbered locations belong to the same country?",Locations 2 and 4,Locations 1 and 2,Locations 1 and 4,Locations 3 and 4,A,0,A,,0
+595,cross,3,D,,"[4032, 2178]",D,D,"On the provided map, which two numbered locations belong to the same country?",Locations 2 and 4,Locations 3 and 4,Locations 1 and 4,Locations 1 and 2,D,1,D,,1
+597,cross,1,B,,"[4032, 2485]",C,B,"On the provided map, which two numbered locations belong to the same country?",Locations 3 and 4,Locations 1 and 2,Locations 2 and 4,Locations 1 and 4,C,0,C,,0
+599,cross,3,D,,"[4032, 2485]",C,D,"On the provided map, which two numbered locations belong to the same country?",Locations 1 and 4,Locations 3 and 4,Locations 2 and 4,Locations 1 and 2,C,0,C,,0
+601,cross,1,B,,"[4032, 2677]",D,B,"On the provided map, which two numbered locations belong to the same country?",Locations 1 and 2,Locations 1 and 4,Locations 2 and 3,Locations 3 and 4,D,0,D,,0
+603,cross,3,D,,"[4032, 2677]",C,D,"On the provided map, which two numbered locations belong to the same country?",Locations 2 and 3,Locations 3 and 4,Locations 1 and 2,Locations 1 and 4,C,0,C,,0
+605,cross,1,B,,"[4032, 2139]",B,B,"On the provided map, which two numbered locations belong to the same country?",Locations 2 and 3,Locations 1 and 2,Locations 2 and 4,Locations 1 and 3,B,1,B,,1
+607,cross,3,D,,"[4032, 2139]",D,D,"On the provided map, which two numbered locations belong to the same country?",Locations 2 and 3,Locations 1 and 3,Locations 2 and 4,Locations 1 and 2,D,1,D,,1
+609,cross,1,B,,"[4032, 2139]",B,B,"On the provided map, which two numbered locations belong to the same country?",Locations 2 and 3,Locations 1 and 2,Locations 1 and 3,Locations 2 and 4,B,1,B,,1
+611,cross,3,D,,"[4032, 2139]",D,D,"On the provided map, which two numbered locations belong to the same country?",Locations 2 and 3,Locations 1 and 3,Locations 2 and 4,Locations 1 and 2,D,1,D,,1
+613,cross,1,B,,"[4032, 2139]",B,B,"On the provided map, which two numbered locations belong to the same country?",Locations 2 and 4,Locations 1 and 2,Locations 2 and 3,Locations 1 and 3,B,1,B,,1
+615,cross,3,D,,"[4032, 2139]",D,D,"On the provided map, which two numbered locations belong to the same country?",Locations 2 and 4,Locations 1 and 3,Locations 2 and 3,Locations 1 and 2,D,1,D,,1
+617,cross,1,B,,"[4032, 2139]",B,B,"On the provided map, which two numbered locations belong to the same country?",Locations 1 and 3,Locations 1 and 4,Locations 2 and 4,Locations 2 and 3,B,1,B,,1
+619,cross,3,D,,"[4032, 2139]",D,D,"On the provided map, which two numbered locations belong to the same country?",Locations 2 and 4,Locations 2 and 3,Locations 1 and 3,Locations 1 and 4,D,1,D,,1
+621,cross,1,B,,"[4032, 2139]",C,B,"On the provided map, which two numbered locations belong to the same country?",Locations 1 and 2,Locations 1 and 4,Locations 1 and 3,Locations 2 and 4,C,0,C,,0
+623,cross,3,D,,"[4032, 2139]",A,D,"On the provided map, which two numbered locations belong to the same country?",Locations 1 and 3,Locations 1 and 2,Locations 2 and 4,Locations 1 and 4,A,0,A,,0
+625,cross,1,B,,"[4032, 2139]",B,B,"On the provided map, which two numbered locations belong to the same country?",Locations 1 and 3,Locations 1 and 2,Locations 2 and 3,Locations 2 and 4,B,1,B,,1
+627,cross,3,D,,"[4032, 2139]",D,D,"On the provided map, which two numbered locations belong to the same country?",Locations 2 and 4,Locations 2 and 3,Locations 1 and 3,Locations 1 and 2,D,1,D,,1
+629,cross,1,B,,"[4032, 2139]",D,B,"On the provided map, which two numbered locations belong to the same country?",Locations 1 and 2,Locations 1 and 3,Locations 2 and 4,Locations 2 and 3,D,0,D,,0
+631,cross,3,D,,"[4032, 2139]",B,D,"On the provided map, which two numbered locations belong to the same country?",Locations 2 and 4,Locations 1 and 2,Locations 2 and 3,Locations 1 and 3,B,0,B,,0
+633,cross,1,B,,"[4032, 2139]",C,B,"On the provided map, which two numbered locations belong to the same country?",Locations 2 and 4,Locations 1 and 3,Locations 2 and 3,Locations 1 and 4,C,0,C,,0
+635,cross,3,D,,"[4032, 2139]",B,D,"On the provided map, which two numbered locations belong to the same country?",Locations 2 and 3,Locations 1 and 4,Locations 2 and 4,Locations 1 and 3,B,0,B,,0
+637,cross,1,B,,"[4032, 2688]",B,B,Which president's face is highlighted in the red rectangle on Mount Rushmore?,Thomas Jefferson,George Washington,Theodore Roosevelt,Abraham Lincoln,B,1,B,,1
+639,cross,3,D,,"[4032, 2688]",D,D,Which president's face is highlighted in the red rectangle on Mount Rushmore?,Abraham Lincoln,Thomas Jefferson,Theodore Roosevelt,George Washington,D,1,D,,1
+641,cross,1,B,,"[4032, 2688]",B,B,Which president's face is highlighted in the red rectangle on Mount Rushmore?,Abraham Lincoln,Thomas Jefferson,Theodore Roosevelt,George Washington,B,1,B,,1
+643,cross,3,D,,"[4032, 2688]",A,D,Which president's face is highlighted in the red rectangle on Mount Rushmore?,Theodore Roosevelt,George Washington,Abraham Lincoln,Thomas Jefferson,A,0,A,,0
+645,cross,1,B,,"[4032, 2688]",B,B,Which president's face is highlighted in the red rectangle on Mount Rushmore?,Thomas Jefferson,Theodore Roosevelt,George Washington,Abraham Lincoln,B,1,B,,1
+647,cross,3,D,,"[4032, 2688]",C,D,Which president's face is highlighted in the red rectangle on Mount Rushmore?,George Washington,Thomas Jefferson,Abraham Lincoln,Theodore Roosevelt,C,0,C,,0
+649,cross,1,B,,"[4032, 2688]",B,B,Which president's face is highlighted in the red rectangle on Mount Rushmore?,Thomas Jefferson,Abraham Lincoln,George Washington,Theodore Roosevelt,B,1,B,,1
+651,cross,3,D,,"[4032, 2688]",D,D,Which president's face is highlighted in the red rectangle on Mount Rushmore?,Thomas Jefferson,George Washington,Theodore Roosevelt,Abraham Lincoln,D,1,D,,1
+653,cross,1,B,,"[4032, 2688]",A,B,Which president's face is highlighted in the red rectangle on Mount Rushmore?,Theodore Roosevelt,George Washington,Thomas Jefferson,Abraham Lincoln,A,0,A,,0
+655,cross,3,D,,"[4032, 2688]",A,D,Which president's face is highlighted in the red rectangle on Mount Rushmore?,Theodore Roosevelt,Abraham Lincoln,Thomas Jefferson,George Washington,A,0,A,,0
+657,cross,1,B,,"[4032, 2688]",C,B,Which president's face is highlighted in the red rectangle on Mount Rushmore?,George Washington,Thomas Jefferson,Abraham Lincoln,Theodore Roosevelt,C,0,C,,0
+659,cross,3,D,,"[4032, 2688]",A,D,Which president's face is highlighted in the red rectangle on Mount Rushmore?,Theodore Roosevelt,Abraham Lincoln,George Washington,Thomas Jefferson,A,0,A,,0
+661,cross,1,B,,"[4032, 2688]",B,B,Which president's face is highlighted in the red rectangle on Mount Rushmore?,Abraham Lincoln,Theodore Roosevelt,Thomas Jefferson,George Washington,B,1,B,,1
+663,cross,3,D,,"[4032, 2688]",D,D,Which president's face is highlighted in the red rectangle on Mount Rushmore?,Thomas Jefferson,Abraham Lincoln,George Washington,Theodore Roosevelt,D,1,D,,1
+665,cross,1,B,,"[4032, 2688]",D,B,Which president's face is highlighted in the red rectangle on Mount Rushmore?,Thomas Jefferson,Abraham Lincoln,George Washington,Theodore Roosevelt,D,0,D,,0
+667,cross,3,D,,"[4032, 2688]",C,D,Which president's face is highlighted in the red rectangle on Mount Rushmore?,George Washington,Thomas Jefferson,Theodore Roosevelt,Abraham Lincoln,C,0,C,,0
+669,cross,1,B,,"[4032, 2813]",A,B,What is the sum of the sales for Item 1 and Item 6?,95,97,96,94,A,0,A,,0
+671,cross,3,D,,"[4032, 2813]",C,D,What is the sum of the sales for Item 1 and Item 6?,96,95,94,97,C,0,C,,0
+673,cross,1,B,,"[4032, 2813]",A,B,What is the average sales of Item 10 and Item 15?,9,6,15,12,A,0,A,,0
+675,cross,3,D,,"[4032, 2813]",C,D,What is the average sales of Item 10 and Item 15?,12,15,9,6,C,0,C,,0
+677,cross,1,B,,"[4032, 2848]",A,B,What is the sum of the sales for Item 1 and Item 6?,95,97,96,94,A,0,A,,0
+679,cross,3,D,,"[4032, 2848]",A,D,What is the sum of the sales for Item 1 and Item 6?,95,96,94,97,A,0,A,,0
+681,cross,1,B,,"[4032, 2848]",C,B,What is the average sales of Item 10 and Item 15?,9,6,12,15,C,0,C,,0
+683,cross,3,D,,"[4032, 2848]",C,D,What is the average sales of Item 10 and Item 15?,15,12,9,6,C,0,C,,0
+685,cross,1,B,,"[4032, 2841]",A,B,What is the sum of the sales for Item 1 and Item 6?,96,97,94,95,A,0,A,,0
+687,cross,3,D,,"[4032, 2841]",A,D,What is the sum of the sales for Item 1 and Item 6?,96,95,94,97,A,0,A,,0
+689,cross,1,B,,"[4032, 2841]",C,B,What is the average sales of Item 10 and Item 15?,15,6,12,9,C,0,C,,0
+691,cross,3,D,,"[4032, 2841]",C,D,What is the average sales of Item 10 and Item 15?,15,9,12,6,C,0,C,,0
+693,cross,1,B,,"[4032, 2858]",A,B,What is the sum of the sales for Item 1 and Item 6?,95,97,94,96,A,0,A,,0
+695,cross,3,D,,"[4032, 2858]",A,D,What is the sum of the sales for Item 1 and Item 6?,96,94,95,97,A,0,A,,0
+697,cross,1,B,,"[4032, 2858]",C,B,What is the average sales of Item 10 and Item 15?,9,6,12,15,C,0,C,,0
+699,cross,3,D,,"[4032, 2858]",C,D,What is the average sales of Item 10 and Item 15?,15,9,12,6,C,0,C,,0
+701,cross,1,B,,"[4032, 2787]",A,B,What is the sum of the sales for Item 1 and Item 6?,96,97,94,95,A,0,A,,0
+703,cross,3,D,,"[4032, 2787]",A,D,What is the sum of the sales for Item 1 and Item 6?,96,94,95,97,A,0,A,,0
+705,cross,1,B,,"[4032, 2787]",D,B,What is the average sales of Item 10 and Item 15?,9,6,15,12,D,0,D,,0
+707,cross,3,D,,"[4032, 2787]",C,D,What is the average sales of Item 10 and Item 15?,9,15,12,6,C,0,C,,0
+709,single,1,B,,"[4032, 4032]",A,B,What is the color of the flag?,blue,white,red,green,A,0,A,,0
+711,single,3,D,,"[4032, 4032]",D,D,What is the color of the flag?,red,green,blue,white,D,1,D,,1
+713,single,1,B,,"[4032, 4032]",B,B,What is the color of the car?,white,red,blue,green,B,1,B,,1
+715,single,3,D,,"[4032, 4032]",D,D,What is the color of the car?,blue,white,green,red,D,1,D,,1
+717,single,1,B,,"[4032, 4032]",B,B,What is the color of the house?,blue,white,green,red,B,1,B,,1
+719,single,3,D,,"[4032, 4032]",D,D,What is the color of the house?,blue,red,green,white,D,1,D,,1
+721,cross,1,B,,"[4032, 4032]",A,B,How many people are there in the boat?,Three,Four,Two,One,A,0,A,,0
+723,cross,3,D,,"[4032, 4032]",A,D,How many people are there in the boat?,Three,One,Two,Four,A,0,A,,0
+725,single,1,B,,"[4032, 4032]",B,B,What's the color of the car?,White,Red,Blue,Green,B,1,B,,1
+727,single,3,D,,"[4032, 4032]",D,D,What's the color of the car?,Green,White,Blue,Red,D,1,D,,1
+729,cross,1,B,,"[4032, 1847]",B,B,What piece of equipment is prominently visible in the person's possession?,A tennis racket,A golf bag with golf clubs,A baseball bat,A fishing rod,B,1,B,,1
+731,cross,3,D,,"[4032, 1847]",D,D,What piece of equipment is prominently visible in the person's possession?,A fishing rod,A tennis racket,A baseball bat,A golf bag with golf clubs,D,1,D,,1
+733,cross,1,B,,"[4032, 1967]",B,B,Which country's flag is on the left?,American,Germany,United Kingdom,Japan,B,1,B,,1
+735,cross,3,D,,"[4032, 1967]",D,D,Which country's flag is on the left?,United Kingdom,American,Japan,Germany,D,1,D,,1
+737,cross,1,B,,"[4032, 1967]",B,B,The flag on the right in the image represents which German federal state?,Baden-Württemberg,Bavaria,Hesse,Saxony,B,1,B,,1
+739,cross,3,D,,"[4032, 1967]",D,D,The flag on the right in the image represents which German federal state?,Baden-Württemberg,Hesse,Saxony,Bavaria,D,1,D,,1
+741,cross,1,B,,"[4032, 4032]",B,B,Which country's naval ship is depicted in the image based on the flag shown?,Belgium,Netherlands,France,Germany,B,1,B,,1
+743,cross,3,D,,"[4032, 4032]",D,D,Which country's naval ship is depicted in the image based on the flag shown?,Germany,Belgium,France,Netherlands,D,1,D,,1
+745,single,1,B,,"[4032, 4032]",B,B,In which country is this license plate registered?,Norway,Iceland,Sweden,China,B,1,B,,1
+747,single,3,D,,"[4032, 4032]",D,D,In which country is this license plate registered?,Sweden,China,Norway,Iceland,D,1,D,,1
+749,single,1,B,,"[4032, 4032]",B,B,Who is the founder of the company that makes the square white adapter shown in the image?,Bill Gates,Steve Jobs,Wenbin Wang,Jeff Bezos,B,1,B,,1
+751,single,3,D,,"[4032, 4032]",D,D,Who is the founder of the company that makes the square white adapter shown in the image?,Wenbin Wang,Bill Gates,Jeff Bezos,Steve Jobs,D,1,D,,1
+753,cross,1,B,,"[4032, 4032]",B,B,What is the position of the blue backpack relative to the airplane?,Upon and to the right of the airplane,Below and to the left of the airplane,Upon and to the left of the airplane,Below and to the right of the airplane,B,1,B,,1
+755,cross,3,D,,"[4032, 4032]",D,D,What is the position of the blue backpack relative to the airplane?,Upon and to the left of the airplane,Upon and to the right of the airplane,Below and to the right of the airplane,Below and to the left of the airplane,D,1,D,,1
+757,cross,1,B,,"[4032, 4032]",B,B,What is the position of the blue backpack relative to the umbrella?,Below and to the left of the umbrella,Below and to the right of the umbrella,Upon and to the left of the umbrella,Upon and to the right of the umbrella,B,1,B,,1
+759,cross,3,D,,"[4032, 4032]",D,D,What is the position of the blue backpack relative to the umbrella?,Upon and to the left of the umbrella,Upon and to the right of the umbrella,Below and to the left of the umbrella,Below and to the right of the umbrella,D,1,D,,1
+761,cross,1,B,,"[4032, 4032]",B,B,What is the position of the blue backpack relative to the wooden box?,Below the wooden box,On top of the wooden box,To the left of the wooden box,To the right of the wooden box,B,1,B,,1
+763,cross,3,D,,"[4032, 4032]",C,D,What is the position of the blue backpack relative to the wooden box?,Below the wooden box,To the right of the wooden box,To the left of the wooden box,On top of the wooden box,C,0,C,,0
+765,cross,1,B,,"[4032, 4032]",B,B,What is the position of the wooden jewelry box relative to the clock?,To the right of the clock,To the left of the clock,Below the clock,Over the clock,B,1,B,,1
+767,cross,3,D,,"[4032, 4032]",B,D,What is the position of the wooden jewelry box relative to the clock?,To the right of the clock,Below the clock,Over the clock,To the left of the clock,B,0,B,,0
+769,cross,1,B,,"[4032, 4032]",B,B,How many chairs are there in the image?,One,Two,Four,Three,B,1,B,,1
+771,cross,3,D,,"[4032, 4032]",D,D,How many chairs are there in the image?,Three,One,Four,Two,D,1,D,,1
+773,cross,1,B,,"[4032, 4032]",A,B,What direction are the chairs facing in the image?,The chairs are facing the window,The chairs are facing each other,The chairs are facing towards the staircase,The chairs are facing away from each other,A,0,A,,0
+775,cross,3,D,,"[4032, 4032]",A,D,What direction are the chairs facing in the image?,The chairs are facing the window,The chairs are facing away from each other,The chairs are facing towards the staircase,The chairs are facing each other,A,0,A,,0
+777,cross,1,B,,"[4032, 697]",B,B,What is the position of the blue backpack relative to the warning sign?,To the right of the warning sign,To the left of the warning sign,Below the warning sign,On top of the warning sign,B,1,B,,1
+779,cross,3,D,,"[4032, 697]",D,D,What is the position of the blue backpack relative to the warning sign?,Below the warning sign,To the right of the warning sign,On top of the warning sign,To the left of the warning sign,D,1,D,,1
+781,cross,1,B,,"[4032, 4032]",A,B,What is the position of the black car relative to the tram?,To the left of the tram,Behind the tram,In front of the tram,To the right of the tram,A,0,A,,0
+783,cross,3,D,,"[4032, 4032]",A,D,What is the position of the black car relative to the tram?,To the left of the tram,In front of the tram,To the right of the tram,Behind the tram,A,0,A,,0
+785,cross,1,B,,"[4032, 4032]",B,B,How many people are there in the image?,Three,Four,Two,One,B,1,B,,1
+787,cross,3,D,,"[4032, 4032]",C,D,How many people are there in the image?,Two,One,Three,Four,C,0,C,,0
+789,cross,1,B,,"[4032, 3459]",B,B,How many people are there in the image?,Two,Five,Four,Three,B,1,B,,1
+791,cross,3,D,,"[4032, 3459]",D,D,How many people are there in the image?,Four,Two,Three,Five,D,1,D,,1
+793,cross,1,B,,"[4032, 4032]",B,B,How many people are there in the image?,One,Two,Four,Three,B,1,B,,1
+795,cross,3,D,,"[4032, 4032]",D,D,How many people are there in the image?,One,Three,Four,Two,D,1,D,,1
+797,cross,1,B,,"[4032, 614]",B,B,What is the position of the boat relative to the buildings?,Below the buildings,To the left of the buildings,On the top of the buildings,To the right of the buildings,B,1,B,,1
+799,cross,3,D,,"[4032, 614]",D,D,What is the position of the boat relative to the buildings?,On the top of the buildings,Below the buildings,To the right of the buildings,To the left of the buildings,D,1,D,,1

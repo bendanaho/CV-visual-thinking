@@ -1,0 +1,192 @@
+index,question,A,B,C,D,answer,category,prediction,pred_letter,correct
+0,What is the material of the glove?,rubber,cotton,kevlar,leather,A,direct_attributes,A,A,True
+1,What is the color of the dustpan?,purple,red,blue,white,C,direct_attributes,C,C,True
+2,What kind of animal is in the poster?,dove,horse,dog,cat,A,direct_attributes,A,A,True
+3,What is the color of the woman's scarf?,white,red,yellow,green,B,direct_attributes,B,B,True
+4,What is the pose of the woman with yellow backpack?,walking,running,squatting,standing,C,direct_attributes,A,A,False
+5,What is the color of the cart?,red,white,black,green,D,direct_attributes,D,D,True
+6,What is the color of the candles?,red,yellow,gray,white,B,direct_attributes,B,B,True
+7,What is the color of the Apple logo?,polychromatic,red,white,silver,A,direct_attributes,C,C,False
+8,What is the color of the plastic stool?,black,blue,white,red,B,direct_attributes,B,B,True
+9,What is the color of the tissue box?,gray,white,black,blue,D,direct_attributes,B,B,False
+10,What is the color of the man's helmet?,white,red,yellow,blue,C,direct_attributes,C,C,True
+11,What is the color of the woman's shirt?,white,purple,blue,pink,B,direct_attributes,B,B,True
+12,What is the color of the slippers?,black,red,blue,pink,C,direct_attributes,C,C,True
+13,What is the color of the cart?,green,white,black,silver,A,direct_attributes,A,A,True
+14,What is the cartoon character on the clock.,Bugs Bunny,Mickey Mouse,SpongeBob,Donald Duck,B,direct_attributes,B,B,True
+15,What is the color of the suitcase?,red,gray,black,brown,D,direct_attributes,D,D,True
+16,What is the color of the little girl's shirt?,yellow,pink,white,black,B,direct_attributes,B,B,True
+17,What is the color of the bicycle?,blue,white,silver,red,D,direct_attributes,D,D,True
+18,What is the material of the stool?,bamboo,steel,plastic,wood,C,direct_attributes,C,C,True
+19,What is the color of the bucket?,white,red,black,green,A,direct_attributes,A,A,True
+20,What is the color of the shovel?,yellow,red,blue,black,C,direct_attributes,C,C,True
+21,What kind of animal is on the blue sail?,spider,dog,fish,bird,A,direct_attributes,A,A,True
+22,What is the color of the SUV car?,black,red,silver,blue,C,direct_attributes,A,A,False
+23,What is the color of the pink-haired woman's handbag?,brown,white,red,pink,B,direct_attributes,B,B,True
+24,What is the color of the car?,white,black,silver,red,B,direct_attributes,B,B,True
+25,What is the color of the bicycle?,black,red,white,yellow,D,direct_attributes,D,D,True
+26,What is the color of the parachute?,blue,yellow,green,red,B,direct_attributes,B,B,True
+27,What is the color of the motorcycle?,blue,orange,white,black,B,direct_attributes,B,B,True
+28,What is the color of the woman's jacket?,black,red,blue,orange,C,direct_attributes,C,C,True
+29,What is the color of the man's cap?,white,red,gray,blue,B,direct_attributes,B,B,True
+30,What is the color of the pet collar?,purple,red,yellow,black,A,direct_attributes,A,A,True
+31,What is the color of the telephone?,green,white,orange,blue,C,direct_attributes,C,C,True
+32,What is the color of the water bottle?,black,red,white,blue,B,direct_attributes,B,B,True
+33,What is the color of the man's cap?,yellow,red,gray,green,C,direct_attributes,C,C,True
+34,What is the color of the helmet?,green,blue,red,white,A,direct_attributes,B,B,False
+35,What is the color of the woman's bikini?,white,red,black,yellow,C,direct_attributes,C,C,True
+36,What is the color of the flower?,pink,yellow,red,white,D,direct_attributes,D,D,True
+37,What is the color of the clock?,black,yellow,green,red,C,direct_attributes,C,C,True
+38,Is the color of the motorcycle orange or green?,green,orange,,,B,direct_attributes,B,B,True
+39,What is the color of the bag?,white,black,purple,yellow,C,direct_attributes,C,C,True
+40,Is the color of the motorcycle red or blue?,red,blue,,,B,direct_attributes,B,B,True
+41,What is the color of the man's cap?,white,green,black,red,C,direct_attributes,C,C,True
+42,What is the color of the van?,red,white,silver,black,A,direct_attributes,A,A,True
+43,What is the color of the car?,red,white,silver,black,B,direct_attributes,B,B,True
+44,What is the color of the toothbrush?,green,blue,yellow,red,D,direct_attributes,"First, identify the toothbrushes in the image. <box>[1592,896,1624,924]</box> <box>[1600,896,1632,924]</box> <box>[1612,896,1640,924]</box> <box>[1624,896,1652,924]</box> <box>[1636,896,1664,924]</box> <box>[1648,896,1676,924]</box> <box>[1660,896,1688,924]</box> <box>[1672,896,1696,924]</box> <box>[1684,896,1712,924]</box> <box>[1696,896,1720,924]</box> <box>[1708,896,1732,924]</box> <box>[1720,896,1744,924]</box> <box>[1732,896,1756,924]</box> <box>[1744,896,1768,924]</box> <box>[1756,896,1780,924]</box> <box>[1768,896,1792,924]</box> <box>[1776,896,1800,924]</box> <box>[1788,896,1812,924]</box> <box>[1800,896,1824,924]</box> <box>[1812,896,1836,924]</box> <box>[1824,896,1848,924]</box> <box>[1836,896,1860,924]</box> <box>[1848,896,1872,924]</box> <box>[1856,896,1880,924]</box> <box>[1864,896,1888,924]</box> <box>[1872,896,1896,924]</box> <box>[1880,896,1904,924]</box> <box>[1892,896,1916,924]</box> <box>[1900,896,1924,924]</box> <box>[1912,896,1936,924]</box> <box>[1920,896,1944,924]</box> <box>[1932,896,1956,924]</box> <box>[1940,896,1964,924]</box> <box>[1956,896,1976,924]</box> <box>[1964,896,1988,924]</box> <box>[1976,896,1998,924]</box> <box>[1988,896,2012,924]</box> <box>[1996,896,2018,924]</box> <box>[2004,896,2028,924]</box> <box>[2016,896,2038,924]</box> <box>[2028,896,2052,924]</box> <box>[2036,896,2058,924]</box> <box>[2044,896,2068,924]</box> <box>[2052,896,2076,924]</box> <",,False
+45,What is the color of the handbag?,brown,black,red,white,D,direct_attributes,"First, identify the people in the image who are carrying handbags. <box>[1764,944,1784,980]</box> <box>[1792,944,1816,980]</box> <box>[1788,944,1810,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</box> <box>[1764,944,1788,980]</",,False
+46,What is the color of the man's cap?,white,blue,red,black,A,direct_attributes,A,A,True
+47,What is the color of the fire hydrant?,yellow,white,red,black,A,direct_attributes,A,A,True
+48,What is the color of the seesaw?,white,red,black,yellow,B,direct_attributes,B,B,True
+49,What is the color of the plastic stool?,black,blue,white,red,C,direct_attributes,C,C,True
+50,What is the color of the motorcycle helmet?,white,blue,red,black,A,direct_attributes,A,A,True
+51,What is the color of the helmet?,red,yellow,white,blue,A,direct_attributes,C,C,False
+52,What is the color of the luggage?,red,yellow,green,black,A,direct_attributes,A,A,True
+53,What is the color of the trash can?,black,yellow,green,red,C,direct_attributes,C,C,True
+54,What is the color of the scooter?,orange,green,black,blue,A,direct_attributes,A,A,True
+55,What is the color of the dress?,white,black,pink,red,D,direct_attributes,D,D,True
+56,What is the color of the cyclist's box?,green,black,yellow,red,A,direct_attributes,A,A,True
+57,What is the color of the bicycle?,yellow,white,red,black,C,direct_attributes,C,C,True
+58,What is the color of the flag?,red and yellow,blue and yellow,blue and red,green and white,B,direct_attributes,B,B,True
+59,What is the color of the cyclist's bag?,orange and black,white and red,red and blue,blue and gray,A,direct_attributes,A,A,True
+60,What is the breed of the dog?,Husky,corgi,Dalmatian,golden retriever,D,direct_attributes,D,D,True
+61,What is the color of the dog?,white,brown,golden,black,A,direct_attributes,A,A,True
+62,What is the color of the motorcycle?,orange,red,white,black,D,direct_attributes,D,D,True
+63,What is the color of the car?,blue,black,red,silver,D,direct_attributes,D,D,True
+64,Does the kid have curly hair or straight hair?,curly hair,straight hair,,,A,direct_attributes,A,A,True
+65,What is the color of the broom?,black,yellow,gray,red,A,direct_attributes,A,A,True
+66,What is the color of the body of the bucket?,green,white,black,red,B,direct_attributes,B,B,True
+67,What is the color of the scarf?,red,green,white,yellow,B,direct_attributes,B,B,True
+68,Is the flag red or white?,white,red,,,A,direct_attributes,A,A,True
+69,How many people are in the oil painting?,4 people,0 people,2 people,1 person,C,direct_attributes,D,D,False
+70,What is the color of the dog?,gray,black,brown,white,B,direct_attributes,B,B,True
+71,What is the color of the paraglider?,white,blue,pink,red,B,direct_attributes,B,B,True
+72,What is the color of the woman's dress?,pink,red,black,white,C,direct_attributes,D,D,False
+73,What is the color of the cleaning cloth?,blue,red,white,green,B,direct_attributes,B,B,True
+74,What is the color of the umbrella?,purple,black,blue,red,A,direct_attributes,A,A,True
+75,What is the color of the backpack?,gray,white,yellow,red,A,direct_attributes,A,A,True
+76,What is the color of the umbrella?,red,blue,black,purple,D,direct_attributes,D,D,True
+77,What is the color of the baby carriage?,red,blue,black,green,C,direct_attributes,C,C,True
+78,What is the color of the watch?,blue,silver,white,black,C,direct_attributes,B,B,False
+79,Is the color of the bus red or yellow?,yellow,red,,,B,direct_attributes,B,B,True
+80,What is the color of the flute?,black,white,yellow,silver,A,direct_attributes,A,A,True
+81,What is the color of the flag?,red,yellow,white,blue,A,direct_attributes,A,A,True
+82,What is the color of the soda can?,silver,red,white,green,D,direct_attributes,B,B,False
+83,What is the color of the handbag?,white,red,black,yellow,D,direct_attributes,D,D,True
+84,What is the color of the straw?,black,red,pink,white,A,direct_attributes,A,A,True
+85,What is the color of the bus?,blue,red,yellow,white,D,direct_attributes,D,D,True
+86,What is the color of the trash can?,black,silver,yellow,green,A,direct_attributes,A,A,True
+87,What is the color of the guard's glove?,black,white,blue,brown,B,direct_attributes,A,A,False
+88,What is the color of the comb?,brown,red,purple,black,C,direct_attributes,C,C,True
+89,What is the color of the electric rickshaw?,green,red,black,yellow,D,direct_attributes,D,D,True
+90,What is the color of the truck?,white,black,yellow,silver,C,direct_attributes,C,C,True
+91,What is the color of the chair?,green,yellow,white,black,B,direct_attributes,B,B,True
+92,What is the color of the messenger bag?,red,brown,white,black,D,direct_attributes,D,D,True
+93,What is the color of the helmet?,white,yellow,black,red,A,direct_attributes,A,A,True
+94,What is the color of the backpack?,red,black,white,yellow,A,direct_attributes,A,A,True
+95,What is the color of the watchband?,purple,blue,red,black,A,direct_attributes,A,A,True
+96,What is the color of the bottle cap?,blue,white,red,orange,C,direct_attributes,C,C,True
+97,What is the color of the umbrella?,red,blue,black,white,B,direct_attributes,B,B,True
+98,Does the flag have two or three colors?,two colors,three colors,,,B,direct_attributes,B,B,True
+99,What is the color of the dog?,gray,yellow,brown,black and white,D,direct_attributes,D,D,True
+100,What is the color of the woman's handbag?,white,red,brown,black,C,direct_attributes,C,C,True
+101,What is the color of the life buoy?,green and white,red and white,yellow and red,blue and white,B,direct_attributes,B,B,True
+102,What is the color of the mailbox?,red,white,black,yellow,C,direct_attributes,C,C,True
+103,What is the color of the lock?,yellow,silver,golden,red,B,direct_attributes,B,B,True
+104,What is the color of the tent?,yellow,green,blue,white,B,direct_attributes,B,B,True
+105,What is the color of the bottle cap?,white,black,red,blue,D,direct_attributes,D,D,True
+106,What is the color of the earring?,blue,red,silver,pink,A,direct_attributes,A,A,True
+107,What is the color of the apples?,green,yellow,red,dark red,A,direct_attributes,A,A,True
+108,What is the color of the swim ring?,white,yellow,blue,orange,D,direct_attributes,D,D,True
+109,What is the color of the tablecloth?,green,red,white,blue,A,direct_attributes,C,C,False
+110,What is the color of the hat?,black,pink,yellow,white,D,direct_attributes,D,D,True
+111,Is the flag blue and yellow or red and yellow?,red and yellow,blue and yellow,,,B,direct_attributes,B,B,True
+112,What is the color of the bench?,gray,red,yellow,green,D,direct_attributes,D,D,True
+113,Is the color of the plastic bucket black or green?,green,black,,,A,direct_attributes,A,A,True
+114,What is the color of the plastic basin?,blue,yellow,pink,white,C,direct_attributes,C,C,True
+115,Is the telephone on the left or right side of the hand lamp?,right,left,,,A,relative_position,A,A,True
+116,Is the red car on the left or right side of the police car?,left,right,,,A,relative_position,A,A,True
+117,Is the drum on the left or right side of the yellow balloon?,left,right,,,A,relative_position,A,A,True
+118,Is the motorcycle on the left or right side of the dog?,left,right,,,A,relative_position,A,A,True
+119,Is the cyclist on the left or right side of the sculpture?,right,left,,,A,relative_position,A,A,True
+120,Is the baby stroller on the left or right side of the person in orange?,left,right,,,B,relative_position,B,B,True
+121,Is the red backpack on the left or right side of the clock?,right,left,,,A,relative_position,A,A,True
+122,Is the bell above or below the clock?,above,below,,,B,relative_position,B,B,True
+123,Is the orange luggage on the left or right side of the purple umbrella?,left,right,,,B,relative_position,B,B,True
+124,Is the dog on the left or right side of the golden tower?,left,right,,,A,relative_position,A,A,True
+125,Is the shark doll above or below the banana doll?,below,above,,,B,relative_position,B,B,True
+126,Is the trash can on the left or right side of the baby carriage?,right,left,,,A,relative_position,A,A,True
+127,Is the seesaw on the left or right side of the red vehicle?,right,left,,,A,relative_position,A,A,True
+128,Is the umbrella on the left or right side of the traffic light?,left,right,,,B,relative_position,B,B,True
+129,Is the cyclist on the left or right side of the woman's handbag?,right,left,,,B,relative_position,B,B,True
+130,Is the wristband on the left or right side of the dog?,right,left,,,B,relative_position,B,B,True
+131,Is the dog on the left or right side of the train?,left,right,,,B,relative_position,B,B,True
+132,Is the soccer ball on the left or right side of the water dispenser?,left,right,,,B,relative_position,A,A,False
+133,Is the dog on the left or right side of the scooter?,right,left,,,B,relative_position,A,A,False
+134,Is the trash can on the left or right side of the black chair?,right,left,,,B,relative_position,A,A,False
+135,Is the person with white trousers on the left or right side of the person in blue?,right,left,,,B,relative_position,B,B,True
+136,Is the dog on the left or right side of the river?,left,right,,,B,relative_position,B,B,True
+137,Is the blue bench on the left or right side of the green door?,left,right,,,A,relative_position,A,A,True
+138,Is the dog on the left or right side of the bicycle?,right,left,,,A,relative_position,A,A,True
+139,Is the blue truck on the left or right side of the white vehicle?,right,left,,,A,relative_position,A,A,True
+140,Is the bucket on the left or right side of the plunger?,right,left,,,A,relative_position,B,B,False
+141,Is the green statue on the left or right side of the white statue?,left,right,,,A,relative_position,A,A,True
+142,Is the man with green shorts on the left or right side of the blue boat?,right,left,,,B,relative_position,B,B,True
+143,Is the man with yellow cap on the left or right side of the lamp post?,left,right,,,A,relative_position,A,A,True
+144,Is the green handbag on the left or right side of the blue umbrella?,right,left,,,B,relative_position,B,B,True
+145,Is the shopping cart on the left or right side of the dog?,left,right,,,A,relative_position,B,B,False
+146,Is the switch on the left or right side of the towel?,left,right,,,B,relative_position,B,B,True
+147,Is the silver vehicle on the left or right side of the red vehicle?,right,left,,,B,relative_position,B,B,True
+148,Is the shovel on the left or right side of the house?,left,right,,,B,relative_position,B,B,True
+149,Is the yellow trash can on the left or right side of the motorcycle?,left,right,,,B,relative_position,B,B,True
+150,Is the suitcase on the left or right side of the river?,right,left,,,B,relative_position,B,B,True
+151,Is the red chair on the left or right side of the road?,left,right,,,B,relative_position,A,A,False
+152,Is the bowl on the left or right side of the faucet?,right,left,,,A,relative_position,A,A,True
+153,Is the white truck on the left or right side of the red truck?,left,right,,,B,relative_position,A,A,False
+154,Is the pillar box on the left or right side of the telephone booth?,right.,left.,,,A,relative_position,B,B,False
+155,Is the motorcyclist on the left or right side of the truck?,left,right,,,A,relative_position,A,A,True
+156,Is the baby carriage on the left or right side of the cone?,right,left,,,A,relative_position,B,B,False
+157,Is the sky wheel on the left or right side of the person on the horse?,left,right,,,B,relative_position,B,B,True
+158,Is the pillar box on the left or right side of the man with the cane?,left,right,,,B,relative_position,B,B,True
+159,Is the motorcycle on the left or right side of the street?,left,right,,,A,relative_position,B,B,False
+160,Is the blue luggage on the left or right side of the bus?,right,left,,,A,relative_position,A,A,True
+161,Is the small red car on the left or right side of the baby carriage?,left,right,,,A,relative_position,A,A,True
+162,Is the woman with a backpack on the left or right side of the person with a beanie?,right,left,,,B,relative_position,A,A,False
+163,Is the kid with black shirt on the left or right side of the kid with blue shirt?,right,left,,,B,relative_position,B,B,True
+164,Is the yellow car on the left or right side of the pool?,left,right,,,A,relative_position,A,A,True
+165,Is the green bucket on the left or right side of the red tent?,right,left,,,B,relative_position,B,B,True
+166,Is the blue bottle on the left or right side of the carton?,right,left,,,B,relative_position,B,B,True
+167,Is the wheelchair on the left or right side of the lamp post?,right,left,,,B,relative_position,B,B,True
+168,Is the dog on the left or right side of the blue bicycle?,left,right,,,B,relative_position,B,B,True
+169,Is the keyboard on the left or right side of the guitar?,left,right,,,A,relative_position,A,A,True
+170,Is the dog on the left or right side of the crosswalk?,right,left,,,A,relative_position,A,A,True
+171,Is the vehicle on the left or right side of the blue umbrella?,right,left,,,B,relative_position,B,B,True
+172,Is the steel ladder on the left or right side of the wagon?,left,right,,,A,relative_position,A,A,True
+173,Is the red vehicle on the left or right side of the sculpture?,left,right,,,B,relative_position,B,B,True
+174,Is the slide on the left or right side of the life buoy?,left,right,,,B,relative_position,B,B,True
+175,Is the green surfboard on the left or right side of the purple umbrella?,right,left,,,B,relative_position,B,B,True
+176,Is the broom on the left or right side of the folded chair?,right,left,,,B,relative_position,A,A,False
+177,Is the soccer ball on the left or right side of the long bench?,right,left,,,B,relative_position,A,A,False
+178,Is the baby carriage on the left or right side of the cyclist?,left,right,,,B,relative_position,B,B,True
+179,Is the bucket on the left or right side of the cyclist?,right,left,,,A,relative_position,A,A,True
+180,Is the telephone booth on the left or right side of the yellow van?,right,left,,,A,relative_position,A,A,True
+181,Is the red balloon above or below the white balloon?,below,above,,,A,relative_position,A,A,True
+182,"Which one is closer to the camera, the black vehicle or the silver vehicle?",black vehicle,silver vehicle,,,A,relative_position,A,A,True
+183,"Which one is closer to the camera, the water bottle or the vehicle?",water bottle,vehicle,,,A,relative_position,A,A,True
+184,Is the scooter on the left or right side of the cyclist?,right,left,,,A,relative_position,A,A,True
+185,Is the volleyball on the left or right side of the man with white cap?,left,right,,,A,relative_position,A,A,True
+186,Is the blue mask on the left or right side of the black mask?,right,left,,,B,relative_position,B,B,True
+187,Is the street lamp on the left or right side of the blue van?,left,right,,,A,relative_position,A,A,True
+188,Is the yellow umbrella on the left or right side of the pink umbrella?,left,right,,,A,relative_position,A,A,True
+189,Is the red suitcase on the left or right side of the red stool?,right,left,,,B,relative_position,B,B,True
+190,Is the white chair on the left or right side of the street?,right,left,,,A,relative_position,A,A,True

@@ -1,0 +1,18 @@
+[2026-08-17 13:06:03] WARNING - vlmeval.__main__: --reuse is not set, this run will start from a fresh output directory
+[2026-08-17 13:06:03] INFO - vlmeval.__main__: =========== Qwen2.5-VL-7B-Instruct ===========
+[2026-08-17 13:06:03] INFO - vlmeval.__main__: ----------- VStarBench -----------
+[2026-08-17 13:06:04] INFO - vlmeval.__main__: {'nproc': 32, 'verbose': False, 'retry': 6, 'timeout': 600, 'model': 'exact_matching'}
+[2026-08-17 13:13:55] INFO - vlmeval.__main__: The evaluation of model Qwen2.5-VL-7B-Instruct x dataset VStarBench has finished! 
+[2026-08-17 13:13:55] INFO - vlmeval.__main__: Evaluation Results:
+[2026-08-17 13:13:55] INFO - vlmeval.__main__: 
+-----------------  ------------------
+split              none
+Overall            0.7539267015706806
+direct_attributes  0.7739130434782608
+relative_position  0.7236842105263158
+-----------------  ------------------
+[2026-08-17 13:13:55] INFO - vlmeval.__main__: Run Summary Report:
+[2026-08-17 13:13:55] INFO - vlmeval.__main__: 
+benchmark    infer_fail_rate    judge_fail_rate    primary_metric      primary_metric_value  skip_reason    eval_error
+-----------  -----------------  -----------------  ----------------  ----------------------  -------------  ------------
+VStarBench   0.00% (0/191)      0.00% (0/191)      Overall Acc                        75.39  -              -

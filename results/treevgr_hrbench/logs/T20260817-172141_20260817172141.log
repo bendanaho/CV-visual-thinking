@@ -1,0 +1,32 @@
+[2026-08-17 17:21:41] WARNING - vlmeval.__main__: --reuse is not set, this run will start from a fresh output directory
+[2026-08-17 17:21:41] INFO - vlmeval.__main__: =========== TreeVGR-7B ===========
+[2026-08-17 17:21:41] INFO - vlmeval.__main__: ----------- HRBench8K -----------
+[2026-08-17 17:22:30] INFO - vlmeval.__main__: {'nproc': 32, 'verbose': False, 'retry': 6, 'timeout': 600, 'model': 'exact_matching'}
+[2026-08-17 18:57:28] ERROR - vlmeval.__main__: Model TreeVGR-7B x Dataset HRBench8K combination failed: image file is truncated (53 bytes not processed), skipping this combination.
+Traceback (most recent call last):
+  File "/root/autodl-tmp/VLMEvalKit/run.py", line 846, in run_local_mode
+    model = infer_data_job(
+  File "/root/autodl-tmp/VLMEvalKit/vlmeval/inference.py", line 232, in infer_data_job
+    model = infer_data(
+  File "/root/autodl-tmp/VLMEvalKit/vlmeval/inference.py", line 189, in infer_data
+    response = model.generate(message=struct, dataset=dataset_name)
+  File "/root/autodl-tmp/VLMEvalKit/vlmeval/vlm/base.py", line 119, in generate
+    return self.generate_inner(message, dataset)
+  File "/root/autodl-tmp/VLMEvalKit/vlmeval/vlm/treevgr.py", line 325, in generate_inner
+    images, videos = process_vision_info([messages])
+  File "/root/miniconda3/envs/vlmeval/lib/python3.10/site-packages/qwen_vl_utils/vision_process.py", line 515, in process_vision_info
+    image_inputs.append(fetch_image(vision_info, image_patch_size=image_patch_size))
+  File "/root/miniconda3/envs/vlmeval/lib/python3.10/site-packages/qwen_vl_utils/vision_process.py", line 120, in fetch_image
+    image = to_rgb(image_obj)
+  File "/root/miniconda3/envs/vlmeval/lib/python3.10/site-packages/qwen_vl_utils/vision_process.py", line 90, in to_rgb
+    return pil_image.convert("RGB")
+  File "/root/miniconda3/envs/vlmeval/lib/python3.10/site-packages/PIL/Image.py", line 1069, in convert
+    self.load()
+  File "/root/miniconda3/envs/vlmeval/lib/python3.10/site-packages/PIL/ImageFile.py", line 409, in load
+    raise OSError(msg)
+OSError: image file is truncated (53 bytes not processed)
+[2026-08-17 18:57:28] INFO - vlmeval.__main__: Run Summary Report:
+[2026-08-17 18:57:28] INFO - vlmeval.__main__: 
+benchmark    infer_fail_rate    judge_fail_rate    primary_metric    primary_metric_value    skip_reason    eval_error
+-----------  -----------------  -----------------  ----------------  ----------------------  -------------  ------------------------------------------------
+HRBench8K    -                  -                  -                 -                       -              image file is truncated (53 bytes not processed)

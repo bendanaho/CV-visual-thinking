@@ -1,0 +1,620 @@
+[
+ {
+  "index": 0,
+  "question": "What is the number displayed above the entrance where the woman is standing?",
+  "answer": "A",
+  "orig": [
+   4032,
+   4032
+  ],
+  "resized": [
+   840,
+   840
+  ],
+  "n_box": 2,
+  "boxes": [
+   [
+    115.0,
+    210.0,
+    724.0,
+    850.0
+   ],
+   [
+    387.0,
+    168.0,
+    451.0,
+    210.0
+   ]
+  ],
+  "raw_len": 325,
+  "max_xy": [
+   724.0,
+   850.0
+  ],
+  "fits_resized": false,
+  "fits_1000": true,
+  "fits_orig": true
+ },
+ {
+  "index": 4,
+  "question": "What is the color of the mailbox?",
+  "answer": "A",
+  "orig": [
+   4032,
+   4032
+  ],
+  "resized": [
+   840,
+   840
+  ],
+  "n_box": 1,
+  "boxes": [
+   [
+    451.0,
+    358.0,
+    515.0,
+    504.0
+   ]
+  ],
+  "raw_len": 282,
+  "max_xy": [
+   515.0,
+   504.0
+  ],
+  "fits_resized": true,
+  "fits_1000": true,
+  "fits_orig": true
+ },
+ {
+  "index": 8,
+  "question": "Is the mailbox on the left or right side of the woman?",
+  "answer": "A",
+  "orig": [
+   4032,
+   4032
+  ],
+  "resized": [
+   840,
+   840
+  ],
+  "n_box": 2,
+  "boxes": [
+   [
+    224.0,
+    254.0,
+    595.0,
+    840.0
+   ],
+   [
+    482.0,
+    284.0,
+    547.0,
+    432.0
+   ]
+  ],
+  "raw_len": 278,
+  "max_xy": [
+   595.0,
+   840.0
+  ],
+  "fits_resized": true,
+  "fits_1000": true,
+  "fits_orig": true
+ },
+ {
+  "index": 12,
+  "question": "What is written on the white board in front of the girl in purple shorts?",
+  "answer": "A",
+  "orig": [
+   4032,
+   4032
+  ],
+  "resized": [
+   840,
+   840
+  ],
+  "n_box": 2,
+  "boxes": [
+   [
+    224.0,
+    155.0,
+    350.0,
+    537.0
+   ],
+   [
+    272.0,
+    537.0,
+    568.0,
+    620.0
+   ]
+  ],
+  "raw_len": 418,
+  "max_xy": [
+   568.0,
+   620.0
+  ],
+  "fits_resized": true,
+  "fits_1000": true,
+  "fits_orig": true
+ },
+ {
+  "index": 16,
+  "question": "What is the text written on the blue golf ball holder?",
+  "answer": "A",
+  "orig": [
+   4032,
+   4032
+  ],
+  "resized": [
+   840,
+   840
+  ],
+  "n_box": 1,
+  "boxes": [
+   [
+    374.0,
+    403.0,
+    475.0,
+    544.0
+   ]
+  ],
+  "raw_len": 355,
+  "max_xy": [
+   475.0,
+   544.0
+  ],
+  "fits_resized": true,
+  "fits_1000": true,
+  "fits_orig": true
+ },
+ {
+  "index": 20,
+  "question": "What is the color of the golf ball holder?",
+  "answer": "A",
+  "orig": [
+   4032,
+   4032
+  ],
+  "resized": [
+   840,
+   840
+  ],
+  "n_box": 1,
+  "boxes": [
+   [
+    374.0,
+    403.0,
+    475.0,
+    544.0
+   ]
+  ],
+  "raw_len": 297,
+  "max_xy": [
+   475.0,
+   544.0
+  ],
+  "fits_resized": true,
+  "fits_1000": true,
+  "fits_orig": true
+ },
+ {
+  "index": 24,
+  "question": "What is the license plate number of the car?",
+  "answer": "A",
+  "orig": [
+   4032,
+   4032
+  ],
+  "resized": [
+   840,
+   840
+  ],
+  "n_box": 1,
+  "boxes": [
+   [
+    592.0,
+    538.0,
+    620.0,
+    564.0
+   ]
+  ],
+  "raw_len": 417,
+  "max_xy": [
+   620.0,
+   564.0
+  ],
+  "fits_resized": true,
+  "fits_1000": true,
+  "fits_orig": true
+ },
+ {
+  "index": 28,
+  "question": "Which side of the car is the person sitting on?",
+  "answer": "A",
+  "orig": [
+   4032,
+   4032
+  ],
+  "resized": [
+   840,
+   840
+  ],
+  "n_box": 1,
+  "boxes": [
+   [
+    128.0,
+    378.0,
+    232.0,
+    512.0
+   ]
+  ],
+  "raw_len": 443,
+  "max_xy": [
+   232.0,
+   512.0
+  ],
+  "fits_resized": true,
+  "fits_1000": true,
+  "fits_orig": true
+ },
+ {
+  "index": 32,
+  "question": "Where is the water bottle placed relative to the person in the image?",
+  "answer": "A",
+  "orig": [
+   4032,
+   3827
+  ],
+  "resized": [
+   868,
+   840
+  ],
+  "n_box": 1,
+  "boxes": [
+   [
+    750.0,
+    650.0,
+    820.0,
+    840.0
+   ]
+  ],
+  "raw_len": 398,
+  "max_xy": [
+   820.0,
+   840.0
+  ],
+  "fits_resized": true,
+  "fits_1000": true,
+  "fits_orig": true
+ },
+ {
+  "index": 36,
+  "question": "Which brand is mentioned on the black rectangular device located at the left of the image?",
+  "answer": "A",
+  "orig": [
+   4032,
+   4032
+  ],
+  "resized": [
+   840,
+   840
+  ],
+  "n_box": 1,
+  "boxes": [
+   [
+    204.0,
+    334.0,
+    312.0,
+    500.0
+   ]
+  ],
+  "raw_len": 407,
+  "max_xy": [
+   312.0,
+   500.0
+  ],
+  "fits_resized": true,
+  "fits_1000": true,
+  "fits_orig": true
+ },
+ {
+  "index": 40,
+  "question": "What is the text written above the logo on the jacket's sleeve?",
+  "answer": "A",
+  "orig": [
+   4032,
+   4032
+  ],
+  "resized": [
+   840,
+   840
+  ],
+  "n_box": 1,
+  "boxes": [
+   [
+    384.0,
+    400.0,
+    444.0,
+    460.0
+   ]
+  ],
+  "raw_len": 325,
+  "max_xy": [
+   444.0,
+   460.0
+  ],
+  "fits_resized": true,
+  "fits_1000": true,
+  "fits_orig": true
+ },
+ {
+  "index": 44,
+  "question": "What type of gloves is the person in the background wearing?",
+  "answer": "A",
+  "orig": [
+   4032,
+   4032
+  ],
+  "resized": [
+   840,
+   840
+  ],
+  "n_box": 1,
+  "boxes": [
+   [
+    492.0,
+    358.0,
+    522.0,
+    411.0
+   ]
+  ],
+  "raw_len": 279,
+  "max_xy": [
+   522.0,
+   411.0
+  ],
+  "fits_resized": true,
+  "fits_1000": true,
+  "fits_orig": true
+ },
+ {
+  "index": 48,
+  "question": "Where is the person standing in relation to the recycle bin?",
+  "answer": "A",
+  "orig": [
+   4032,
+   4032
+  ],
+  "resized": [
+   840,
+   840
+  ],
+  "n_box": 1,
+  "boxes": [
+   [
+    464.0,
+    250.0,
+    587.0,
+    534.0
+   ]
+  ],
+  "raw_len": 352,
+  "max_xy": [
+   587.0,
+   534.0
+  ],
+  "fits_resized": true,
+  "fits_1000": true,
+  "fits_orig": true
+ },
+ {
+  "index": 52,
+  "question": "What is the number written on the sign visible in the background of the image?",
+  "answer": "A",
+  "orig": [
+   4032,
+   4032
+  ],
+  "resized": [
+   840,
+   840
+  ],
+  "n_box": 1,
+  "boxes": [
+   [
+    394.0,
+    408.0,
+    444.0,
+    432.0
+   ]
+  ],
+  "raw_len": 350,
+  "max_xy": [
+   444.0,
+   432.0
+  ],
+  "fits_resized": true,
+  "fits_1000": true,
+  "fits_orig": true
+ },
+ {
+  "index": 56,
+  "question": "What is the color of the sign in the image?",
+  "answer": "A",
+  "orig": [
+   4032,
+   4032
+  ],
+  "resized": [
+   840,
+   840
+  ],
+  "n_box": 1,
+  "boxes": [
+   [
+    584.0,
+    392.0,
+    640.0,
+    470.0
+   ]
+  ],
+  "raw_len": 365,
+  "max_xy": [
+   640.0,
+   470.0
+  ],
+  "fits_resized": true,
+  "fits_1000": true,
+  "fits_orig": true
+ },
+ {
+  "index": 60,
+  "question": "What is the color of the umbrella?",
+  "answer": "A",
+  "orig": [
+   4032,
+   4032
+  ],
+  "resized": [
+   840,
+   840
+  ],
+  "n_box": 1,
+  "boxes": [
+   [
+    407.0,
+    592.0,
+    433.0,
+    605.0
+   ]
+  ],
+  "raw_len": 262,
+  "max_xy": [
+   433.0,
+   605.0
+  ],
+  "fits_resized": true,
+  "fits_1000": true,
+  "fits_orig": true
+ },
+ {
+  "index": 64,
+  "question": "What is the title of the framed poster visible in the image?",
+  "answer": "A",
+  "orig": [
+   4032,
+   4032
+  ],
+  "resized": [
+   840,
+   840
+  ],
+  "n_box": 1,
+  "boxes": [
+   [
+    688.0,
+    438.0,
+    715.0,
+    492.0
+   ]
+  ],
+  "raw_len": 331,
+  "max_xy": [
+   715.0,
+   492.0
+  ],
+  "fits_resized": true,
+  "fits_1000": true,
+  "fits_orig": true
+ },
+ {
+  "index": 68,
+  "question": "What is the name of the barge on the left side of the image?",
+  "answer": "A",
+  "orig": [
+   4032,
+   4032
+  ],
+  "resized": [
+   840,
+   840
+  ],
+  "n_box": 1,
+  "boxes": [
+   [
+    76.0,
+    408.0,
+    283.0,
+    500.0
+   ]
+  ],
+  "raw_len": 321,
+  "max_xy": [
+   283.0,
+   500.0
+  ],
+  "fits_resized": true,
+  "fits_1000": true,
+  "fits_orig": true
+ },
+ {
+  "index": 72,
+  "question": "What color is the neon \"OPEN\" sign hanging above the items for sale?",
+  "answer": "A",
+  "orig": [
+   4032,
+   4032
+  ],
+  "resized": [
+   840,
+   840
+  ],
+  "n_box": 1,
+  "boxes": [
+   [
+    384.0,
+    400.0,
+    448.0,
+    440.0
+   ]
+  ],
+  "raw_len": 260,
+  "max_xy": [
+   448.0,
+   440.0
+  ],
+  "fits_resized": true,
+  "fits_1000": true,
+  "fits_orig": true
+ },
+ {
+  "index": 76,
+  "question": "What is written on the road sign directly below the American flag?",
+  "answer": "A",
+  "orig": [
+   4032,
+   4032
+  ],
+  "resized": [
+   840,
+   840
+  ],
+  "n_box": 1,
+  "boxes": [
+   [
+    187.0,
+    344.0,
+    225.0,
+    404.0
+   ]
+  ],
+  "raw_len": 353,
+  "max_xy": [
+   225.0,
+   404.0
+  ],
+  "fits_resized": true,
+  "fits_1000": true,
+  "fits_orig": true
+ }
+]

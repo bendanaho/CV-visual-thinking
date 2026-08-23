@@ -1,0 +1,20 @@
+[2026-08-18 22:48:24] WARNING - vlmeval.__main__: --reuse is not set, this run will start from a fresh output directory
+[2026-08-18 22:48:24] INFO - vlmeval.__main__: =========== TreeVGR-7B ===========
+[2026-08-18 22:48:24] INFO - vlmeval.__main__: ----------- VStarBench -----------
+[2026-08-18 22:48:24] INFO - vlmeval.__main__: =========== TreeVGR-7B ===========
+[2026-08-18 22:48:24] INFO - vlmeval.__main__: ----------- VStarBench -----------
+[2026-08-18 22:48:27] INFO - vlmeval.__main__: {'nproc': 32, 'verbose': False, 'retry': 6, 'timeout': 600, 'model': 'exact_matching'}
+[2026-08-18 22:57:04] INFO - vlmeval.__main__: The evaluation of model TreeVGR-7B x dataset VStarBench has finished! 
+[2026-08-18 22:57:04] INFO - vlmeval.__main__: Evaluation Results:
+[2026-08-18 22:57:04] INFO - vlmeval.__main__: 
+-----------------  ------------------
+split              none
+Overall            0.8586387434554974
+direct_attributes  0.8782608695652174
+relative_position  0.8289473684210527
+-----------------  ------------------
+[2026-08-18 22:57:04] INFO - vlmeval.__main__: Run Summary Report:
+[2026-08-18 22:57:04] INFO - vlmeval.__main__: 
+benchmark    infer_fail_rate    judge_fail_rate    primary_metric      primary_metric_value  skip_reason    eval_error
+-----------  -----------------  -----------------  ----------------  ----------------------  -------------  ------------
+VStarBench   0.00% (0/191)      0.00% (0/191)      Overall Acc                        85.86  -              -

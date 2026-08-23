@@ -1,0 +1,3 @@
+[2026-08-17 17:20:03] WARNING - vlmeval.__main__: --reuse is not set, this run will start from a fresh output directory
+[2026-08-17 17:20:03] INFO - vlmeval.__main__: =========== TreeVGR-7B ===========
+[2026-08-17 17:20:03] INFO - vlmeval.__main__: ----------- HRBench8K -----------

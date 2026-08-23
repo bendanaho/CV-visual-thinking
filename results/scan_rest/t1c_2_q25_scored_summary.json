@@ -1,0 +1,17 @@
+{
+ "n": 800,
+ "rule_fail": 4,
+ "rescued": 0,
+ "gained": 0,
+ "stage1_missing": 12,
+ "exact_matching": {
+  "Overall": 71.37500000000001,
+  "cross": 61.25000000000001,
+  "single": 81.5
+ },
+ "fair_judge": {
+  "Overall": 71.37500000000001,
+  "cross": 61.25000000000001,
+  "single": 81.5
+ }
+}
