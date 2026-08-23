@@ -1,0 +1,3 @@
+index,category,cycle_category,answer,stage1_output,image_size,output,answer_tsv,question,A,B,C,D,opt_rule,hit_rule,opt_final,judge_log,hit
+0,single,0,B,,"[4000, 5333]",C,B,What is the large price shown on the red promotional tag (PLUKK & MIKS) in the middle of the shelf?,39.90,43.90,46.90,49.90,C,0,C,,0
+1,cross,0,A,,"[4000, 5333]",A,A,"On the bottom shelf, on which side of the red-capped bottles are the green-capped bottles?",Left,Right,They are mixed alternately,There are no green-capped bottles,A,1,A,,1

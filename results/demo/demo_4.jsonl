@@ -1,0 +1,2 @@
+{"index": 0, "category": "single", "cycle_category": "0", "answer": "B", "stage1_output": [0.4945054945054945, 0.38571428571428573], "image_size": [4000, 5333], "box": [1478, 1391, 2478, 2724], "output": "B"}
+{"index": 1, "category": "cross", "cycle_category": "0", "answer": "A", "stage1_output": [0.38461538461538464, 0.8122448979591836], "image_size": [4000, 5333], "box": [1038, 3665, 2038, 4998], "output": "A"}

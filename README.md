@@ -14,7 +14,9 @@
 │   ├── analysis/        诊断、坐标修正、失败分析、统计检验脚本
 │   └── *.sh             环境安装与数据下载
 ├── results/             全部实验批次：*_r0/r1.jsonl（原始输出）→ *_scored.csv（逐题判分）→ *_scored_summary.json（汇总）
-└── docs/                汇报文稿、任务书
+│   ├── demo/            真实场景演示（超市货架实拍图，①②③④ 四臂 + 放开版）
+│   └── viz_cases/       可视化验证案例素材
+└── docs/                汇报文稿、任务书、汇报 PPT、真实场景图片说明
 ```
 
 ## 环境
@@ -64,6 +66,13 @@
 | T2 / T3 档（3500 / 7000） | `results/scan_t2/`、`results/scan_t3/` | `run_scan_t2.sh`、`run_scan_t3.sh` |
 | T1-c 零假设对照（960+5120） | `results/scan_rest/t1c_*` | `run_t1c.sh` |
 | 8K 档与 crop 修复点（960+3100） | `results/scan_rest/r8k_*`、`r8k_fix_*` | `run_scan_rest.sh` |
+
+### §七 可视化验证与真实场景
+
+| 内容 | 结果文件 | 说明 |
+|---|---|---|
+| 测试集案例（6 例，HR-4K T1 档） | 各案例原始输出在 `results/tree_w/` 等批次中按题号检索；图片素材 `results/viz_cases/` | 按"底座救回 / 框架救回 / 全对 / 全错"类型取样，不做挑拣 |
+| 真实场景样例（超市货架 4000×5333，两道题 × 四臂 + 放开版） | `results/demo/`（demo_1~4 + demo_4free + demo_s1_fixed） | 题面生成 `code/demo/gen_demo_tsv.py`；图片来源与许可见 `docs/demo_真实场景说明.md` |
 
 ## 如何核查报告里的一个数字
 
