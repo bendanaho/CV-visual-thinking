@@ -1,7 +1,4 @@
-# nankai-CV-visual-thinking
-
-南开大学 Visual Thinking 复现任务（杨巨峰老师任务书）的代码与实验结果仓库。
-
+# CV-visual-thinking
 **项目一句话**：多模态大模型面对高分辨率图像会"看不清"。路线 A（TreeVGR）把"主动放大关键区域"训练进模型权重；路线 B（ECP）在模型外搭两阶段流程（先定位、后裁剪放大再作答）。本仓库复现两者并将二者结合，在 HR-Bench / V*Bench / TreeBench 上做定量实验与可视化验证。
 
 ## 目录结构
